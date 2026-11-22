@@ -713,7 +713,7 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
         : "Kontaktieren Sie uns noch heute für ein kostenfreies, unverbindliches Erstgespräch bei Ihnen zu Hause oder in der Klinik vor der Entlassung.",
       btn: isUz ? "Maslahatga yozilish" : isRu ? "Записаться на консультацию" : isEn ? "Contact HomeCare Team" : isTr ? "Ücretsiz İlk Danışmanlık Randevusu Alın" : isAr ? "حجز موعد استشارة أولية مجانية" : "Kostenlose Erstberatung vereinbaren",
       phone: "+49 2161 4794560",
-      email: "info@nabiota-health-group.de",
+      email: "kontakt@nabiota-health-group-germany.de",
       location: isUz ? "Myonxengladbax, Germaniya" : isRu ? "Мёнхенгладбах, Германия" : isEn ? "Mönchengladbach, Germany" : isTr ? "Mönchengladbach, Almanya" : isAr ? "مونشنغلادباخ، ألمانيا" : "Mönchengladbach, Deutschland",
       stamp1: isUz ? "Bugungi g'amxo'rlik" : isRu ? "Забота сегодня" : isEn ? "Caring Today" : isTr ? "Bugün gösterilen özen" : isAr ? "عناية اليوم" : "Fürsorge heute",
       stamp2: isUz ? "sog'lom" : isRu ? "для здорового" : isEn ? "for a Healthier" : isTr ? "daha sağlıklı bir" : isAr ? "من أجل غدٍ أكثر" : "für ein gesünderes",

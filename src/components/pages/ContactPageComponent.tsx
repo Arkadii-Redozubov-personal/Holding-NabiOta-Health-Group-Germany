@@ -9,6 +9,8 @@ import { Container } from "@/components/layout/Container";
 import { PageHero } from "@/components/layout/PageHero";
 import { SupportedLocale } from "@/lib/i18n";
 import { getContactPageTranslations, getContactLocations, LocationOffice } from "@/data/translations/contact-page";
+import { useCookieConsent } from "@/lib/cookies/consent";
+import { getCookieTranslations } from "@/data/translations/cookies";
 import {
   MapPin,
   Phone,
@@ -36,6 +38,8 @@ interface ContactPageComponentProps {
 
 export function ContactPageComponent({ locale = "de" }: ContactPageComponentProps) {
   const t = getContactPageTranslations(locale);
+  const tCookie = getCookieTranslations(locale);
+  const { consent, savePreferences, openSettings } = useCookieConsent();
 
   const [formData, setFormData] = useState({
     fullName: "",
@@ -115,8 +119,8 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
         locale === "ru"
           ? "Не удалось связаться с сервером. Пожалуйста, попробуйте позже или свяжитесь по телефону."
           : locale === "en"
-          ? "Unable to reach the server. Please try again later or call us directly."
-          : "Verbindung zum Server fehlgeschlagen. Bitte versuchen Sie es später erneut oder rufen Sie uns direkt an."
+            ? "Unable to reach the server. Please try again later or call us directly."
+            : "Verbindung zum Server fehlgeschlagen. Bitte versuchen Sie es später erneut oder rufen Sie uns direkt an."
       );
     }
   };
@@ -142,27 +146,27 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
             locale === "uz"
               ? "Biz bilan bog'laning"
               : locale === "ru"
-              ? "Свяжитесь с нами"
-              : locale === "en"
-              ? "Get in Touch"
-              : locale === "tr"
-              ? "Bizimle İletişime Geçin"
-              : locale === "ar"
-              ? "تواصلوا معنا"
-              : "Treten Sie mit uns in Kontakt"
+                ? "Свяжитесь с нами"
+                : locale === "en"
+                  ? "Get in Touch"
+                  : locale === "tr"
+                    ? "Bizimle İletişime Geçin"
+                    : locale === "ar"
+                      ? "تواصلوا معنا"
+                      : "Treten Sie mit uns in Kontakt"
           }
           description={
             locale === "uz"
               ? "Savollaringizga javob berishdan, xoldingning tibbiy yo'nalishlari haqida ma'lumot taqdim etishdan va hamkorlikni muhokama qilishdan mamnun bo'lamiz."
               : locale === "ru"
-              ? "Мы рады ответить на ваши вопросы, предоставить информацию о медицинских направлениях холдинга и обсудить сотрудничество."
-              : locale === "en"
-              ? "We look forward to hearing from you. Our team is available by phone, email, or in person at our Mönchengladbach headquarters."
-              : locale === "tr"
-              ? "Sorularınızı yanıtlamaktan, holdingin tıbbi uzmanlık alanları hakkında bilgi vermekten ve ortaklıkları görüşmekten memnuniyet duyarız."
-              : locale === "ar"
-              ? "يسعدنا الرد على استفساراتكم، وتقديم معلومات وافية حول قطاعات الرعاية التابعة للمجموعة، وبحث سبل التعاون المشترك."
-              : "Wir freuen uns über Ihre Nachricht. Unser Team hilft Ihnen gerne weiter und ist für Sie da - telefonisch, per E-Mail oder vor Ort in Mönchengladbach."
+                ? "Мы рады ответить на ваши вопросы, предоставить информацию о медицинских направлениях холдинга и обсудить сотрудничество."
+                : locale === "en"
+                  ? "We look forward to hearing from you. Our team is available by phone, email, or in person at our Mönchengladbach headquarters."
+                  : locale === "tr"
+                    ? "Sorularınızı yanıtlamaktan, holdingin tıbbi uzmanlık alanları hakkında bilgi vermekten ve ortaklıkları görüşmekten memnuniyet duyarız."
+                    : locale === "ar"
+                      ? "يسعدنا الرد على استفساراتكم، وتقديم معلومات وافية حول قطاعات الرعاية التابعة للمجموعة، وبحث سبل التعاون المشترك."
+                      : "Wir freuen uns über Ihre Nachricht. Unser Team hilft Ihnen gerne weiter und ist für Sie da - telefonisch, per E-Mail oder vor Ort in Mönchengladbach."
           }
           badges={[
             {
@@ -171,26 +175,26 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                 locale === "uz"
                   ? "Tezkor"
                   : locale === "ru"
-                  ? "Быстрая"
-                  : locale === "en"
-                  ? "Fast"
-                  : locale === "tr"
-                  ? "Hızlı"
-                  : locale === "ar"
-                  ? "وصول"
-                  : "Schnelle",
+                    ? "Быстрая"
+                    : locale === "en"
+                      ? "Fast"
+                      : locale === "tr"
+                        ? "Hızlı"
+                        : locale === "ar"
+                          ? "وصول"
+                          : "Schnelle",
               sub:
                 locale === "uz"
                   ? "bog'lanish"
                   : locale === "ru"
-                  ? "доступность"
-                  : locale === "en"
-                  ? "availability"
-                  : locale === "tr"
-                  ? "erişilebilirlik"
-                  : locale === "ar"
-                  ? "سريع"
-                  : "Erreichbarkeit",
+                    ? "доступность"
+                    : locale === "en"
+                      ? "availability"
+                      : locale === "tr"
+                        ? "erişilebilirlik"
+                        : locale === "ar"
+                          ? "سريع"
+                          : "Erreichbarkeit",
             },
             {
               icon: UserCheck,
@@ -198,26 +202,26 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                 locale === "uz"
                   ? "Shaxsiy"
                   : locale === "ru"
-                  ? "Личная"
-                  : locale === "en"
-                  ? "Personal"
-                  : locale === "tr"
-                  ? "Bireysel"
-                  : locale === "ar"
-                  ? "استشارة"
-                  : "Persönliche",
+                    ? "Личная"
+                    : locale === "en"
+                      ? "Personal"
+                      : locale === "tr"
+                        ? "Bireysel"
+                        : locale === "ar"
+                          ? "استشارة"
+                          : "Persönliche",
               sub:
                 locale === "uz"
                   ? "maslahat"
                   : locale === "ru"
-                  ? "консультация"
-                  : locale === "en"
-                  ? "consultation"
-                  : locale === "tr"
-                  ? "danışmanlık"
-                  : locale === "ar"
-                  ? "مباشرة"
-                  : "Beratung",
+                    ? "консультация"
+                    : locale === "en"
+                      ? "consultation"
+                      : locale === "tr"
+                        ? "danışmanlık"
+                        : locale === "ar"
+                          ? "مباشرة"
+                          : "Beratung",
             },
             {
               icon: MapPin,
@@ -225,26 +229,26 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                 locale === "uz"
                   ? "Qulay"
                   : locale === "ru"
-                  ? "Удобная"
-                  : locale === "en"
-                  ? "Central"
-                  : locale === "tr"
-                  ? "Merkezi"
-                  : locale === "ar"
-                  ? "موقع"
-                  : "Zentraler",
+                    ? "Удобная"
+                    : locale === "en"
+                      ? "Central"
+                      : locale === "tr"
+                        ? "Merkezi"
+                        : locale === "ar"
+                          ? "موقع"
+                          : "Zentraler",
               sub:
                 locale === "uz"
                   ? "manzil"
                   : locale === "ru"
-                  ? "локация"
-                  : locale === "en"
-                  ? "location"
-                  : locale === "tr"
-                  ? "konum"
-                  : locale === "ar"
-                  ? "مركزي"
-                  : "Standort",
+                    ? "локация"
+                    : locale === "en"
+                      ? "location"
+                      : locale === "tr"
+                        ? "konum"
+                        : locale === "ar"
+                          ? "مركزي"
+                          : "Standort",
             },
           ]}
           imageSrc="/images/heroes/hero-contact.webp"
@@ -266,20 +270,20 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                     {locale === "uz"
                       ? "Aloqa ma'lumotlari"
                       : locale === "ru"
-                      ? "Контактная информация"
-                      : locale === "en"
-                      ? "Contact Information"
-                      : locale === "tr"
-                      ? "İletişim Bilgileri"
-                      : locale === "ar"
-                      ? "معلومات الاتصال"
-                      : "Kontaktinformationen"}
+                        ? "Контактная информация"
+                        : locale === "en"
+                          ? "Contact Information"
+                          : locale === "tr"
+                            ? "İletişim Bilgileri"
+                            : locale === "ar"
+                              ? "معلومات الاتصال"
+                              : "Kontaktinformationen"}
                   </h2>
                 </div>
 
-                <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-rows-3 gap-3 sm:gap-3.5">
+                <div className="flex-1 grid grid-cols-1 sm:grid-cols-12 lg:grid-rows-3 gap-3 sm:gap-3.5">
                   {/* Card 1: Postal address */}
-                  <div className="bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
+                  <div className="sm:col-span-5 bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
                     <div className="shrink-0 text-[#8C6D2B]">
                       <MapPin className="w-7 h-7 stroke-[1.6]" />
                     </div>
@@ -296,7 +300,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                   </div>
 
                   {/* Card 2: Phone */}
-                  <div className="bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
+                  <div className="sm:col-span-7 bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
                     <div className="shrink-0 text-[#8C6D2B]">
                       <Phone className="w-7 h-7 stroke-[1.6]" />
                     </div>
@@ -328,7 +332,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                   </div>
 
                   {/* Card 3: Email */}
-                  <div className="bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
+                  <div className="sm:col-span-7 bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
                     <div className="shrink-0 text-[#8C6D2B]">
                       <Mail className="w-7 h-7 stroke-[1.6]" />
                     </div>
@@ -336,15 +340,21 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                       <h3 className="font-serif font-bold text-[13.5px] sm:text-[14px] text-[#132218] mb-1 leading-snug">
                         {t.left.emailTitle}
                       </h3>
-                      <div className="font-sans text-[11px] sm:text-[11.5px] text-[#556358] leading-relaxed space-y-0.5">
+                      <div className="font-sans text-[11px] xl:text-[11.5px] text-[#556358] leading-snug space-y-1.5">
                         <p>
-                          <a href="mailto:kontakt@nabiota-health-group.de" className="text-[#132218] hover:text-[#8C6D2B] transition-colors font-medium truncate block">
-                            kontakt@nabiota-health-group.de
+                          <a
+                            href="mailto:kontakt@nabiota-health-group-germany.de"
+                            className="text-[#132218] hover:text-[#8C6D2B] transition-colors font-medium block break-words [overflow-wrap:anywhere]"
+                          >
+                            kontakt@<wbr />nabiota-health-group-germany.de
                           </a>
                         </p>
                         <p>
-                          <a href="mailto:karriere@nabiota.de" className="text-[#132218] hover:text-[#8C6D2B] transition-colors font-medium truncate block">
-                            karriere@nabiota.de
+                          <a
+                            href="mailto:karriere@nabiota-health-group-germany.de"
+                            className="text-[#132218] hover:text-[#8C6D2B] transition-colors font-medium block break-words [overflow-wrap:anywhere]"
+                          >
+                            karriere@<wbr />nabiota-health-group-germany.de
                           </a>
                         </p>
                       </div>
@@ -352,7 +362,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                   </div>
 
                   {/* Card 4: Hours */}
-                  <div className="bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
+                  <div className="sm:col-span-5 bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
                     <div className="shrink-0 text-[#8C6D2B]">
                       <Clock className="w-7 h-7 stroke-[1.6]" />
                     </div>
@@ -368,7 +378,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                   </div>
 
                   {/* Card 5: Holding & Registry (Full Width) */}
-                  <div className="sm:col-span-2 bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
+                  <div className="sm:col-span-12 bg-[#FAF7F0] border border-[#EAE4D7] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5 sm:gap-4 h-full">
                     <div className="shrink-0 text-[#8C6D2B]">
                       <ShieldCheck className="w-7 h-7 stroke-[1.6]" />
                     </div>
@@ -392,14 +402,14 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                     {locale === "uz"
                       ? "Bizga yozing"
                       : locale === "ru"
-                      ? "Написать нам"
-                      : locale === "en"
-                      ? "Write to Us"
-                      : locale === "tr"
-                      ? "Bize Yazın"
-                      : locale === "ar"
-                      ? "راسلونا"
-                      : "Nachricht schreiben"}
+                        ? "Написать нам"
+                        : locale === "en"
+                          ? "Write to Us"
+                          : locale === "tr"
+                            ? "Bize Yazın"
+                            : locale === "ar"
+                              ? "راسلونا"
+                              : "Nachricht schreiben"}
                   </h2>
 
                   {status === "success" && (
@@ -592,14 +602,14 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                           {locale === "uz"
                             ? "Xabarni yuborish"
                             : locale === "ru"
-                            ? "Отправить сообщение"
-                            : locale === "en"
-                            ? "Send Message"
-                            : locale === "tr"
-                            ? "Mesajı Gönder"
-                            : locale === "ar"
-                            ? "إرسال الرسالة"
-                            : "Nachricht absenden"}
+                              ? "Отправить сообщение"
+                              : locale === "en"
+                                ? "Send Message"
+                                : locale === "tr"
+                                  ? "Mesajı Gönder"
+                                  : locale === "ar"
+                                    ? "إرسال الرسالة"
+                                    : "Nachricht absenden"}
                         </span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </button>
@@ -624,14 +634,14 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                     {locale === "uz"
                       ? "Bizni qayerdan topish mumkin"
                       : locale === "ru"
-                      ? "Где нас найти"
-                      : locale === "en"
-                      ? "Where to Find Us"
-                      : locale === "tr"
-                      ? "Bizi Nerede Bulabilirsiniz"
-                      : locale === "ar"
-                      ? "أين تجدوننا"
-                      : "Wo Sie uns finden"}
+                        ? "Где нас найти"
+                        : locale === "en"
+                          ? "Where to Find Us"
+                          : locale === "tr"
+                            ? "Bizi Nerede Bulabilirsiniz"
+                            : locale === "ar"
+                              ? "أين تجدوننا"
+                              : "Wo Sie uns finden"}
                   </h2>
                 </div>
 
@@ -640,23 +650,22 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                   <button
                     type="button"
                     onClick={() => setActiveCategory("all")}
-                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${
-                      activeCategory === "all"
+                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${activeCategory === "all"
                         ? "font-semibold text-[#132B1E] border-b-2 border-[#132B1E]"
                         : "text-[#7A867E] hover:text-[#132B1E]"
-                    }`}
+                      }`}
                   >
                     {locale === "uz"
                       ? "Barcha manzillar"
                       : locale === "ru"
-                      ? "Все локации"
-                      : locale === "en"
-                      ? "All Locations"
-                      : locale === "tr"
-                      ? "Tüm Konumlar"
-                      : locale === "ar"
-                      ? "جميع المواقع"
-                      : "Alle Standorte"}
+                        ? "Все локации"
+                        : locale === "en"
+                          ? "All Locations"
+                          : locale === "tr"
+                            ? "Tüm Konumlar"
+                            : locale === "ar"
+                              ? "جميع المواقع"
+                              : "Alle Standorte"}
                   </button>
                   <button
                     type="button"
@@ -664,23 +673,22 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                       setActiveCategory("hq");
                       setActiveLocationId("hq");
                     }}
-                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${
-                      activeCategory === "hq"
+                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${activeCategory === "hq"
                         ? "font-semibold text-[#132B1E] border-b-2 border-[#132B1E]"
                         : "text-[#7A867E] hover:text-[#132B1E]"
-                    }`}
+                      }`}
                   >
                     {locale === "uz"
                       ? "Bosh ofis"
                       : locale === "ru"
-                      ? "Головной офис"
-                      : locale === "en"
-                      ? "Headquarters"
-                      : locale === "tr"
-                      ? "Merkez Ofis"
-                      : locale === "ar"
-                      ? "المقر الرئيسي"
-                      : "Hauptsitz"}
+                        ? "Головной офис"
+                        : locale === "en"
+                          ? "Headquarters"
+                          : locale === "tr"
+                            ? "Merkez Ofis"
+                            : locale === "ar"
+                              ? "المقر الرئيسي"
+                              : "Hauptsitz"}
                   </button>
                   <button
                     type="button"
@@ -690,23 +698,22 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                         setActiveLocationId("klinik-dusseldorf");
                       }
                     }}
-                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${
-                      activeCategory === "clinics"
+                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${activeCategory === "clinics"
                         ? "font-semibold text-[#132B1E] border-b-2 border-[#132B1E]"
                         : "text-[#7A867E] hover:text-[#132B1E]"
-                    }`}
+                      }`}
                   >
                     {locale === "uz"
                       ? "Klinikalar"
                       : locale === "ru"
-                      ? "Клиники"
-                      : locale === "en"
-                      ? "Clinics"
-                      : locale === "tr"
-                      ? "Klinikler"
-                      : locale === "ar"
-                      ? "العيادات"
-                      : "Kliniken"}
+                        ? "Клиники"
+                        : locale === "en"
+                          ? "Clinics"
+                          : locale === "tr"
+                            ? "Klinikler"
+                            : locale === "ar"
+                              ? "العيادات"
+                              : "Kliniken"}
                   </button>
                   <button
                     type="button"
@@ -714,23 +721,22 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                       setActiveCategory("partners");
                       setActiveLocationId("partners-nrw");
                     }}
-                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${
-                      activeCategory === "partners"
+                    className={`pb-1 whitespace-nowrap transition-colors cursor-pointer ${activeCategory === "partners"
                         ? "font-semibold text-[#132B1E] border-b-2 border-[#132B1E]"
                         : "text-[#7A867E] hover:text-[#132B1E]"
-                    }`}
+                      }`}
                   >
                     {locale === "uz"
                       ? "Hamkorlar"
                       : locale === "ru"
-                      ? "Партнеры"
-                      : locale === "en"
-                      ? "Partners"
-                      : locale === "tr"
-                      ? "Ortaklar"
-                      : locale === "ar"
-                      ? "الشركاء"
-                      : "Partner"}
+                        ? "Партнеры"
+                        : locale === "en"
+                          ? "Partners"
+                          : locale === "tr"
+                            ? "Ortaklar"
+                            : locale === "ar"
+                              ? "الشركاء"
+                              : "Partner"}
                   </button>
                 </div>
               </div>
@@ -755,11 +761,10 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                               setActiveLocationId(loc.id);
                             }
                           }}
-                          className={`group rounded-2xl p-3 sm:p-3.5 flex flex-col sm:flex-row gap-3.5 transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BEA06B] ${
-                            isActive
+                          className={`group rounded-2xl p-3 sm:p-3.5 flex flex-col sm:flex-row gap-3.5 transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BEA06B] ${isActive
                               ? "bg-[#132B1E] text-white border border-[#132B1E]"
                               : "bg-white text-[#132218] border border-[#EAE4D7] hover:border-[#C5A56A]"
-                          }`}
+                            }`}
                         >
                           {/* Image */}
                           <div className="relative w-full sm:w-[148px] aspect-[16/10] sm:aspect-auto sm:min-h-[118px] shrink-0 rounded-xl overflow-hidden bg-neutral-900">
@@ -779,14 +784,12 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                               <div className="flex items-start justify-between gap-2 mb-1">
                                 <div className="flex items-start gap-1.5 min-w-0">
                                   <MapPin
-                                    className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${
-                                      isActive ? "text-[#ECCF96]" : "text-[#8C6D2B]"
-                                    }`}
+                                    className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${isActive ? "text-[#ECCF96]" : "text-[#8C6D2B]"
+                                      }`}
                                   />
                                   <h3
-                                    className={`font-serif text-[14.5px] font-medium leading-snug ${
-                                      isActive ? "text-white" : "text-[#132218]"
-                                    }`}
+                                    className={`font-serif text-[14.5px] font-medium leading-snug ${isActive ? "text-white" : "text-[#132218]"
+                                      }`}
                                   >
                                     {loc.title}
                                   </h3>
@@ -801,9 +804,8 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
 
                               {/* Address */}
                               <p
-                                className={`font-sans text-[12px] leading-snug whitespace-pre-line ${
-                                  isActive ? "text-white/80" : "text-[#556358]"
-                                }`}
+                                className={`font-sans text-[12px] leading-snug whitespace-pre-line ${isActive ? "text-white/80" : "text-[#556358]"
+                                  }`}
                               >
                                 {loc.address}
                               </p>
@@ -813,33 +815,29 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                             <div className="space-y-1 font-sans text-[12px] pt-1">
                               <div className="flex items-center gap-1.5">
                                 <Phone
-                                  className={`w-3 h-3 shrink-0 ${
-                                    isActive ? "text-[#ECCF96]/80" : "text-[#8C6D2B]"
-                                  }`}
+                                  className={`w-3 h-3 shrink-0 ${isActive ? "text-[#ECCF96]/80" : "text-[#8C6D2B]"
+                                    }`}
                                 />
                                 <a
                                   href={`tel:${loc.phone.replace(/\s+/g, "")}`}
                                   dir="ltr"
                                   onClick={(e) => e.stopPropagation()}
-                                  className={`hover:underline break-words ${
-                                    isActive ? "text-white/95" : "text-[#2C382F]"
-                                  }`}
+                                  className={`hover:underline break-words ${isActive ? "text-white/95" : "text-[#2C382F]"
+                                    }`}
                                 >
                                   {loc.phone}
                                 </a>
                               </div>
                               <div className="flex items-center gap-1.5">
                                 <Mail
-                                  className={`w-3 h-3 shrink-0 ${
-                                    isActive ? "text-[#ECCF96]/80" : "text-[#8C6D2B]"
-                                  }`}
+                                  className={`w-3 h-3 shrink-0 ${isActive ? "text-[#ECCF96]/80" : "text-[#8C6D2B]"
+                                    }`}
                                 />
                                 <a
                                   href={`mailto:${loc.email}`}
                                   onClick={(e) => e.stopPropagation()}
-                                  className={`hover:underline break-all sm:break-words ${
-                                    isActive ? "text-white/95" : "text-[#2C382F]"
-                                  }`}
+                                  className={`hover:underline break-all sm:break-words ${isActive ? "text-white/95" : "text-[#2C382F]"
+                                    }`}
                                 >
                                   {loc.email}
                                 </a>
@@ -855,38 +853,70 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                 {/* Right: Map Container with bottom QR Card */}
                 <div className="lg:col-span-6 xl:col-span-6 h-full">
                   <div className="relative rounded-2xl overflow-hidden border border-[#EAE4D7] bg-[#EAE7DC] h-full min-h-[420px] lg:min-h-0 flex flex-col justify-between">
-                    {/* Interactive Map iframe */}
-                    <iframe
-                      title={activeLocation.title}
-                      src={`https://maps.google.com/maps?q=${activeLocation.query}&t=&z=${mapZoom}&ie=UTF8&iwloc=&output=embed`}
-                      width="100%"
-                      height="100%"
-                      className="absolute inset-0 w-full h-full border-0 pointer-events-auto"
-                      loading="lazy"
-                    />
+                    {consent.externalMedia ? (
+                      <>
+                        {/* Interactive Map iframe (loaded only with External Media consent) */}
+                        <iframe
+                          title={activeLocation.title}
+                          src={`https://maps.google.com/maps?q=${activeLocation.query}&t=&z=${mapZoom}&ie=UTF8&iwloc=&output=embed`}
+                          width="100%"
+                          height="100%"
+                          className="absolute inset-0 w-full h-full border-0 pointer-events-auto"
+                          loading="lazy"
+                        />
 
-                    {/* Map Zoom Controls */}
-                    <div className="absolute top-3 right-3 z-10 flex flex-col rounded-lg overflow-hidden border border-black/10 bg-white/95 shadow-md">
-                      <button
-                        type="button"
-                        onClick={() => setMapZoom((prev) => Math.min(prev + 1, 19))}
-                        className="w-7 h-7 flex items-center justify-center text-[#132218] hover:bg-[#FAF8F5] border-b border-[#EDE7D9] font-medium text-sm transition-colors cursor-pointer"
-                        aria-label="Zoom in"
-                      >
-                        +
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setMapZoom((prev) => Math.max(prev - 1, 10))}
-                        className="w-7 h-7 flex items-center justify-center text-[#132218] hover:bg-[#FAF8F5] font-medium text-sm transition-colors cursor-pointer"
-                        aria-label="Zoom out"
-                      >
-                        −
-                      </button>
-                    </div>
+                        {/* Map Zoom Controls */}
+                        <div className="absolute top-3 right-3 z-10 flex flex-col rounded-lg overflow-hidden border border-black/10 bg-white/95 shadow-md">
+                          <button
+                            type="button"
+                            onClick={() => setMapZoom((prev) => Math.min(prev + 1, 19))}
+                            className="w-7 h-7 flex items-center justify-center text-[#132218] hover:bg-[#FAF8F5] border-b border-[#EDE7D9] font-medium text-sm transition-colors cursor-pointer"
+                            aria-label="Zoom in"
+                          >
+                            +
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setMapZoom((prev) => Math.max(prev - 1, 10))}
+                            className="w-7 h-7 flex items-center justify-center text-[#132218] hover:bg-[#FAF8F5] font-medium text-sm transition-colors cursor-pointer"
+                            aria-label="Zoom out"
+                          >
+                            −
+                          </button>
+                        </div>
 
-                    {/* Spacer to push floating card to bottom */}
-                    <div className="flex-1 pointer-events-none" />
+                        {/* Spacer to push floating card to bottom */}
+                        <div className="flex-1 pointer-events-none" />
+                      </>
+                    ) : (
+                      <div className="flex-1 flex flex-col items-center justify-center text-center px-6 py-8 bg-gradient-to-b from-[#F4EFE4] to-[#EAE3D3]">
+                        <div className="w-12 h-12 rounded-full bg-[#132B1E] text-[#ECCF96] flex items-center justify-center mb-3 shadow-sm">
+                          <MapPin className="w-5 h-5" />
+                        </div>
+                        <h4 className="font-serif font-bold text-[15px] sm:text-base text-[#132218]">
+                          {tCookie.mapBlockedTitle}
+                        </h4>
+                        <p className="font-sans text-[11.5px] sm:text-xs text-[#4E5A51] max-w-sm mt-1.5 leading-relaxed">
+                          {tCookie.mapBlockedDesc}
+                        </p>
+                        <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+                          <button
+                            type="button"
+                            onClick={() => savePreferences(true)}
+                            className="px-4 py-2 rounded-full bg-[#132B1E] hover:bg-[#0D1E14] text-white text-[11.5px] font-semibold shadow-sm transition-colors cursor-pointer"
+                          >
+                            {tCookie.mapAllowBtn}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={openSettings}
+                            className="px-3.5 py-2 rounded-full border border-[#C8BEA8] bg-white hover:bg-[#FAF8F5] text-[#132218] text-[11.5px] font-medium transition-colors cursor-pointer"
+                          >
+                            {tCookie.mapSettingsBtn}
+                          </button>
+                        </div>
+                      </div>
+                    )}
 
                     {/* Floating Bottom Card: QR Code & Open in Google Maps */}
                     <div className="relative z-20 m-3 sm:m-3.5 p-3 sm:p-3.5 rounded-2xl bg-white/95 backdrop-blur-md border border-[#EDE7D9] shadow-md flex flex-col sm:flex-row items-center justify-between gap-3">

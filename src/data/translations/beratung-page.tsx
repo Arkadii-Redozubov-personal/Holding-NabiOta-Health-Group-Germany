@@ -2073,7 +2073,7 @@ export function getBeratungPageTranslations(locale: SupportedLocale = "de") {
         ? "عن مشروعكم الطبي."
         : "über Ihr Projekt sprechen.",
       phone: "+49 2161 4794000",
-      email: "info@nabiota-health-group.de",
+      email: "kontakt@nabiota-health-group-germany.de",
       location: isUz
         ? "Myonxengladbax, Germaniya"
         : isRu

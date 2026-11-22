@@ -8,6 +8,7 @@ import { Container } from "./Container";
 import { Logo } from "@/components/ui/Logo";
 import { companyInfo } from "@/data/company";
 import { getDictionary, getLocalePath, SupportedLocale } from "@/lib/i18n";
+import { openCookieSettingsModal } from "@/lib/cookies/consent";
 
 interface FooterProps {
   currentLocale?: SupportedLocale;
@@ -191,15 +192,26 @@ export function Footer({ currentLocale = "de" }: FooterProps) {
             </div>
 
             <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-white/70">
-              {legalNav.map((legal) => (
-                <Link
-                  key={legal.href}
-                  href={legal.href}
-                  className="hover:text-[#ECCF96] transition-colors"
-                >
-                  {legal.label}
-                </Link>
-              ))}
+              {legalNav.map((legal) =>
+                legal.href === "#cookies" ? (
+                  <button
+                    key={legal.href}
+                    type="button"
+                    onClick={openCookieSettingsModal}
+                    className="hover:text-[#ECCF96] transition-colors cursor-pointer"
+                  >
+                    {legal.label}
+                  </button>
+                ) : (
+                  <Link
+                    key={legal.href}
+                    href={legal.href}
+                    className="hover:text-[#ECCF96] transition-colors"
+                  >
+                    {legal.label}
+                  </Link>
+                )
+              )}
             </div>
           </div>
         </div>

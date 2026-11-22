@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import type { SupportedLocale } from "@/lib/i18n";
 import { companyInfo } from "@/data/company";
 import { siteUrl } from "@/lib/seo";
+import { CookieConsentBanner } from "@/components/cookies/CookieConsentBanner";
 
 const lora = Lora({
   subsets: ["latin", "cyrillic"],
@@ -25,22 +26,33 @@ const alexBrush = Alex_Brush({
   display: "swap",
 });
 
-const organizationJsonLd = {
+const structuredDataGraph = {
   "@context": "https://schema.org",
-  "@type": "MedicalOrganization",
-  name: companyInfo.name,
-  legalName: companyInfo.legalName,
-  url: siteUrl,
-  logo: `${siteUrl}/images/nLogo.svg`,
-  image: `${siteUrl}/images/hero/campus.webp`,
-  telephone: companyInfo.phones.sekretariat,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: companyInfo.street,
-    postalCode: companyInfo.postalCode,
-    addressLocality: companyInfo.city,
-    addressCountry: "DE",
-  },
+  "@graph": [
+    {
+      "@type": "WebSite",
+      name: companyInfo.name,
+      alternateName: ["NabiOta Health Group Germany", "NabiOta®"],
+      url: `${siteUrl}/`,
+    },
+    {
+      "@type": "MedicalOrganization",
+      name: companyInfo.name,
+      legalName: companyInfo.legalName,
+      url: `${siteUrl}/`,
+      logo: `${siteUrl}/favicon-192x192.png`,
+      image: `${siteUrl}/images/hero/campus.webp`,
+      telephone: companyInfo.phones.sekretariat,
+      email: companyInfo.email,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: companyInfo.street,
+        postalCode: companyInfo.postalCode,
+        addressLocality: companyInfo.city,
+        addressCountry: "DE",
+      },
+    },
+  ],
 };
 
 interface RootDocumentProps {
@@ -64,10 +76,11 @@ export function RootDocument({
         {includeStructuredData ? (
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredDataGraph) }}
           />
         ) : null}
         {children}
+        {includeStructuredData ? <CookieConsentBanner locale={locale} /> : null}
       </body>
     </html>
   );
