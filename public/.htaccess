@@ -1,5 +1,6 @@
 Options -Indexes
 DirectoryIndex index.html index.php index.htm
+DirectorySlash Off
 ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
@@ -20,9 +21,13 @@ ErrorDocument 404 /404.html
   RewriteCond %{QUERY_STRING} (?:^|&)url=%2Fimages%2F([^&%]+)(?:&|$) [NC]
   RewriteRule ^_next/image/?$ /images/%1? [L]
 
-  # Serve .html file if a matching .html file exists on disk (e.g. /de, /about, /de/about)
+  # Canonicalize trailing slash to clean non-slash URL when matching .html exists (matches sitemap & canonical)
   RewriteCond %{DOCUMENT_ROOT}/$1.html -f
-  RewriteRule ^(.+?)/?$ $1.html [L]
+  RewriteRule ^(.+)/$ https://www.nabiota-health-group-germany.de/$1 [R=301,L]
+
+  # Serve .html file directly if a matching .html file exists on disk (e.g. /en, /about, /de/about)
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)$ $1.html [L]
 
   # If the requested file or directory exists on disk, serve it directly
   RewriteCond %{REQUEST_FILENAME} -f [OR]
