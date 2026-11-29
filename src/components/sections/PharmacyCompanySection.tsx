@@ -213,7 +213,7 @@ export function PharmacyCompanySection({ locale = "de" }: { locale?: string }) {
         {/* Soft Background Photo with smooth horizontal fade / blur effect */}
         <div className="absolute right-0 top-0 bottom-0 w-full lg:w-[64%] xl:w-[60%] pointer-events-none overflow-hidden select-none">
           <Image
-            src="/images/areas/pharmacy-interior.jpg"
+            src="/images/areas/pharmacy-interior.webp"
             alt="NabiOta Apotheke Mönchengladbach"
             fill
             className="object-cover object-center lg:object-right"

@@ -23,6 +23,7 @@ export function HeroSection({ currentLocale = "de" }: HeroSectionProps) {
             alt="NabiOta Health Group Germany Headquarters"
             fill
             priority
+            fetchPriority="high"
             sizes="100vw"
             className="object-cover object-center"
           />
@@ -62,6 +63,7 @@ export function HeroSection({ currentLocale = "de" }: HeroSectionProps) {
           <div className="w-full max-w-none sm:max-w-xl lg:max-w-[560px] xl:max-w-[660px] 2xl:max-w-[720px] pt-20 sm:pt-24 lg:pt-10 xl:pt-12">
             {/* Heading: Both lines white (Upright elegant serif) matching reference 1:1 */}
             <h1 className="w-full font-display text-[50px] sm:text-[54px] md:text-[64px] lg:text-[68px] xl:text-[80px] 2xl:text-[86px] font-normal leading-[0.95] tracking-[-0.015em] mb-4 sm:mb-5 break-words [overflow-wrap:anywhere] hyphens-auto">
+              <span className="sr-only">NabiOta Health Group Germany — </span>
               <span className="text-white block w-full">
                 {dict.hero.headingLine1}
               </span>

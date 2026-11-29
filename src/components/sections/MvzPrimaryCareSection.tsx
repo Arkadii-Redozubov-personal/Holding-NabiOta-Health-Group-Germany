@@ -917,12 +917,12 @@ export function MvzPrimaryCareSection({ locale = "de" }: { locale?: string }) {
 
     </section>
 
-    {/* Rechtliche und betriebliche Pflichten - FULL WIDTH SCREEN SECTION (leaves_bag.png background) */}
+    {/* Rechtliche und betriebliche Pflichten - FULL WIDTH SCREEN SECTION (leaves_bag.webp background) */}
     <section className="relative w-full bg-[#011B0B] text-white pt-6 sm:pt-8 lg:pt-10 pb-12 sm:pb-16 lg:pb-20 overflow-hidden border-b border-[#D5B878]/25">
       {/* Full-width foliage & background layer spanning 100% of the screen width */}
       <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
         <Image
-          src="/images/areas/leaves_bag.png"
+          src="/images/areas/leaves_bag.webp"
           alt=""
           fill
           priority

@@ -20,7 +20,7 @@ export const companyInfo: HoldingCompanyInfo = {
     fax: "+49 2161 2706552",
   },
   email: "kontakt@nabiota-health-group-germany.de",
-  website: "www.NabiOta-Health-Group.de",
+  website: "www.nabiota-health-group-germany.de",
   managingDirector: "Dr. med. K. Fischer-Rahimov, Alleingesellschafter und Geschäftsführer",
   medicalFounder: "Dr. med. K. Fischer-Rahimov, zugelassener Vertragsarzt (Gründungsberechtigter)",
   shareCapital: "50.000 EUR",

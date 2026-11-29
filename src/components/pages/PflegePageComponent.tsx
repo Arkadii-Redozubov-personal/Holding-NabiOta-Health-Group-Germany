@@ -320,7 +320,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
           {/* Right-side pharmacy still life photo with crisp visibility and subtle edge fade */}
           <div className="absolute right-0 top-0 bottom-0 w-full lg:w-[62%] xl:w-[56%] pointer-events-none overflow-hidden select-none">
             <Image
-              src="/images/areas/pharmacy-clinic-supply.jpg"
+              src="/images/areas/pharmacy-clinic-supply.webp"
               alt="NabiOta Pharmacy & Clinic Supply"
               fill
               className="object-cover object-center lg:object-right"

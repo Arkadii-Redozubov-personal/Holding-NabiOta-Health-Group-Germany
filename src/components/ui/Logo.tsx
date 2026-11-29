@@ -25,7 +25,7 @@ export function Logo({
 
   const sizeClasses = {
     sm: {
-      imgWidth: 46,
+      imgWidth: 48,
       imgHeight: 40,
       brandText: "text-[19px] sm:text-[21px]",
       subText: "text-[7.5px] sm:text-[8.2px] tracking-[0.14em]",
@@ -33,8 +33,8 @@ export function Logo({
       gap: "gap-2.5",
     },
     md: {
-      imgWidth: 62,
-      imgHeight: 54,
+      imgWidth: 64,
+      imgHeight: 53,
       brandText: "text-[23px] sm:text-[25.5px] xl:text-[28px]",
       subText: "text-[8.5px] sm:text-[9.2px] xl:text-[10px] tracking-[0.15em]",
       spacing: "-mt-[5.5px] sm:-mt-[6.5px]",
@@ -42,7 +42,7 @@ export function Logo({
     },
     lg: {
       imgWidth: 74,
-      imgHeight: 64,
+      imgHeight: 62,
       brandText: "text-[27px] sm:text-[30px] xl:text-[33px]",
       subText: "text-[9.5px] sm:text-[10.5px] xl:text-[11.5px] tracking-[0.16em]",
       spacing: "-mt-[6.5px] sm:-mt-[8px]",
@@ -59,14 +59,13 @@ export function Logo({
       className={cn("flex items-center group focus:outline-none", currentSize.gap, className)}
       aria-label="NabiOta Health Group Germany - Startseite"
     >
-      {/* Official Vector Emblem from nLogo.svg */}
+      {/* Official Emblem */}
       <div className="relative flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
         <Image
-          src="/images/nLogo.svg"
+          src="/images/nLogo.webp"
           alt="NabiOta Health Group Germany Emblem"
           width={currentSize.imgWidth}
           height={currentSize.imgHeight}
-          priority
           className="object-contain drop-shadow-[0_2px_12px_rgba(219,171,66,0.35)]"
         />
       </div>

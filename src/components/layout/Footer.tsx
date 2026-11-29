@@ -63,9 +63,9 @@ export function Footer({ currentLocale = "de" }: FooterProps) {
 
           {/* Col 2: Address & Digital */}
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#ECCF96] mb-3">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#ECCF96] mb-3">
               {dict.footer.addressTitle}
-            </h4>
+            </p>
             <div className="flex items-start gap-3 text-xs sm:text-sm text-white/80">
               <MapPin className="w-4 h-4 text-[#C5A56A] flex-shrink-0 mt-0.5" />
               <div>
@@ -100,9 +100,9 @@ export function Footer({ currentLocale = "de" }: FooterProps) {
 
           {/* Col 3: Direct Phone Lines */}
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#ECCF96] mb-3">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#ECCF96] mb-3">
               {dict.footer.phonesTitle}
-            </h4>
+            </p>
             <div className="space-y-2 text-xs sm:text-sm text-white/80">
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-[#C5A56A] flex-shrink-0" />
@@ -148,9 +148,9 @@ export function Footer({ currentLocale = "de" }: FooterProps) {
           {/* Col 4: Social & Legal */}
           <div className="lg:col-span-3 flex flex-col justify-between">
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#ECCF96] mb-3">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#ECCF96] mb-3">
                 {dict.footer.networkTitle}
-              </h4>
+              </p>
               <div className="flex items-center gap-3">
                 <a
                   href="https://www.linkedin.com"

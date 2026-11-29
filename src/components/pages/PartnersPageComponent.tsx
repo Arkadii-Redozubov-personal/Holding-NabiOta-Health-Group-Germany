@@ -310,7 +310,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
                 {/* Right Photo Column with organic curve and golden ribbons */}
                 <div className="absolute right-0 top-0 bottom-0 w-[42%] lg:w-[44%] overflow-hidden pointer-events-none select-none hidden md:block">
                   <Image
-                    src="/images/partners/phase1-office.jpg"
+                    src="/images/partners/phase1-office.webp"
                     alt="Phase 1 - Active Establishment"
                     fill
                     className="object-cover object-[center_right]"
@@ -359,7 +359,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
                 {/* Mobile top photo banner */}
                 <div className="relative w-full h-44 sm:h-52 md:hidden overflow-hidden">
                   <Image
-                    src="/images/partners/phase1-office.jpg"
+                    src="/images/partners/phase1-office.webp"
                     alt="Phase 1 - Active Establishment"
                     fill
                     className="object-cover object-center"
@@ -497,7 +497,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
                 {/* Right Photo Column with organic curve and golden ribbons */}
                 <div className="absolute right-0 top-0 bottom-0 w-[42%] lg:w-[44%] overflow-hidden pointer-events-none select-none hidden md:block">
                   <Image
-                    src="/images/partners/phase2-clinic.jpg"
+                    src="/images/partners/phase2-clinic.webp"
                     alt="Phase 2 - Hospital Licensing"
                     fill
                     className="object-cover object-[center_right]"
@@ -546,7 +546,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
                 {/* Mobile top photo banner */}
                 <div className="relative w-full h-44 sm:h-52 md:hidden overflow-hidden">
                   <Image
-                    src="/images/partners/phase2-clinic.jpg"
+                    src="/images/partners/phase2-clinic.webp"
                     alt="Phase 2 - Hospital Licensing"
                     fill
                     className="object-cover object-center"

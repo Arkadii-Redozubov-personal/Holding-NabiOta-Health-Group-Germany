@@ -676,7 +676,7 @@ export function AboutPageComponent({ locale = "de" }: AboutPageComponentProps) {
                   {/* Left: portrait */}
                   <div className="relative min-h-[260px] sm:min-h-[320px] lg:min-h-full">
                     <Image
-                      src="/images/about/son-rahimov.png"
+                      src="/images/about/son-rahimov.webp"
                       alt={t.consultantName}
                       fill
                       sizes="(min-width: 1024px) 36vw, 100vw"

@@ -20,7 +20,7 @@ export function getSiteMetadata(locale: SupportedLocale): Metadata {
 
   return {
     title: {
-      template: `%s | ${companyInfo.name}`,
+      template: "%s | NabiOta Health Group Germany",
       default: localizedTitle,
     },
     description: localizedDescription,

@@ -516,12 +516,12 @@ export function RehabilitationCompanySection({
 
       {children}
 
-      {/* ── Regulatory Foundations, Accreditations & Payer Remuneration (Photo 4 design: Full width with leaves_bag.png) ── */}
+      {/* ── Regulatory Foundations, Accreditations & Payer Remuneration (Photo 4 design: Full width with leaves_bag.webp) ── */}
       <section className="relative w-full bg-[#011B0B] text-white py-12 sm:py-16 lg:py-20 overflow-hidden border-t border-[#D5B878]/25">
         {/* Full-width foliage & background layer spanning 100% of the screen width */}
         <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
           <Image
-            src="/images/areas/leaves_bag.png"
+            src="/images/areas/leaves_bag.webp"
             alt=""
             fill
             priority

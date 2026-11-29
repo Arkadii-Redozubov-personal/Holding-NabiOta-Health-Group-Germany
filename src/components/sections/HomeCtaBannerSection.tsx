@@ -79,7 +79,6 @@ export function HomeCtaBannerSection({ currentLocale = "de" }: HomeCtaBannerSect
           alt="Alps panoramic background"
           fill
           className="object-cover object-center"
-          priority
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#08170D]/94 via-[#08170D]/88 to-[#08170D]/94" />
       </div>

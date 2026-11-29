@@ -570,7 +570,7 @@ export function getBaseContactLocations(locale: SupportedLocale = "de"): Locatio
       address: "Aachener Straße 114\n41061 Mönchengladbach, Deutschland",
       phone: "+49 2161 9170016",
       email: "kontakt@nabiota-health-group-germany.de",
-      image: "/images/partners/phase1-office.jpg",
+      image: "/images/partners/phase1-office.webp",
       query: "Aachener+Stra%C3%9Fe+114,+41061+M%C3%B6nchengladbach",
       mapPin:
         locale === "uz"
@@ -599,7 +599,7 @@ export function getBaseContactLocations(locale: SupportedLocale = "de"): Locatio
       address: "Münsterstr. 519\n40472 Düsseldorf",
       phone: "+49 211 1234567",
       email: "kontakt@nabiota-health-group-germany.de",
-      image: "/images/partners/phase2-clinic.jpg",
+      image: "/images/partners/phase2-clinic.webp",
       query: "M%C3%BCnsterstr.+519,+40472+D%C3%BCsseldorf",
       mapPin:
         locale === "uz"

@@ -300,7 +300,6 @@ export function ValuesSection({ currentLocale = "de" }: ValuesSectionProps) {
           src="/images/bacground.webp"
           alt="Botanical background with leaves and dew drops"
           fill
-          priority
           sizes="100vw"
           className="object-cover object-center opacity-95"
         />
