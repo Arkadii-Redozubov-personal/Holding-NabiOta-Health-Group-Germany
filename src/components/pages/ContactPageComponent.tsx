@@ -343,18 +343,18 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                       <div className="font-sans text-[11px] xl:text-[11.5px] text-[#556358] leading-snug space-y-1.5">
                         <p>
                           <a
-                            href="mailto:kontakt@nabiota-health-group-germany.de"
+                            href="mailto:kontakt@nabiota-holding.de"
                             className="text-[#132218] hover:text-[#8C6D2B] transition-colors font-medium block break-words [overflow-wrap:anywhere]"
                           >
-                            kontakt@<wbr />nabiota-health-group-germany.de
+                            kontakt@<wbr />nabiota-holding.de
                           </a>
                         </p>
                         <p>
                           <a
-                            href="mailto:karriere@nabiota-health-group-germany.de"
+                            href="mailto:karriere@nabiota-holding.de"
                             className="text-[#132218] hover:text-[#8C6D2B] transition-colors font-medium block break-words [overflow-wrap:anywhere]"
                           >
-                            karriere@<wbr />nabiota-health-group-germany.de
+                            karriere@<wbr />nabiota-holding.de
                           </a>
                         </p>
                       </div>

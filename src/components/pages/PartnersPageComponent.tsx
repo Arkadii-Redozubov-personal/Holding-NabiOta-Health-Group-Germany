@@ -1056,13 +1056,13 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
                   </a>
 
                   <a
-                    href="mailto:kontakt@nabiota-health-group-germany.de"
+                    href="mailto:kontakt@nabiota-holding.de"
                     className="flex items-center gap-3 text-xs sm:text-[13.5px] text-[#1B3A29] hover:text-[#0D2619] transition-colors group"
                   >
                     <div className="text-[#0F2A1D] flex items-center justify-center shrink-0">
                       <Mail className="w-5.5 h-5.5 fill-[#0F2A1D] text-[#0F2A1D]" />
                     </div>
-                    <span className="font-medium font-sans">kontakt@nabiota-health-group-germany.de</span>
+                    <span className="font-medium font-sans">kontakt@nabiota-holding.de</span>
                   </a>
 
                   <div className="flex items-center gap-3 text-xs sm:text-[13.5px] text-[#1B3A29]">

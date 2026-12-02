@@ -2,7 +2,7 @@
 
 Corporate web portal for **NabiOta Health Group Germany GmbH**, an ambulatory healthcare holding based in Mönchengladbach, Germany.
 
-- **Live Production Site**: [https://www.nabiota-health-group-germany.de](https://www.nabiota-health-group-germany.de)
+- **Live Production Site**: [https://www.nabiota-holding.de](https://www.nabiota-holding.de)
 - **Staging / Preview**: [holding-nabiota.netlify.app](https://holding-nabiota.netlify.app/)
 
 ---
@@ -85,4 +85,4 @@ Automated deployments are managed by GitHub Actions:
 **NabiOta Health Group Germany GmbH**  
 Aachener Straße 114, 41061 Mönchengladbach, Germany  
 Commercial Register: Amtsgericht Mönchengladbach, HRB 16787  
-Website: [https://www.nabiota-health-group-germany.de](https://www.nabiota-health-group-germany.de)
+Website: [https://www.nabiota-holding.de](https://www.nabiota-holding.de)

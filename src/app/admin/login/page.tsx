@@ -109,7 +109,7 @@ export default function AdminLoginPage() {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="admin@nabiota-health-group-germany.de"
+                  placeholder="admin@nabiota-holding.de"
                   className="block w-full pl-10 pr-3.5 py-2.5 text-sm bg-[#FAF8F5] border border-[#E2DACE] rounded-xl text-[#132018] placeholder-[#7A867E] focus:outline-none focus:border-[#132B1E] transition-colors"
                 />
               </div>

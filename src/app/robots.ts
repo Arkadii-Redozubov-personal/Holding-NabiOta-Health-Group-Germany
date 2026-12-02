@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/", "/admin/", "/admin"],
     },
-    sitemap: "https://www.nabiota-health-group-germany.de/sitemap.xml",
+    sitemap: "https://www.nabiota-holding.de/sitemap.xml",
   };
 }

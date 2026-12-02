@@ -123,10 +123,10 @@ export function CareerPageComponent({ locale = "de" }: CareerPageComponentProps)
     } catch {
       setFormError(
         locale === "ru"
-          ? "Ошибка соединения с сервером. Попробуйте позже или напишите на kontakt@nabiota-health-group-germany.de."
+          ? "Ошибка соединения с сервером. Попробуйте позже или напишите на kontakt@nabiota-holding.de."
           : locale === "en"
-          ? "Server connection error. Please try again later or email kontakt@nabiota-health-group-germany.de."
-          : "Verbindungsfehler zum Server. Bitte versuchen Sie es später erneut oder schreiben Sie an kontakt@nabiota-health-group-germany.de."
+          ? "Server connection error. Please try again later or email kontakt@nabiota-holding.de."
+          : "Verbindungsfehler zum Server. Bitte versuchen Sie es später erneut oder schreiben Sie an kontakt@nabiota-holding.de."
       );
       setIsSubmitting(false);
     }

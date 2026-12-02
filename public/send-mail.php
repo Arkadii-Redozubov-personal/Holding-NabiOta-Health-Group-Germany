@@ -2,7 +2,7 @@
 /**
  * Server-side form handler for NabiOta Health Group Germany
  * Handles both Contact and Career application forms (including CV attachments).
- * Sends notification to kontakt@nabiota-health-group-germany.de
+ * Sends notification to kontakt@nabiota-holding.de
  * and an automatic confirmation receipt to the sender.
  */
 
@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-const HOLDING_EMAIL = 'kontakt@nabiota-health-group-germany.de';
+const HOLDING_EMAIL = 'kontakt@nabiota-holding.de';
 const MAX_CV_BYTES = 10485760; // 10 MB
 const ALLOWED_CV_EXTENSIONS = ['pdf', 'doc', 'docx'];
 
@@ -247,15 +247,15 @@ $currentDateTime = date('d.m.Y, H:i') . ' Uhr';
 // 1. Notification Email to Holding
 // -------------------------------------------------------------
 $holdingSubjectText = $formType === 'career'
-    ? "Neue Bewerbung über nabiota-health-group-germany.de: {$name} ({$position})"
-    : "Neue Kontaktanfrage über nabiota-health-group-germany.de: {$name}";
+    ? "Neue Bewerbung über nabiota-holding.de: {$name} ({$position})"
+    : "Neue Kontaktanfrage über nabiota-holding.de: {$name}";
 
 $holdingSubject = encodeHeaderText($holdingSubjectText);
 
 $holdingLines = [
     $formType === 'career'
-        ? 'Neue Bewerbung über das Karriereportal auf nabiota-health-group-germany.de:'
-        : 'Neue Nachricht über das Kontaktformular auf nabiota-health-group-germany.de:',
+        ? 'Neue Bewerbung über das Karriereportal auf nabiota-holding.de:'
+        : 'Neue Nachricht über das Kontaktformular auf nabiota-holding.de:',
     '',
     'Name:         ' . $name,
     'E-Mail:       ' . $email,
@@ -436,7 +436,7 @@ $replyLines[] = '• Standort Viersen: Hauptstr. 76, 41747 Viersen | Tel: +49 21
 $replyLines[] = '• Standort Düsseldorf: Münsterstr. 519, 40472 Düsseldorf';
 $replyLines[] = '';
 $replyLines[] = 'E-Mail: ' . HOLDING_EMAIL;
-$replyLines[] = 'Internet: https://www.nabiota-health-group-germany.de';
+$replyLines[] = 'Internet: https://www.nabiota-holding.de';
 
 $replyBody = implode("\r\n", $replyLines);
 
