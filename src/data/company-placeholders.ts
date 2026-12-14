@@ -1,4 +1,4 @@
-import { SupportedLocale } from "@/lib/i18n";
+import { getLocalePath, SupportedLocale } from "@/lib/i18n";
 import { CompanyPlaceholderCopy } from "@/components/pages/CompanyPlaceholderPageComponent";
 
 interface RawCompanyCopy {
@@ -186,6 +186,6 @@ export function getCompanyPlaceholderData(
     link: c.link,
     linkHref: meta.linkHref,
     back: c.back,
-    backHref: `/${locale}/${meta.backPath}`,
+    backHref: getLocalePath(locale, meta.backPath),
   };
 }

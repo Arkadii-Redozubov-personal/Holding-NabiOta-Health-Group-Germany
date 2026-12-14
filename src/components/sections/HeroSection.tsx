@@ -66,7 +66,7 @@ export function HeroSection({ currentLocale = "de" }: HeroSectionProps) {
               <span className="sr-only">NabiOta Health Group Germany — </span>
               <span className="text-white block w-full">
                 {dict.hero.headingLine1}
-              </span>
+              </span>{" "}
               <span className="text-white block font-normal w-full">
                 {dict.hero.headingLine2}
               </span>
