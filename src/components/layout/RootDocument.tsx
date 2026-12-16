@@ -31,14 +31,27 @@ const structuredDataGraph = {
   "@graph": [
     {
       "@type": "WebSite",
-      name: companyInfo.name,
-      alternateName: ["NabiOta Health Group Germany", "NabiOta®"],
+      name: "NabiOta Holding — NabiOta Health Group Germany",
+      alternateName: [
+        "NabiOta Holding",
+        "NabiOta Holding Germany",
+        "NabiOta Health Group Germany",
+        "NabiOta® Health Group Germany",
+        "NabiOta®",
+      ],
       url: `${siteUrl}/`,
     },
     {
       "@type": "MedicalOrganization",
       name: companyInfo.name,
       legalName: companyInfo.legalName,
+      alternateName: [
+        "NabiOta Holding",
+        "NabiOta Holding Germany",
+        "NabiOta Health Group Germany",
+      ],
+      description:
+        "Holding- und Managementgesellschaft im Gesundheitswesen mit Sitz in Mönchengladbach (MVZ, Diagnostik, Rehabilitation, Pflege, Sanitätshaus, Pharmazie, Praxisimmobilien und Recruiting).",
       url: `${siteUrl}/`,
       logo: `${siteUrl}/favicon-192x192.png`,
       image: `${siteUrl}/images/hero/campus.webp`,

@@ -20,13 +20,17 @@ export function getSiteMetadata(locale: SupportedLocale): Metadata {
 
   return {
     title: {
-      template: "%s | NabiOta Health Group Germany",
+      template: "%s | NabiOta Holding — NabiOta Health Group Germany",
       default: localizedTitle,
     },
     description: localizedDescription,
     keywords: [
+      "NabiOta Holding",
+      "NabiOta Holding Germany",
       "NabiOta",
+      "NabiOta Health Group Germany",
       "Health Group Germany",
+      "Holdinggesellschaft",
       "Medizinisches Versorgungszentrum",
       "MVZ",
       "Diagnostik",
