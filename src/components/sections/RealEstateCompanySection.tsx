@@ -287,11 +287,11 @@ const c = {
       } as T,
       desc: {
         de: "Organisation der Instandhaltung, Wartung, Gebäudesicherheit und kontinuierlichen technischen Gebäudeverwaltung.",
-        en: "Operational governance of preventive maintenance, building service engineering, medical gas supply, and 24/7 technical facility safety.",
+        en: "Operational governance of preventive maintenance, building service engineering, medical gas supply, and continuous technical facility management.",
         ru: "Организация регулярного техобслуживания, ремонта, инженерных сетей и комплексного управления зданиями.",
-        tr: "Koruyucu bakım, onarım, bina güvenliği, medikal gaz ve bina teknolojilerinin 7/24 kesintisiz teknik yönetimi ve işletimi.",
-        ar: "تنظيم أعمال الصيانة الدورية، والإصلاح، والسلامة الإنشائية، وإدارة النظم الهندسية والغازات الطبية في المنشآت على مدار الساعة.",
-        uz: "Profilaktik xizmat ko'rsatish, ta'mirlash, bino xavfsizligi, tibbiy gazlar va texnik infratuzilmani 24/7 uzluksiz boshqarishni tashkil qilish.",
+        tr: "Koruyucu bakım, onarım, bina güvenliği, medikal gaz ve bina teknolojilerinin kesintisiz teknik yönetimi ve işletimi.",
+        ar: "تنظيم أعمال الصيانة الدورية، والإصلاح، والسلامة الإنشائية، وإدارة النظم الهندسية والغازات الطبية في المنشآت.",
+        uz: "Profilaktik xizmat ko'rsatish, ta'mirlash, bino xavfsizligi, tibbiy gazlar va texnik infratuzilmani uzluksiz boshqarishni tashkil qilish.",
       } as T,
     },
     {

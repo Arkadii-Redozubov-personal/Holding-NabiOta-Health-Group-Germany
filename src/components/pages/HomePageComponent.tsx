@@ -8,6 +8,8 @@ import { ValuesSection } from "@/components/sections/ValuesSection";
 import { PartnersCareerSection } from "@/components/sections/PartnersCareerSection";
 import { HomeFaqSection } from "@/components/sections/HomeFaqSection";
 import { HomeCtaBannerSection } from "@/components/sections/HomeCtaBannerSection";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
+import { Container } from "@/components/layout/Container";
 import { SupportedLocale } from "@/lib/i18n";
 
 interface HomePageComponentProps {
@@ -21,6 +23,11 @@ export function HomePageComponent({ locale = "de" }: HomePageComponentProps) {
       <main id="main-content" className="flex-1">
         <HeroSection currentLocale={locale} />
         <AboutSection currentLocale={locale} />
+        <section className="bg-[#FAF8F5] py-6 sm:py-8 border-y border-[#EDE8DE]">
+          <Container size="wide">
+            <PlanningNoticeBanner locale={locale} variant="mixed" />
+          </Container>
+        </section>
         <ServicesSection currentLocale={locale} />
         <ValuesSection currentLocale={locale} />
         <PartnersCareerSection currentLocale={locale} />

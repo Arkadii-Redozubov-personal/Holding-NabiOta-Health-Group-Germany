@@ -24,6 +24,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { businessAreas } from "@/data/areas";
 import { getMedizinischeFachbereicheTranslations } from "@/data/translations/medizinische-fachbereiche-page";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 
 // ── Custom SVG Icons Matching User Design ──
 function ScalpelIcon({ className = "w-5 h-5" }: { className?: string }) {
@@ -209,6 +210,7 @@ export function MedizinischeFachbereichePageComponent({ locale }: MedizinischeFa
         ══════════════════════════════════════════════════════════ */}
         <section className="pt-10 sm:pt-14 pb-8 sm:pb-10 bg-[#FAF8F5]">
           <Container size="wide">
+            <PlanningNoticeBanner locale={locale} variant="mixed" className="mb-8" />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end">
               <div className="lg:col-span-6 space-y-2">
                 <h2 className="font-serif text-3xl sm:text-4xl text-[#132218] font-normal leading-tight">

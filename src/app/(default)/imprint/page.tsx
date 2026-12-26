@@ -76,7 +76,7 @@ export default function ImprintPage() {
                 <p>
                   Telefon (Sekretariat): {companyInfo.phones.sekretariat}
                   <br />
-                  Telefon (Aufnahme): {companyInfo.phones.aufnahme}
+                  Telefon (Koordination): {companyInfo.phones.aufnahme}
                   <br />
                   Telefon (Geschäftsführung): {companyInfo.phones.geschaeftsfuehrung}
                   <br />

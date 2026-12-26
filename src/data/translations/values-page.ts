@@ -165,7 +165,7 @@ export function getBaseValuesPageTranslations(locale: SupportedLocale = "de") {
       ? "اندماج وثيق بالنظام الصحي العام عبر جمعية أطباء التأمين الصحي (KVNO)، وعقود تعاونية مع كافة صناديق التأمين القانونية والخاصة وشبكات المستشفيات الإقليمية."
       : "Feste Verwurzelung im öffentlichen Gesundheitssystem über die Kassenärztliche Vereinigung Nordrhein (KVNO), kooperative Verträge mit allen gesetzlichen und privaten Kassen sowie regionale Klinikverbünde.",
     govPillar4Points: [
-      isUz ? "Barcha sug'urta jamg'armalari bemorlarini qabul qilish (GKV & PKV)" : isRu ? "Прием пациентов всех страховых касс (GKV & PKV)" : isEn ? "Full coverage for all statutory & private patients" : isTr ? "Yasal ve özel sigortalı tüm hastalar için tam kabul yetkisi" : isAr ? "قبول واعتماد كامل للمؤمنين قانونياً وخاصاً (GKV & PKV)" : "Volle Kassenzulassung für gesetzlich & privat Versicherte",
+      isUz ? "Rejalashtirilgan bo'limlarda ruxsatnoma asosida sug'urta shartnomalari (faol: Neyroxirurgiya)" : isRu ? "Работа со страховыми кассами после лицензирования новых подразделений (действует праксис нейрохирургии)" : isEn ? "Planned statutory & private insurance accreditation upon launch (Neurosurgery practice active)" : isTr ? "Yeni birimlerde ruhsat sonrası GKV & PKV kapsamı planlanmaktadır (Nöroşirürji aktif)" : isAr ? "اعتماد التغطية التأمينية (GKV & PKV) عند تشغيل المراكز الجديدة (عيادة جراحة الأعصاب نشطة حالياً)" : "Kassenzulassungen im Aufbau vorgesehen (Praxis Neurochirurgie aktiv)",
       isUz ? "§ 140a SGB V bo'yicha integratsiyalashgan yordam shartnomalari" : isRu ? "Договоры интегрированной помощи по § 140a SGB V" : isEn ? "Integrated care contracts under § 140a SGB V" : isTr ? "§ 140a SGB V kapsamında entegre bakım modelleri" : isAr ? "نماذج الرعاية الصحية المتكاملة بموجب المادة § 140a SGB V" : "Integrierte Versorgungskonzepte (§ 140a SGB V)",
       isUz ? "Mintaqaning yetakchi klinikalari bilan muvofiqlashtirish" : isRu ? "Координация с ведущими клиниками региона" : isEn ? "Close coordination with regional university hospitals" : isTr ? "Bölgesel uzman ve üniversite klinikleriyle yakın koordinasyon" : isAr ? "تنسيق سريري وثيق مع المستشفيات التخصصية والجامعية" : "Enge Kooperation mit regionalen Schwerpunktkliniken",
     ],
@@ -217,8 +217,8 @@ export function getBaseValuesPageTranslations(locale: SupportedLocale = "de") {
     stat1Label: isUz ? "Kuchli brend" : isRu ? "Сильный бренд" : isEn ? "Strong Brand" : isTr ? "Güçlü Marka" : isAr ? "علامة موثوقة" : "Starke Marke",
     stat2Num: "6+",
     stat2Label: isUz ? "Biznes yo'nalishlari" : isRu ? "Направлений бизнеса" : isEn ? "Divisions" : isTr ? "Faaliyet Alanı" : isAr ? "قطاعات متخصصة" : "Unternehmensbereiche",
-    stat3Num: "100+",
-    stat3Label: isUz ? "Tarmoqdagi mutaxassislar" : isRu ? "Экспертов в сети" : isEn ? "Network Experts" : isTr ? "Ağımızdaki Uzman" : isAr ? "خبير في الشبكة" : "Experten im Netzwerk",
+    stat3Num: isUz ? "Faol" : isRu ? "Активен" : isEn ? "Active" : isTr ? "Aktif" : isAr ? "نشطة" : "Aktiv",
+    stat3Label: isUz ? "Neyroxirurgiya amaliyoti (hamkor)" : isRu ? "Праксис нейрохирургии (партнер)" : isEn ? "Neurosurgery Practice Partner" : isTr ? "Aktif Nöroşirürji Muayenehanesi" : isAr ? "عيادة جراحة الأعصاب النشطة" : "Praxis für Neurochirurgie",
     stat4Num: "∞",
     stat4Label: isUz ? "Yagona umumiy missiya" : isRu ? "Одна общая миссия" : isEn ? "One Shared Mission" : isTr ? "Ortak Misyon" : isAr ? "رسالة واحدة مشتركة" : "Eine Mission",
 

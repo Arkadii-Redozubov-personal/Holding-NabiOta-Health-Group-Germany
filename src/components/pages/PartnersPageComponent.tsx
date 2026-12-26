@@ -1046,13 +1046,13 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
               <div className="lg:col-span-4 flex justify-start lg:justify-start lg:pl-4 xl:pl-6">
                 <div className="w-full max-w-[340px] space-y-3.5 sm:space-y-4">
                   <a
-                    href="tel:+4921614794000"
+                    href="tel:+4921619170018"
                     className="flex items-center gap-3 text-xs sm:text-[13.5px] text-[#1B3A29] hover:text-[#0D2619] transition-colors group"
                   >
                     <div className="text-[#8C6D37] flex items-center justify-center shrink-0">
                       <Phone className="w-5.5 h-5.5 fill-[#8C6D37] text-[#8C6D37]" />
                     </div>
-                    <span className="font-medium font-sans">+49 2161 4794000</span>
+                    <span className="font-medium font-sans">+49 2161 9170018</span>
                   </a>
 
                   <a

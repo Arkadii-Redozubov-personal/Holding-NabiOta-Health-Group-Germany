@@ -2,7 +2,7 @@
   "locale": "en",
   "meta": {
     "title": "NabiOta Holding | NabiOta Health Group Germany — Healthcare Group",
-    "description": "Official website of NabiOta Holding (NabiOta Health Group Germany GmbH) in Mönchengladbach: MVZ medical centers, diagnostics, rehabilitation, home care, and healthcare projects."
+    "description": "Official website of NabiOta Holding (NabiOta Health Group Germany GmbH) in Mönchengladbach: Holding structure in development & active cooperation with the Neurosurgery Practice."
   },
   "nav": {
     "home": "Home",
@@ -17,9 +17,9 @@
   "hero": {
     "headingLine1": "Shaping",
     "headingLine2": "health.",
-    "description": "NabiOta Holding (NabiOta® Health Group Germany GmbH) in Mönchengladbach is an integrated healthcare enterprise. We combine medical excellence, modern infrastructure, and innovative approaches for sustainable healthcare delivery.",
+    "description": "NabiOta Holding (NabiOta® Health Group Germany GmbH) in Mönchengladbach is a healthcare holding developing future care structures (currently in planning) in cooperation with the active Neurosurgery Practice.",
     "ctaMore": "Learn More",
-    "ctaTermin": "Request Appointment",
+    "ctaTermin": "Neurosurgery Appointments",
     "ctaAreas": "Our Divisions",
     "values": [
       {
@@ -48,13 +48,13 @@
       },
       {
         "value": "6+",
-        "label": "Business Divisions",
-        "sublabel": "Holistic Healthcare"
+        "label": "Planned Divisions",
+        "sublabel": "Structures in Development"
       },
       {
-        "value": "100+",
-        "label": "Network Experts",
-        "sublabel": "Doctors & Specialists"
+        "value": "Active",
+        "label": "Neurosurgery Practice",
+        "sublabel": "MG · Viersen · Düsseldorf"
       },
       {
         "value": "∞",
@@ -65,7 +65,7 @@
   },
   "about": {
     "heading": "A strong group for a healthier future.",
-    "description": "NabiOta® Health Group Germany GmbH based in Mönchengladbach unites primary medical care, diagnostics, rehabilitation, home care, and related healthcare services under one cohesive brand, creating long-term value for patients, staff, and partners.",
+    "description": "NabiOta® Health Group Germany GmbH in Mönchengladbach is developing future healthcare divisions (MVZ centers, diagnostics, rehabilitation, home care, medical supply, and pharmacy are in planning) alongside active cooperation with the established Neurosurgery Practice.",
     "cta": "Our History",
     "benefits": [
       {
@@ -84,7 +84,7 @@
   },
   "areas": {
     "heading": "Diverse Competencies. One Shared Vision.",
-    "description": "Our divisions encompass essential sectors of modern healthcare - from specialized outpatient practices and high-end imaging to rehabilitation, homecare, real estate, and global partnerships.",
+    "description": "Alongside the active Neurosurgery Practice, our further planned divisions (MVZ, specialist clinics, diagnostics, rehabilitation, care, medical supply, and pharmacy) are currently in planning and setup.",
     "cta": "Explore All Divisions"
   },
   "services": {

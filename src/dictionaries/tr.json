@@ -2,7 +2,7 @@
   "locale": "tr",
   "meta": {
     "title": "NabiOta Holding | NabiOta Health Group Germany — Sağlık Grubu",
-    "description": "Mönchengladbach merkezli NabiOta Holding (NabiOta Health Group Germany GmbH) resmi web sitesi: MVZ tıp merkezleri, tanı, rehabilitasyon, bakım ve sağlık yatırımları."
+    "description": "Mönchengladbach merkezli NabiOta Holding (NabiOta Health Group Germany GmbH) resmi web sitesi: kurulum aşamasındaki holding yapısı ve aktif Nöroşirürji Muayenehanesi ile iş birliği."
   },
   "nav": {
     "home": "Ana Sayfa",
@@ -17,9 +17,9 @@
   "hero": {
     "headingLine1": "Sağlığı",
     "headingLine2": "şekillendiriyoruz.",
-    "description": "Mönchengladbach merkezli NabiOta Holding (NabiOta® Health Group Germany GmbH), sağlık sektöründe faaliyet gösteren öncü bir sağlık grubudur. Tıbbi uzmanlığı, modern kurumsal yapıları ve yenilikçi çözümleri sürdürülebilir sağlık hizmeti için bir araya getiriyoruz.",
+    "description": "Mönchengladbach merkezli NabiOta Holding (NabiOta® Health Group Germany GmbH), aktif Nöroşirürji Muayenehanesi ile iş birliği içinde gelecekteki sağlık yapılarını (planlama ve kurulum aşamasında) geliştiren bir yönetim şirketidir.",
     "ctaMore": "Daha Fazla Bilgi",
-    "ctaTermin": "Randevu Alın",
+    "ctaTermin": "Randevu · Nöroşirürji",
     "ctaAreas": "Faaliyet Alanlarımız",
     "values": [
       {
@@ -47,14 +47,14 @@
         "sublabel": "Daha sağlıklı bir toplum için."
       },
       {
-        "value": "10",
-        "label": "Grup Şirketi",
-        "sublabel": "Tek çatı altında uzmanlık."
+        "value": "6+",
+        "label": "Planlanan Alan",
+        "sublabel": "Kurulum ve ruhsat süreci."
       },
       {
-        "value": "100+",
-        "label": "Ağ İçi Uzman",
-        "sublabel": "Deneyim. Özveri. Etki."
+        "value": "Aktif",
+        "label": "Nöroşirürji Pratiği",
+        "sublabel": "MG · Viersen · Düsseldorf."
       },
       {
         "value": "∞",
@@ -65,7 +65,7 @@
   },
   "about": {
     "heading": "Daha sağlıklı bir gelecek için güçlü bir kurumsal grup.",
-    "description": "Mönchengladbach merkezli NabiOta® Health Group Germany GmbH, sağlık sektöründe faaliyet gösteren bir holdingdir. Tıbbi bakım, ileri tanı, rehabilitasyon, hasta bakımı ve medikal projeleri tek bir marka altında birleştiriyoruz.",
+    "description": "Mönchengladbach merkezli NabiOta® Health Group Germany GmbH, aktif Nöroşirürji Muayenehanesi ile iş birliği içinde gelecekteki bakım yapılarını (MVZ, tanı, rehabilitasyon, evde bakım, medikal market ve eczane planlama aşamasındadır) geliştirmektedir.",
     "cta": "Tarihçemiz",
     "benefits": [
       {
@@ -84,7 +84,7 @@
   },
   "areas": {
     "heading": "Sağlığınız için\nçok yönlü uzmanlık.",
-    "description": "Grup şirketlerimiz, tıbbi bakım ve tanıdan rehabilitasyon, evde bakım, medikal malzeme ve uluslararası iş birliklerine kadar sağlık sektörünün tüm kilit alanlarını kapsamaktadır.",
+    "description": "Aktif Nöroşirürji Muayenehanesi'nin yanı sıra planlanan birimlerimiz (MVZ, klinikler, tanı, rehabilitasyon, bakım, medikal market ve eczane) şu anda kurulum aşamasındadır.",
     "cta": "Tüm Alanları Keşfedin"
   },
   "services": {

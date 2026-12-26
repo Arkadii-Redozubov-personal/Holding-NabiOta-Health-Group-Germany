@@ -2,7 +2,7 @@
   "locale": "uz",
   "meta": {
     "title": "NabiOta Holding | NabiOta Health Group Germany — Tibbiyot Xoldingi",
-    "description": "Mönchengladbach shahridagi NabiOta Holding (NabiOta Health Group Germany GmbH) rasmiy veb-sayti: MVZ tibbiyot markazlari, diagnostika, reabilitatsiya va parvarish xizmatlari."
+    "description": "Mönchengladbach shahridagi NabiOta Holding (NabiOta Health Group Germany GmbH) rasmiy veb-sayti: tashkil etilayotgan xolding tuzilmasi va faol neyroxirurgiya amaliyoti bilan hamkorlik."
   },
   "nav": {
     "home": "Bosh sahifa",
@@ -17,9 +17,9 @@
   "hero": {
     "headingLine1": "Salomatlikni",
     "headingLine2": "shakllantiramiz.",
-    "description": "Mönchengladbach shahridagi NabiOta Holding (NabiOta® Health Group Germany GmbH) - sog'liqni saqlash sohasidagi yetakchi xolding guruhi. Tibbiy mahorat, zamonaviy boshqaruv tuzilmalari va innovatsion yechimlarni barqaror tibbiy xizmat uchun birlashtiramiz.",
+    "description": "Mönchengladbach shahridagi NabiOta Holding (NabiOta® Health Group Germany GmbH) — faol neyroxirurgiya amaliyoti bilan hamkorlikda kelajakdagi tibbiy tuzilmalarni (rejalashtirish va tashkil etish bosqichida) rivojlantiruvchi boshqaruv xoldingi.",
     "ctaMore": "Batafsil ma'lumot",
-    "ctaTermin": "Qabulga yozilish",
+    "ctaTermin": "Qabul · Neyroxirurgiya",
     "ctaAreas": "Faoliyat yo'nalishlari",
     "values": [
       {
@@ -47,14 +47,14 @@
         "sublabel": "Sog'lom jamiyat yo'lida."
       },
       {
-        "value": "10",
-        "label": "Guruh kompaniyalari",
-        "sublabel": "Yagona tizim ostidagi ixtisoslashuv."
+        "value": "6+",
+        "label": "Rejadagi yo'nalishlar",
+        "sublabel": "Tashkil etish bosqichida."
       },
       {
-        "value": "100+",
-        "label": "Tarmoqdagi ekspertlar",
-        "sublabel": "Tajriba. Fidoyilik. Natija."
+        "value": "Faol",
+        "label": "Neyroxirurgiya amaliyoti",
+        "sublabel": "MG · Viersen · Düsseldorf"
       },
       {
         "value": "∞",
@@ -65,7 +65,7 @@
   },
   "about": {
     "heading": "Sog'lom kelajak sari mustahkam korporativ guruh.",
-    "description": "Myonxengladbax shahrida joylashgan NabiOta® Health Group Germany GmbH sog'liqni saqlash sohasidagi ko'p tarmoqli xoldingdir. Ambulatoriya va ixtisoslashgan tibbiy yordam, ilg'or diagnostika, reabilitatsiya, uyda parvarish va tibbiy loyihalarni yagona brend ostida birlashtirib, bemorlar va hamkorlar uchun yuqori qiymat yaratamiz.",
+    "description": "Myonxengladbax shahrida joylashgan NabiOta® Health Group Germany GmbH faol neyroxirurgiya amaliyoti bilan hamkorlikda kelajakdagi tibbiy yo'nalishlarni (MVZ, diagnostika, reabilitatsiya, parvarish, tibbiy buyumlar va dorixona rejalashtirish hamda tashkil etish bosqichida) rivojlantirmoqda.",
     "cta": "Tariximiz",
     "benefits": [
       {
@@ -84,7 +84,7 @@
   },
   "areas": {
     "heading": "Salomatligingiz uchun\nko'p qirrali mahorat.",
-    "description": "Xolding kompaniyalarimiz tibbiy yordam va yuqori aniqlikdagi diagnostikadan tortib reabilitatsiya, uyda parvarish, tibbiy buyumlar ta'minoti va xalqaro loyihalargacha bo'lgan barcha muhim sohalarni qamrab oladi.",
+    "description": "Faol neyroxirurgiya amaliyotidan tashqari rejalashtirilayotgan boshqa bo'limlarimiz (MVZ, klinikalar, diagnostika, reabilitatsiya, parvarish, tibbiy buyumlar va dorixona) hozirda tashkil etish bosqichida.",
     "cta": "Barcha yo'nalishlar bilan tanishing"
   },
   "services": {

@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Container } from "@/components/layout/Container";
 import { SupportedLocale } from "@/lib/i18n";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 
 export interface CompanyPlaceholderCopy {
   title: string;
@@ -34,6 +35,8 @@ export function CompanyPlaceholderPageComponent({
               {data.title}
             </h1>
             <p className="mt-5 text-base leading-relaxed text-[#556358]">{data.note}</p>
+
+            <PlanningNoticeBanner locale={locale} variant="planned" className="mt-6 text-left" />
 
             {data.linkHref ? (
               <Link

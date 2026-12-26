@@ -5,6 +5,7 @@ import { ArrowButton } from "./ArrowButton";
 import { BusinessArea } from "@/types/content";
 import { getLocalePath, SupportedLocale } from "@/lib/i18n";
 import { getLocalizedMedicalAreaBySlug } from "@/data/medical-areas";
+import { getAreaStatusBadge } from "@/components/ui/PlanningNoticeBanner";
 
 interface BusinessCardProps {
   area: BusinessArea;
@@ -15,6 +16,7 @@ interface BusinessCardProps {
 export function BusinessCard({ area, priority = false, currentLocale = "de" }: BusinessCardProps) {
   const localizedArea = getLocalizedMedicalAreaBySlug(area.slug, currentLocale);
   const displayTitle = localizedArea?.title || area.title;
+  const statusBadge = getAreaStatusBadge(area.slug, currentLocale);
 
 
   return (
@@ -33,6 +35,17 @@ export function BusinessCard({ area, priority = false, currentLocale = "de" }: B
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-60" />
+        {statusBadge && (
+          <span
+            className={`absolute top-2.5 left-2.5 z-10 inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm shadow-xs ${
+              statusBadge.isMixed
+                ? "bg-[#18261C]/90 text-[#ECCF96] border border-[#C5A56A]/50"
+                : "bg-[#FAF8F3]/95 text-[#18261C] border border-[#C5A56A]/60"
+            }`}
+          >
+            {statusBadge.label}
+          </span>
+        )}
       </div>
 
       {/* Card Footer / Content */}

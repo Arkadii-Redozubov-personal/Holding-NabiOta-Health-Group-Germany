@@ -67,12 +67,12 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
     {
       icon: <Stethoscope className="w-5 h-5 text-[#ECCF96]" />,
       title: isUz ? "SGB V & SGB XI" : isRu ? "SGB V & SGB XI" : isEn ? "SGB V & SGB XI" : isTr ? "SGB V & SGB XI" : isAr ? "SGB V & SGB XI" : "SGB V & SGB XI",
-      sub: isUz ? "Barcha sug'urta kassalari" : isRu ? "Все кассы Германии" : isEn ? "Statutory & Private" : isTr ? "Tüm Sağlık ve Bakım Sandıkları" : isAr ? "معتمد لكافة صناديق التأمين" : "Zugelassener Partner",
+      sub: isUz ? "Rejalashtirilgan hamkorlik" : isRu ? "Допуск в планах" : isEn ? "Licensing Planned" : isTr ? "Ruhsat Planlamada" : isAr ? "الترخيص قيد التخطيط" : "Zulassung geplant",
     },
     {
       icon: <Clock className="w-5 h-5 text-[#ECCF96]" />,
-      title: isUz ? "24/7 G'amxo'rlik" : isRu ? "24/7 Забота" : isEn ? "24/7 Care" : isTr ? "24/7 Nöbetçi Destek" : isAr ? "مناوبة ورعاية 24/7" : "24/7 Rufbereitschaft",
-      sub: isUz ? "Shoshilinch aloqa" : isRu ? "Экстренная связь" : isEn ? "Emergency On-Call" : isTr ? "Günün Her Saati" : isAr ? "على مدار الساعة" : "Rund-um-die-Uhr",
+      title: isUz ? "Tashkil etilmoqda" : isRu ? "В разработке" : isEn ? "In Development" : isTr ? "Kurulum Aşamasında" : isAr ? "قيد التأسيس" : "Im Aufbau",
+      sub: isUz ? "Navbatchilik konsepsiyasi" : isRu ? "Концепция поддержки" : isEn ? "Care Concept" : isTr ? "Bakım Konsepti" : isAr ? "مفهوم الرعاية" : "Betreuungskonzept",
     },
   ];
 
@@ -91,16 +91,16 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
         ? "نطاق خدمات شركة NabiOta HomeCare GmbH"
         : "Leistungsspektrum der NabiOta HomeCare GmbH",
       desc: isUz
-        ? "Biz SGB V va SGB XI bo'yicha litsenziyalangan hamshiralik xizmatlarining to'liq spektrini taklif etamiz: tibbiy muolajalar va yaralarni davolashdan tortib, g'amxo'r parvarish va yaqinlarni huquqiy qo'llab-quvvatlashgacha."
+        ? "Rejadagi konsepsiya (tashkil etish bosqichida): NabiOta HomeCare GmbH kelajakda SGB V va SGB XI bo'yicha hamshiralik xizmatlarini ko'rsatishni maqsad qilgan."
         : isRu
-        ? "Мы предлагаем полный спектр лицензированных сестринских услуг по SGB V и SGB XI: от медицинских процедур и лечения ран до заботливого ухода и юридической поддержки близких."
+        ? "Планируемая концепция (в стадии создания, прием пациентов пока не ведется): проект NabiOta HomeCare GmbH предусматривает оказание сестринских услуг по SGB V и SGB XI после получения лицензий."
         : isEn
-        ? "We provide an exhaustive continuum of accredited home care services under SGB V and SGB XI: from complex clinical procedures and wound healing to personal hygiene and caregiver respite."
+        ? "Planned concept (currently in development, not yet operational): NabiOta HomeCare GmbH aims to deliver outpatient care services under SGB V and SGB XI upon statutory approval."
         : isTr
-        ? "Evde bakım hizmetimizin altı ana sütununu keşfedin: Hekim reçeteli tıbbi tedavi bakımından (SGB V) ve sertifikalı yara yönetiminden (ICW®), vücut bakımına (SGB XI) ve hasta yakınlarının yükünü hafifletmeye kadar."
+        ? "Planlanan konsept (kurulum aşamasındadır): NabiOta HomeCare GmbH ruhsatlandırma sonrasında SGB V ve SGB XI kapsamında evde bakım hizmetleri sunmayı hedeflemektedir."
         : isAr
-        ? "اكتشفوا الركائز الست لخدمات الرعاية المنزلية لدينا: من الرعاية الطبية العلاجية الموصوفة من الطبيب (SGB V) والإدارة المعتمدة للجروح (ICW®) إلى الرعاية الجسدية (SGB XI) والتخفيف الملموس عن الأسرة."
-        : "Entdecken Sie die sechs tragenden Säulen unserer ambulanten Versorgung: Von ärztlich verordneter Behandlungspflege (SGB V) über zertifiziertes Wundmanagement (ICW®) bis hin zu körperbezogener Pflege (SGB XI) und spürbarer Entlastung der Angehörigen.",
+        ? "مفهوم قيد التخطيط (قيد التأسيس ولا يعمل فعلياً بعد): تستهدف شركة NabiOta HomeCare GmbH تقديم خدمات الرعاية المنزلية وفق SGB V و SGB XI بعد الترخيص."
+        : "Geplantes Zielkonzept (derzeit im Aufbau, noch kein aktiver Pflegedienstbetrieb): Vorgesehen sind nach entsprechender Zulassung Leistungen nach SGB V, zertifiziertes Wundmanagement (ICW®) und Pflegeleistungen nach SGB XI.",
       openModalBtn: isUz ? "Muolajalar haqida batafsil" : isRu ? "Подробнее о процедурах" : isEn ? "View Details" : isTr ? "Detaylar ve Endikasyonlar" : isAr ? "التفاصيل ودواعي الاستعمال" : "Details & Indikationen",
     },
     sanitaetshausSection: {
@@ -116,16 +116,16 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
         ? "المتجر الطبي وتوفير المستلزمات الطبية والأجهزة المعينة"
         : "Sanitätshaus & Medizinische Hilfsmittelversorgung",
       desc: isUz
-        ? "NabiOta Sanitätshaus GmbH bemorlarni §§ 126, 127 SGB V bo'yicha Germaniyaning barcha sug'urta kassalari bilan to'g'ridan-to'g'ri hisob-kitob asosida zamonaviy ortopedik mahsulotlar, nogironlar aravachalari, funksional krovatlar va steril bog'lov materiallari bilan ta'minlaydi."
+        ? "Rejadagi konsepsiya (hali ochilmagan): NabiOta Sanitätshaus GmbH kelajakda §§ 126, 127 SGB V bo'yicha ortopedik buyumlar va reabilitatsiya texnikasi bilan ta'minlash uchun tayyorlanmoqda."
         : isRu
-        ? "NabiOta Sanitätshaus GmbH обеспечивает пациентов современными ортопедическими изделиями, инвалидными колясками, функциональными кроватями и стерильными перевязочными материалами по §§ 126, 127 SGB V с прямым расчетом со всеми страховыми кассами Германии."
+        ? "Планируемая концепция (салон пока не открыт): проект NabiOta Sanitätshaus GmbH готовится к будущему обеспечению пациентов ортопедическими изделиями и медтехникой после получения преквалификации по §§ 126, 127 SGB V."
         : isEn
-        ? "NabiOta Sanitätshaus GmbH provides high-grade orthopedic appliances, rehabilitation wheelchairs, specialized care beds, and sterile wound supplies pursuant to §§ 126, 127 SGB V, settling directly with all statutory and private health funds."
+        ? "Planned concept (not yet open): NabiOta Sanitätshaus GmbH is preparing future supply of orthopedic appliances and medical aids subject to statutory pre-qualification under §§ 126, 127 SGB V."
         : isTr
-        ? "NabiOta Sanitätshaus GmbH, §§ 126, 127 SGB V uyarınca tıbbi cihazlar, bakım yardımcıları ve sarf malzemelerinin güvenilir ve hızlı teminini garanti eder. Usta ortopedi teknolojisini hasta dostu lojistik ve doğrudan sandık anlaşmalarıyla birleştiriyoruz."
+        ? "Planlanan konsept (henüz açık değildir): NabiOta Sanitätshaus GmbH, §§ 126, 127 SGB V kapsamında ön yeterlilik sonrasında ortopedik ve tıbbi malzeme temini için hazırlanmaktadır."
         : isAr
-        ? "تضمن NabiOta Sanitätshaus GmbH التوريد السريع والموثوق للمستلزمات الطبية، أجهزة الرعاية المساعدة والمواد الاستهلاكية وفق §§ 126, 127 SGB V. نجمع بين مهارة الأجهزة التعويضية الحرفية واللوجستيات السريعة والتسوية المباشرة."
-        : "Die NabiOta Sanitätshaus GmbH garantiert eine verlässliche und schnelle Versorgung mit medizinischen Hilfsmitteln, Pflegehilfsmitteln und Verbrauchsartikeln gemäß §§ 126, 127 SGB V. Wir verbinden meisterhafte Orthopädietechnik mit patientenfreundlicher Logistik und direkter Kassenabrechnung.",
+        ? "مفهوم قيد التخطيط (لم يُفتح بعد): يجري الإعداد المستقبلي لشركة NabiOta Sanitätshaus GmbH لتوفير المستلزمات الطبية والأجهزة التعويضية وفق §§ 126, 127 SGB V."
+        : "Geplantes Zielkonzept (derzeit im Aufbau, noch kein aktiver Betrieb): Die NabiOta Sanitätshaus GmbH bereitet den künftigen Aufbau einer Versorgung mit medizinischen Hilfsmitteln gemäß §§ 126, 127 SGB V vorbehaltlich Präqualifizierung vor.",
       openModalBtn: isUz ? "Xususiyatlar va retsept" : isRu ? "Характеристики и рецепт" : isEn ? "Specs & Prescription" : isTr ? "Detaylar ve Reçete" : isAr ? "التفاصيل وطريقة الوصفة الطبية" : "Details & Verordnung",
     },
     pharmacySection: {
@@ -187,7 +187,7 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
             : isRu
             ? "Индивидуальный контроль взаимодействий лекарств, персональная фасовка (блистеризация) и круглосуточный резервный склад."
             : isEn
-            ? "Pharmacological interaction screening, unit-dose pouch packaging, and 24/7 emergency clinical drug depots."
+            ? "Pharmacological interaction screening, unit-dose pouch packaging, and emergency clinical drug depots (planned)."
             : isTr
             ? "İlaç etkileşim kontrolleri, kişiye özel dozaj paketleme (blisterleme), acil durum ilaç deposu ve hekimlerle doğrudan koordinasyon."
             : isAr
@@ -347,16 +347,16 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
           ? "تسوية مباشرة ومريحة مع كافة صناديق التأمين الصحي والرعاية القانونية والخاصة (SGB V & XI)"
           : "Direkte Abrechnung mit allen gesetzlichen und privaten Kassen (SGB V & XI)",
         isUz
-          ? "Favqulodda vaziyatlar uchun 24/7 kechayu kunduz navbatchilik aloqasi"
+          ? "Rejada: Favqulodda vaziyatlar uchun tizimli aloqa konsepsiyasi"
           : isRu
-          ? "Круглосуточная дежурная связь 24/7 для экстренных ситуаций"
+          ? "В планах: Структурированная дежурная связь для подопечных пациентов"
           : isEn
-          ? "24/7 emergency telephone response for acute medical concerns"
+          ? "Planned: Dedicated emergency telephone response concept for active clients"
           : isTr
-          ? "Akut sağlık değişimlerinde ve acil durumlarda 7/24 kesintisiz nöbetçi telefon hattı"
+          ? "Planlanan: Acil durumlar için yapılandırılmış nöbetçi iletişim hattı konsepti"
           : isAr
-          ? "خدمة اتصال وطوارئ هاتفية متاحة على مدار الساعة 24/7 للتعامل مع أي طارئ صحي"
-          : "Verlässliche 24/7 Rufbereitschaft bei akuten gesundheitlichen Veränderungen",
+          ? "قيد التخطيط: منظومة اتصال هاتفي للطوارئ لمرضى الرعاية المستقبليين"
+          : "Geplant: Strukturierte Rufbereitschaft bei gesundheitlichen Veränderungen",
       ],
     },
     commitment: {
@@ -651,16 +651,16 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
             ? "كيف يتم تنظيم الاستجابة للطوارئ والتواصل خارج أوقات العمل الرسمية؟"
             : "Wie ist die Erreichbarkeit außerhalb der regulären Zeiten geregelt?",
           a: isUz
-            ? "Barcha doimiy bemorlarimiz uchun 24/7 kechayu kunduz telefon liniyasi ishlaydi. Holat to'satdan yomonlashganda, navbatchi hamshira maslahat beradi yoki tezda uyga yetib keladi."
+            ? "Rejadagi konsepsiya: Bo'lim ishga tushgandan so'ng doimiy bemorlar uchun tizimli navbatchilik aloqa liniyasi tashkil etilishi ko'zda tutilgan."
             : isRu
-            ? "Для всех наших постоянных пациентов действует круглосуточная телефонная линия 24/7. В случае внезапного ухудшения состояния дежурная медсестра проконсультирует или оперативно приедет на дом."
+            ? "Планируемая концепция: после открытия службы ухода для постоянных подопечных предусмотрена организация круглосуточной дежурной телефонной связи."
             : isEn
-            ? "For registered clients, we provide a dedicated 24/7 emergency telephone hotline. In case of acute health changes or complications, our on-call nursing supervisor responds immediately."
+            ? "Target concept: Once the outpatient care service launches, a structured on-call nursing hotline is planned for registered clients."
             : isTr
-            ? "Düzenli hizmet verdiğimiz danışanlarımız için yılın 365 günü 24 saat nöbetçi telefon hattımız mevcuttur. Öngörülemeyen ani sağlık bozulmalarında veya acil durumlarda diplomalı bir uzman personelimize her an ulaşılabilir."
+            ? "Planlanan konsept: Evde bakım birimi faaliyete geçtiğinde düzenli danışanlar için nöbetçi telefon hattı oluşturulması planlanmaktadır."
             : isAr
-            ? "نوفر لمرضانا المسجلين خط طوارئ ومناوبة هاتفية يعمل على مدار الساعة 24/7 طوال 365 يوماً في السنة. وفي حالات التدهور الصحي المفاجئ، يكون ممرض متخصص متاحاً فوراً لتقديم الدعم أو التدخل."
-            : "Für unsere betreuten Klienten besteht eine 24-stündige Rufbereitschaft an 365 Tagen im Jahr. Bei unvorhergesehenen gesundheitlichen Verschlechterungen oder Notfällen ist jederzeit eine examinierte Fachkraft erreichbar.",
+            ? "المفهوم المستهدف: عند بدء تشغيل خدمة الرعاية، من المخطط توفير خط اتصال مناوب للمرضى المسجلين."
+            : "Geplantes Zielkonzept: Nach Betriebsaufnahme des Pflegedienstes ist eine strukturierte Rufbereitschaft durch examinierte Pflegefachkräfte für betreute Klienten vorgesehen.",
         },
         {
           q: isUz

@@ -255,12 +255,12 @@ const c = {
         uz: "Marshrutlarni rejalashtirish va mutaxassis hamshiralik rahbarligi",
       } as T,
       text: {
-        de: "Die Gesellschaft organisiert individuelle Bedarfserhebungen, Pflegeplanungen, Tourenplanungen und lückenlose Leistungsdokumentationen. Sie stellt die verantwortliche Pflegedienstleitung (PDL), kontinuierliche Fortbildungen, ein verbindliches Notfallkonzept und 24/7-Erreichbarkeit sicher.",
-        en: "The company structures personalized needs assessments, care schedules, optimized tour plans, and verifiable documentation. It guarantees licensed nursing directorship (PDL), regular staff training, and defined 24/7 emergency escalation pathways.",
-        ru: "Компания организует оценку потребностей, составление планов ухода, оптимизированные маршруты визитов и ведение документации. Обеспечивается руководство квалифицированной PDL, регулярное обучение персонала и круглосуточная готовность к экстренным вызовам.",
-        tr: "Şirket bireysel ihtiyaç tespitleri, bakım planlamaları, optimize edilmiş tur planları ve eksiksiz hizmet belgeleri düzenler. Sorumlu hemşirelik yönetimini (PDL), sürekli personel eğitimini, bağlayıcı bir acil durum konseptini ve 7/24 ulaşılabilirliği garanti eder.",
-        ar: "تنظم الشركة تقييم الاحتياجات الفردية، وخطط الرعاية، والجولات الميدانية، والتوثيق المعتمد، وتضمن إدارة تمريضية مؤهلة (PDL)، وتدريباً مستمراً، وبروتوكول طوارئ ملزماً وتواصلاً على مدار الساعة 24/7.",
-        uz: "Kompaniya individual ehtiyojlarni baholash, parvarish rejalarini tuzish, marshrutlarni optimallashtirish va to'liq hujjatlashtirishni amalga oshiradi. Mas'ul bosh hamshira (PDL) rahbarligi, xodimlarning muntazam malaka oshirishi, favqulodda vaziyatlar protokoli va 24/7 aloqa ta'minlanadi.",
+        de: "Im künftigen Zielkonzept (derzeit im Aufbau) organisiert die Gesellschaft individuelle Bedarfserhebungen, Pflege- und Tourenplanungen, verantwortliche Pflegedienstleitung (PDL) sowie strukturierte Erreichbarkeitskonzepte nach Betriebsaufnahme.",
+        en: "In its target concept (currently in development), the company structures personalized needs assessments, care schedules, optimized tour plans, licensed nursing directorship (PDL), and structured escalation pathways upon launch.",
+        ru: "В целевой концепции (в стадии создания) предусмотрены оценка потребностей, составление планов ухода и маршрутов визитов, руководство PDL и структурированная дежурная связь после открытия службы.",
+        tr: "Hedef konseptte (kurulum aşamasında) şirket bireysel ihtiyaç tespitleri, bakım planlamaları, sorumlu hemşirelik yönetimi (PDL) ve faaliyete geçiş sonrası yapılandırılmış iletişim hatları planlamaktadır.",
+        ar: "في المفهوم المستهدف (قيد التأسيس)، تخطط الشركة لتنظيم تقييم الاحتياجات، وخطط الرعاية والجولات، وإدارة التمريض المؤهلة (PDL)، ومنظومة طوارئ منظمة بعد بدء التشغيل.",
+        uz: "Maqsadli konsepsiyada (tashkil etish bosqichida) kompaniya xizmat ishga tushgandan so'ng individual ehtiyojlarni baholash, parvarish rejalari, mas'ul bosh hamshira (PDL) rahbarligi va tizimli aloqani yo'lga qo'yishni rejalashtirmoqda.",
       } as T,
     },
     {

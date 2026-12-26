@@ -330,11 +330,11 @@ export function getMedizinischeFachbereicheTranslations(locale: SupportedLocale 
     stats: [
       {
         value: "2 MVZ",
-        label: isUz ? "MVZ ixtisoslashgan markazlari" : isRu ? "Специализированных центра" : isEn ? "Specialist MVZs" : isTr ? "MVZ Uzmanlık Merkezi" : isAr ? "مراكز MVZ تخصصية" : "MVZ Facharztzentren",
+        label: isUz ? "Rejadagi MVZ markazlari" : isRu ? "MVZ-концепта в планах" : isEn ? "Planned MVZ Concepts" : isTr ? "Planlanan MVZ Merkezi" : isAr ? "مراكز MVZ قيد التخطيط" : "Geplante MVZ-Konzepte",
       },
       {
         value: "§ 30",
-        label: isUz ? "Klinika ruxsatnomasi (GewO)" : isRu ? "Клиника (GewO)" : isEn ? "Inpatient Clinic (GewO)" : isTr ? "Klinik Ruhsatı (GewO)" : isAr ? "ترخيص مستشفى (GewO)" : "Klinikzulassung (GewO)",
+        label: isUz ? "Rejadagi klinika (GewO)" : isRu ? "Планируемая клиника (GewO)" : isEn ? "Planned Clinic (GewO)" : isTr ? "Planlanan Klinik (GewO)" : isAr ? "مستشفى قيد التخطيط (GewO)" : "Geplante Klinik (GewO)",
       },
       {
         value: "§ 95",
@@ -345,32 +345,32 @@ export function getMedizinischeFachbereicheTranslations(locale: SupportedLocale 
     entities: [
       {
         tag: "MVZ 1",
-        title: isUz ? "Terapiya va oilaviy MVZ" : isRu ? "MVZ Терапии и семейной медицины" : isEn ? "MVZ Primary Care & Internal Medicine" : isTr ? "Dahiliye ve Birinci Basamak MVZ" : isAr ? "مركز MVZ للرعاية الأولية والباطنة" : "MVZ Hausärztlich / Internistisch",
-        sub: isUz ? "Ambulator asosiy va ixtisoslashgan yordam" : isRu ? "Амбулаторная помощь" : isEn ? "Outpatient Primary Care" : isTr ? "Ayakta Temel ve Uzmanlık Bakımı" : isAr ? "رعاية تخصصية وعامة للعيادات الخارجية" : "Ambulante Grund- & Schwerpunktversorgung",
+        title: isUz ? "Terapiya va oilaviy MVZ (Rejada)" : isRu ? "MVZ Терапии и семейной медицины (В планах)" : isEn ? "MVZ Primary Care & Internal Medicine (Planned)" : isTr ? "Dahiliye ve Birinci Basamak MVZ (Planlanan)" : isAr ? "مركز MVZ للرعاية الأولية والباطنة (قيد التخطيط)" : "MVZ Hausärztlich / Internistisch (Im Aufbau)",
+        sub: isUz ? "Rejadagi ambulator yordam (hali ochilmagan)" : isRu ? "В стадии планирования (прием не ведется)" : isEn ? "Planned Outpatient Care (In Development)" : isTr ? "Planlanan Ayakta Bakım (Kurulumda)" : isAr ? "قيد التخطيط والتأسيس (لا يوجد استقبال بعد)" : "Geplante Versorgung (derzeit im Aufbau)",
         items: [
-          isUz ? "Umumiy tibbiyot va oilaviy shifokorlik yordami" : isRu ? "Семейная медицина и первичная помощь" : isEn ? "General Practice & Family Medicine" : isTr ? "Genel tıp ve aile hekimliği hizmetleri" : isAr ? "الطب العام وخدمات طب الأسرة" : "Allgemeinmedizin & Hausärztliche Versorgung",
-          isUz ? "Ichki kasalliklar, kardiologiya va diabetologiya" : isRu ? "Внутренние болезни, кардиология и диабет" : isEn ? "Internal Medicine, Cardiology & Diabetes" : isTr ? "İç hastalıkları, kardiyoloji ve diyabetoloji" : isAr ? "الأمراض الباطنية، طب القلب والسكري" : "Innere Medizin, Kardiologie & Diabetologie",
-          isUz ? "Profilaktika tibbiyoti, chek-aplar va DMP dasturlari" : isRu ? "Профилактические чекапы и программы DMP" : isEn ? "Check-ups & Chronic Disease Programs (DMP)" : isTr ? "Önleyici tıp, check-up ve DMP programları" : isAr ? "الطب الوقائي، الفحوصات الشاملة وبرامج DMP" : "Präventionsmedizin, Check-ups & DMP-Programme",
+          isUz ? "Rejada: Umumiy tibbiyot va oilaviy shifokorlik yordami" : isRu ? "В планах: Семейная медицина и первичная помощь" : isEn ? "Planned: General Practice & Family Medicine" : isTr ? "Planlanan: Genel tıp ve aile hekimliği hizmetleri" : isAr ? "قيد التخطيط: الطب العام وخدمات طب الأسرة" : "Geplant: Allgemeinmedizin & Hausärztliche Versorgung",
+          isUz ? "Rejada: Ichki kasalliklar, kardiologiya va diabetologiya" : isRu ? "В планах: Внутренние болезни, кардиология и диабет" : isEn ? "Planned: Internal Medicine, Cardiology & Diabetes" : isTr ? "Planlanan: İç hastalıkları, kardiyoloji ve diyabetoloji" : isAr ? "قيد التخطيط: الأمراض الباطنية والقلب والسكري" : "Geplant: Innere Medizin, Kardiologie & Diabetologie",
+          isUz ? "Rejada: Profilaktika tibbiyoti va DMP dasturlari" : isRu ? "В планах: Профилактические чекапы и программы DMP" : isEn ? "Planned: Check-ups & Chronic Disease Programs (DMP)" : isTr ? "Planlanan: Önleyici tıp, check-up ve DMP" : isAr ? "قيد التخطيط: الفحوصات الشاملة وبرامج DMP" : "Geplant: Präventionsmedizin, Check-ups & DMP",
         ],
       },
       {
-        tag: "MVZ 2",
-        title: isUz ? "Jarrohlik va anesteziologiya MVZ" : isRu ? "MVZ Хирургии и анестезиологии" : isEn ? "MVZ Surgery & Anesthesiology" : isTr ? "Cerrahi ve Anesteziyoloji MVZ" : isAr ? "مركز MVZ للجراحة والتخدير" : "MVZ Chirurgie & Anästhesiologie",
-        sub: isUz ? "Ixtisoslashtirilgan jarrohlik yo'nalishlari" : isRu ? "Специализированная хирургия" : isEn ? "Specialized Surgical Care" : isTr ? "Uzmanlaşmış Cerrahi Disiplinler" : isAr ? "تخصصات جراحية دقيقة" : "Operative Spezialdisziplinen",
+        tag: "MVZ 2 · Aktiv: Praxis Neurochirurgie",
+        title: isUz ? "Neyroxirurgiya amaliyoti (Faol) · Jarrohlik MVZ (Rejada)" : isRu ? "Праксис нейрохирургии (Активен) · MVZ Хирургии (В планах)" : isEn ? "Neurosurgery Practice (Active) · MVZ Surgery (Planned)" : isTr ? "Nöroşirürji Pratiği (Aktif) · Cerrahi MVZ (Planlanan)" : isAr ? "عيادة جراحة الأعصاب (نشطة) · MVZ الجراحة (قيد التخطيط)" : "Praxis Neurochirurgie (Aktiv) · Chirurgie-MVZ (Im Aufbau)",
+        sub: isUz ? "Faol amaliyot: my-bandscheibe.de · Kengaytirilgan MVZ rejada" : isRu ? "Активный прием: my-bandscheibe.de · Расширение до MVZ в планах" : isEn ? "Active care: my-bandscheibe.de · Expanded MVZ in development" : isTr ? "Aktif hizmet: my-bandscheibe.de · MVZ kurulum aşamasında" : isAr ? "رعاية نشطة عبر my-bandscheibe.de · التوسع قيد التخطيط" : "Aktiv: my-bandscheibe.de · Weiteres MVZ im Aufbau",
         items: [
-          isUz ? "Ortopediya va jarohat jarrohligi" : isRu ? "Ортопедия и травматологическая хирургия" : isEn ? "Orthopedics & Trauma Surgery" : isTr ? "Ortopedi ve travmatoloji cerrahisi" : isAr ? "جراحة العظام والإصابات والحوادث" : "Orthopädie & Unfallchirurgie",
-          isUz ? "Neyroxirurgiya (umurtqa pog'onasi va og'riq terapiyasi)" : isRu ? "Нейрохирургия (позвоночник и боль)" : isEn ? "Neurosurgery (Spine & Pain Therapy)" : isTr ? "Beyin ve sinir cerrahisi (omurga ve ağrı tedavisi)" : isAr ? "جراحة الأعصاب (العمود الفقري وعلاج الألم)" : "Neurochirurgie (Wirbelsäule & Schmerztherapie)",
-          isUz ? "Plastik jarrohlik va ambulator operatsiyalar (AOP)" : isRu ? "Пластическая и амбулаторные операции (AOP)" : isEn ? "Plastic Surgery & Outpatient ORs (AOP)" : isTr ? "Plastik cerrahi ve günübirlik ameliyatlar (AOP)" : isAr ? "الجراحة التجميلية والجراحات اليومية (AOP)" : "Plastische Chirurgie & Ambulantes Operieren (AOP)",
+          isUz ? "Hozir faol: Neyroxirurgiya (umurtqa pog'onasi va og'riq terapiyasi)" : isRu ? "Работает сейчас: Нейрохирургия (позвоночник и терапия боли)" : isEn ? "Currently Active: Neurosurgery (Spine & Pain Therapy)" : isTr ? "Halihazırda aktif: Beyin ve sinir cerrahisi (omurga ve ağrı)" : isAr ? "نشط حالياً: جراحة الأعصاب (العمود الفقري وعلاج الألم)" : "Bereits aktiv: Neurochirurgie (Wirbelsäule & Schmerztherapie)",
+          isUz ? "Rejada: Ortopediya va jarohat jarrohligi (MVZ bosqichida)" : isRu ? "В планах: Ортопедия и травматологическая хирургия (в составе MVZ)" : isEn ? "Planned: Orthopedics & Trauma Surgery (MVZ expansion)" : isTr ? "Planlanan: Ortopedi ve travmatoloji cerrahisi" : isAr ? "قيد التخطيط: جراحة العظام والحوادث" : "Geplant: Orthopädie & Unfallchirurgie (MVZ-Ausbau)",
+          isUz ? "Rejada: Plastik jarrohlik va ambulator operatsiyalar (AOP)" : isRu ? "В планах: Пластическая хирургия и амбулаторные операции (AOP)" : isEn ? "Planned: Plastic Surgery & Outpatient ORs (AOP)" : isTr ? "Planlanan: Plastik cerrahi ve günübirlik ameliyatlar" : isAr ? "قيد التخطيط: الجراحة التجميلية والجراحات اليومية" : "Geplant: Plastische Chirurgie & Ambulantes Operieren (AOP)",
         ],
       },
       {
         tag: "Klinik",
         title: "NabiOta® Clinics Germany GmbH",
-        sub: isUz ? "Statsionar yordam (§ 30 GewO)" : isRu ? "Стационарная клиника (§ 30 GewO)" : isEn ? "Inpatient Clinic (§ 30 GewO)" : isTr ? "Yatarak Tedavi (§ 30 GewO)" : isAr ? "رعاية الأقسام الداخلية (§ 30 GewO)" : "Stationäre Versorgung (§ 30 GewO)",
+        sub: isUz ? "Rejadagi statsionar yordam (§ 30 GewO)" : isRu ? "Планируемая клиника (§ 30 GewO)" : isEn ? "Planned Inpatient Clinic (§ 30 GewO)" : isTr ? "Planlanan Yatarak Tedavi (§ 30 GewO)" : isAr ? "مستشفى قيد التخطيط (§ 30 GewO)" : "Geplante stationäre Versorgung (§ 30 GewO)",
         items: [
-          isUz ? "Statsionar operatsiya xonalari va yotoq o'rinli bo'limlar" : isRu ? "Операционные блоки и коечные палаты" : isEn ? "Inpatient Operating Suites & Ward Beds" : isTr ? "Yataklı ameliyathane kompleksleri ve servis odaları" : isAr ? "غرف عمليات سريرية وأجنحة تنويم مجهزة" : "Stationäre OP-Säle & bettenführende Stationen",
-          isUz ? "Operatsiyadan keyingi kuzatuv va og'riq terapiyasi" : isRu ? "Круглосуточный послеоперационный мониторинг" : isEn ? "24/7 Post-Surgical Clinical Monitoring" : isTr ? "Ameliyat sonrası 7/24 izlem ve ağrı yönetimi" : isAr ? "مراقبة طبية وعلاج للألم على مدار الساعة بعد الجراحة" : "Postoperative Überwachung & Schmerztherapie",
-          isUz ? "Hamkorliklar va ta'minot shartnomalari (§ 108/109 SGB V)" : isRu ? "Интеграция с больничным планом (§ 108/109 SGB V)" : isEn ? "Hospital Plan Integration (§ 108/109 SGB V)" : isTr ? "İş birlikleri ve hizmet anlaşmaları (§ 108/109 SGB V)" : isAr ? "شراكات وعقود تقديم الرعاية (§ 108/109 SGB V)" : "Kooperationen & Versorgungsverträge (§ 108/109 SGB V)",
+          isUz ? "Rejada: Statsionar operatsiya xonalari va yotoq o'rinli bo'limlar" : isRu ? "В планах: Операционные блоки и коечные палаты (после лицензирования)" : isEn ? "Planned: Inpatient Operating Suites & Ward Beds (upon approval)" : isTr ? "Planlanan: Yataklı ameliyathane ve servis odaları" : isAr ? "قيد التخطيط: غرف عمليات وأجنحة تنويم مجهزة" : "Geplant: Stationäre OP-Säle & bettenführende Stationen",
+          isUz ? "Rejada: Operatsiyadan keyingi kuzatuv va og'riq terapiyasi" : isRu ? "В планах: Послеоперационный мониторинг (концепция)" : isEn ? "Planned: Post-Surgical Clinical Monitoring Concept" : isTr ? "Planlanan: Ameliyat sonrası izlem ve ağrı yönetimi" : isAr ? "قيد التخطيط: مراقبة طبية وعلاج للألم بعد الجراحة" : "Geplant: Postoperative Überwachung & Schmerztherapie",
+          isUz ? "Rejada: Hamkorliklar va ta'minot shartnomalari (§ 108/109 SGB V)" : isRu ? "В планах: Интеграция с больничным планом (§ 108/109 SGB V)" : isEn ? "Planned: Hospital Plan Integration (§ 108/109 SGB V)" : isTr ? "Planlanan: İş birlikleri ve hizmet anlaşmaları (§ 108/109 SGB V)" : isAr ? "قيد التخطيط: شراكات وعقود رعاية (§ 108/109 SGB V)" : "Geplant: Kooperationen & Versorgungsverträge (§ 108/109 SGB V)",
         ],
       },
     ],
@@ -492,16 +492,16 @@ export function getMedizinischeFachbereicheTranslations(locale: SupportedLocale 
       {
         icon: TeamSpecialistsIcon,
         label: isUz
-          ? "100+ Mutaxassislar"
+          ? "Faol neyroxirurgiya amaliyoti"
           : isRu
-          ? "100+ Специалистов"
+          ? "Действующий праксис"
           : isEn
-          ? "100+ Specialists"
+          ? "Active Neurosurgery"
           : isTr
-          ? "100+ Uzman Hekim"
+          ? "Aktif Nöroşirürji"
           : isAr
-          ? "+100 طبيب واستشاري"
-          : "100+ Spezialistinnen & Spezialisten",
+          ? "جراحة الأعصاب النشطة"
+          : "Aktive Praxis Neurochirurgie",
       },
       {
         icon: TechNodesIcon,

@@ -1521,7 +1521,7 @@ export function getBeratungPageTranslations(locale: SupportedLocale = "de") {
               "High-efficiency building design certified to German KfW 40 QNG sustainable benchmarks",
               "Turnkey interior FF&E procurement, smart access control, and electronic lock systems",
               "Seamless operational alignment with NabiOta Medical Recruitment relocation schedules",
-              "Digital tenant management, automated utility metering, and 24/7 facility caretaker response",
+              "Digital tenant management, automated utility metering, and structured facility caretaker support",
             ]
           : isTr
           ? [
@@ -2072,7 +2072,7 @@ export function getBeratungPageTranslations(locale: SupportedLocale = "de") {
         : isAr
         ? "عن مشروعكم الطبي."
         : "über Ihr Projekt sprechen.",
-      phone: "+49 2161 4794000",
+      phone: "+49 2161 9170018",
       email: "kontakt@nabiota-holding.de",
       location: isUz
         ? "Myonxengladbax, Germaniya"

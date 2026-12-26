@@ -48,6 +48,7 @@ import {
   type CareServiceModalData,
 } from "@/data/care-services";
 import { getPflegePageTranslations } from "@/data/translations/pflege-page";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 
 interface Props {
   locale?: SupportedLocale;
@@ -123,6 +124,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
           </div>
 
           <Container size="wide" className="relative z-10">
+            <PlanningNoticeBanner locale={locale} variant="planned" className="mb-10" />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               {/* Left Column: Image of Nurse caring for senior */}
               <div className="lg:col-span-6 relative aspect-[16/11] sm:aspect-[4/3] rounded-3xl overflow-hidden shadow-xl border border-forest-900/10">
@@ -268,6 +270,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
           </div>
 
           <Container size="wide" className="relative z-10">
+            <PlanningNoticeBanner locale={locale} variant="planned" className="mb-10" />
             <div className="max-w-3xl mb-12 sm:mb-16">
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] text-white font-normal leading-tight mb-4">
                 {t.verbund.title}
@@ -346,6 +349,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
           </div>
 
           <Container size="wide" className="relative z-10">
+            <PlanningNoticeBanner locale={locale} variant="planned" className="mb-10" />
             <div className="max-w-6xl mx-auto space-y-7 sm:space-y-8">
               {/* Header */}
               <div className="max-w-2xl">

@@ -185,7 +185,7 @@ const c = {
       } as T,
       desc: {
         de: "Beschaffung und Bereitstellung diagnostischer Geräte einschließlich Wartungsorganisation, Funktionskontrollen und technischer Betreuung.",
-        en: "Procurement and commissioning of high-end modalities, proactive maintenance regimes, calibration, and 24/7 technical monitoring.",
+        en: "Procurement and preparation of diagnostic modalities, structured maintenance regimes, calibration, and ongoing technical support.",
         ru: "Закупка и ввод в эксплуатацию экспертной техники, организация сервисного техобслуживания, поверок и технической поддержки.",
         tr: "Tanı cihazlarının temini ve sağlanması; bakım organizasyonu, fonksiyonel kontroller ve sürekli teknik destek.",
         ar: "شراء وتشغيل أجهزة التشخيص الحديثة، وإدارة الصيانة الدورية واختبارات الكفاءة والدعم الفني.",

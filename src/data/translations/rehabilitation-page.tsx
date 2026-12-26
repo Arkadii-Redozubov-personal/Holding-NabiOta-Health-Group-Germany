@@ -142,16 +142,16 @@ export function getRehabilitationPageTranslations(locale: SupportedLocale = "de"
   const heroData = {
     title: isUz ? "Reabilitatsiya" : isRu ? "Реабилитация" : isEn ? "Rehabilitation" : isTr ? "Rehabilitasyon ve Terapi" : isAr ? "إعادة التأهيل والعلاج الطبيعي" : "Rehabilitation",
     desc: isUz
-      ? "NabiOta® Reabilitatsiya va Terapiya Markazi to'laqonli hayotga tez va xavfsiz qaytish uchun dalillarga asoslangan fizioterapiya, robotlashtirilgan yurish mashqlari, gidroterapiya va individual tiklanish protokollarini birlashtiradi."
+      ? "Rejadagi konsepsiya (tashkil etish bosqichida, hali faol emas): NabiOta® Reabilitatsiya va Terapiya Markazi kelajakda dalillarga asoslangan fizioterapiya, robotlashtirilgan yurish mashqlari va individual tiklanish dasturlarini birlashtirishni maqsad qilgan."
       : isRu
-      ? "NabiOta® Rehabilitation & Therapy Center объединяет доказательную физиотерапию, роботизированную тренировку ходьбы, гидротерапию и индивидуальные протоколы восстановления для быстрого и безопасного возвращения к полноценной жизни."
+      ? "Планируемая концепция (в стадии разработки, прием пациентов пока не ведется): проект NabiOta® Rehabilitation & Therapy ориентирован на доказательную физиотерапию, роботизированную тренировку ходьбы и индивидуальные программы восстановления после получения лицензий."
       : isEn
-      ? "NabiOta® Rehabilitation & Therapy Center combines evidence-based physiotherapy, robotic gait training, hydrotherapy, and personalized reconditioning programs for a rapid, sustainable return to mobility and independence."
+      ? "Planned concept (currently in development, not yet treating patients): NabiOta® Rehabilitation & Therapy aims to combine evidence-based physiotherapy, robotic gait training, and personalized reconditioning programs once licensed."
       : isTr
-      ? "NabiOta® Rehabilitasyon ve Terapi Merkezi; ameliyatlar, spor yaralanmaları ve nörolojik rahatsızlıklar sonrasında hastalarımıza eşlik eder. Kanıta dayalı fizyoterapi, robotik yürüme sistemleri, AlterG® ve kişiselleştirilmiş programlarla hareket kabiliyetinizi kalıcı olarak yeniden kazandırıyoruz."
+      ? "Planlanan konsept (kurulum aşamasındadır, henüz aktif hasta kabulü yoktur): NabiOta® Rehabilitasyon ve Terapi Merkezi ruhsat süreci sonrası kanıta dayalı fizyoterapi ve kişiselleştirilmiş programlar sunmayı hedeflemektedir."
       : isAr
-      ? "يرافق مركز NabiOta® لإعادة التأهيل والعلاج الطبيعي المرضى بعد التدخلات الجراحية، الإصابات الرياضية والحالات العصبية. من خلال العلاج الطبيعي القائم على الأدلة، التدريب الروبوتي على المشي (AlterG®)، والبرامج التأهيلية الفردية، نستعيد حركتكم واستقلاليتكم البدنية بشكل مستدام."
-      : "Das NabiOta® Rehabilitations- und Therapiezentrum begleitet Patienten nach operativen Eingriffen, Sportverletzungen und bei neurologischen Leiden. Mit evidenzbasierten Methoden, robotischer Gerätetechnik und persönlicher Betreuung stellen wir Ihre Mobilität nachhaltig wieder her.",
+      ? "مفهوم قيد التخطيط (قيد التأسيس ولم يبدأ استقبال المرضى بعد): يهدف مشروع مركز NabiOta® للتأهيل والعلاج الطبيعي إلى دمج العلاج القائم على الأدلة وبرامج التأهيل بعد استكمال التراخيص."
+      : "Geplantes Zielkonzept (derzeit im Aufbau, noch kein aktiver Betrieb): Das künftige NabiOta® Rehabilitations- und Therapiezentrum soll nach Erteilung der Kassenzulassungen evidenzbasierte Physiotherapie und gerätegestützte Therapiekonzepte verbinden.",
   };
 
   const heroBadges = [
@@ -167,8 +167,8 @@ export function getRehabilitationPageTranslations(locale: SupportedLocale = "de"
     },
     {
       icon: <ShieldCheck className="w-6 h-6 text-[#ECCF96]" />,
-      title: isUz ? "Barcha sug'urtalar" : isRu ? "Все кассы" : isEn ? "Insurance Covered" : isTr ? "Tüm Sigortalar" : isAr ? "جميع جهات التأمين" : "Alle Kassen",
-      sub: "GKV, PKV, BG & DRV",
+      title: isUz ? "Rejada / Tashkil etilmoqda" : isRu ? "В стадии планирования" : isEn ? "Planned / In Setup" : isTr ? "Planlama Aşamasında" : isAr ? "قيد التخطيط والتأسيس" : "In Planung / Aufbau",
+      sub: isUz ? "Kassalar ruxsati kutilmoqda" : isRu ? "Целевые допуски (GKV/PKV/DRV)" : isEn ? "Target Fund Accreditations" : isTr ? "Hedeflenen Kurum Anlaşmaları" : isAr ? "اعتمادات مستهدفة عند الافتتاح" : "Zulassung in Vorbereitung",
     },
   ];
 

@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import type { SupportedLocale } from "@/lib/i18n";
 import type { RecruitmentPillar } from "@/types/career";
 import { getCareerTranslation } from "@/data/career-translations";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 import {
   CareerApplicationForm,
   CareerHero,
@@ -17,8 +18,6 @@ import {
 import {
   ArrowRight,
   Building2,
-  ChevronLeft,
-  ChevronRight,
   FileText,
   Plane,
   Search,
@@ -31,9 +30,6 @@ interface CareerPageComponentProps {
 }
 
 export function CareerPageComponent({ locale = "de" }: CareerPageComponentProps) {
-  // Testimonials state for interactive slider
-  const [activeTestimonial, setActiveTestimonial] = useState(0);
-
   // Application form state
   const [selectedPosition, setSelectedPosition] = useState("");
   const [formSubmitted, setFormSubmitted] = useState(false);
@@ -144,6 +140,7 @@ export function CareerPageComponent({ locale = "de" }: CareerPageComponentProps)
         {/* ── SECTION 2: UNSERE MISSION (Matching Reference with Executive Calligraphy) ────── */}
         <section className="py-12 sm:py-16 bg-[#FCFAF7]">
           <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+            <PlanningNoticeBanner locale={locale} variant="mixed" className="mb-10" />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               <div className="lg:col-span-6 space-y-6">
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] text-forest-950 font-normal leading-tight">
@@ -423,82 +420,6 @@ export function CareerPageComponent({ locale = "de" }: CareerPageComponentProps)
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ── SECTION 9: EMPLOYEE TESTIMONIAL ────── */}
-        <section className="py-12 sm:py-14 lg:py-16 bg-[#FAF7F2] border-t border-[#EDE7D9]">
-          <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-14 px-4 sm:px-6">
-              <div className="text-7xl sm:text-8xl lg:text-9xl font-serif text-[#C5A56A]/60 select-none leading-none -mb-6 md:mb-0 flex-shrink-0 font-normal drop-shadow-xs">
-                ““
-              </div>
-
-              <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden border-2 border-[#C5A56A] shadow-md flex-shrink-0">
-                <Image
-                  src={t.testimonials[activeTestimonial].avatar}
-                  alt={t.testimonials[activeTestimonial].author}
-                  fill
-                  className="object-cover object-center"
-                />
-              </div>
-
-              <div className="flex-1 text-center md:text-left space-y-3">
-                <p className="font-serif italic text-lg sm:text-xl lg:text-2xl text-forest-950 leading-[1.5]">
-                  {t.testimonials[activeTestimonial].quote}
-                </p>
-
-                <div>
-                  <h4 className="font-serif font-bold text-base sm:text-lg text-forest-950">
-                    {t.testimonials[activeTestimonial].author}
-                  </h4>
-                  <p className="text-xs sm:text-sm text-[#717A73] mt-0.5">
-                    {t.testimonials[activeTestimonial].role}
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-3.5 flex-shrink-0 pt-2 md:pt-0">
-                <div className="flex items-center gap-1.5 mr-2">
-                  {t.testimonials.map((_, i) => (
-                    <button
-                      key={i}
-                      onClick={() => setActiveTestimonial(i)}
-                      aria-label={`Testimonial ${i + 1}`}
-                      className={`h-2.5 rounded-full transition-all ${
-                        activeTestimonial === i
-                          ? "w-7 bg-[#C5A56A]"
-                          : "w-2.5 bg-[#D8D2C2] hover:bg-[#B3AB98]"
-                      }`}
-                    />
-                  ))}
-                </div>
-
-                <button
-                  onClick={() =>
-                    setActiveTestimonial((prev) =>
-                      prev === 0 ? t.testimonials.length - 1 : prev - 1
-                    )
-                  }
-                  aria-label="Previous Testimonial"
-                  className="w-12 h-12 rounded-full border-2 border-[#C5A56A]/80 bg-white hover:bg-[#C5A56A] text-[#142318] hover:text-white shadow-md hover:shadow-lg transition-all duration-200 flex items-center justify-center cursor-pointer group active:scale-95"
-                >
-                  <ChevronLeft className="w-5 h-5 group-hover:scale-110 transition-transform" strokeWidth={2.2} />
-                </button>
-
-                <button
-                  onClick={() =>
-                    setActiveTestimonial((prev) =>
-                      prev === t.testimonials.length - 1 ? 0 : prev + 1
-                    )
-                  }
-                  aria-label="Next Testimonial"
-                  className="w-12 h-12 rounded-full border-2 border-[#C5A56A]/80 bg-white hover:bg-[#C5A56A] text-[#142318] hover:text-white shadow-md hover:shadow-lg transition-all duration-200 flex items-center justify-center cursor-pointer group active:scale-95"
-                >
-                  <ChevronRight className="w-5 h-5 group-hover:scale-110 transition-transform" strokeWidth={2.2} />
-                </button>
               </div>
             </div>
           </div>

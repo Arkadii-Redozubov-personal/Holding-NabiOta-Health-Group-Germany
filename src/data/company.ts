@@ -40,14 +40,14 @@ export const corporateStats: StatItemData[] = [
     sublabel: "NabiOta® Health Group",
   },
   {
-    value: "10",
-    label: "Unternehmensbereiche",
-    sublabel: "Spezialisierte Gesellschaften",
+    value: "6+",
+    label: "Bereiche im Aufbau",
+    sublabel: "Geplante Gesellschaften",
   },
   {
-    value: "100+",
-    label: "Experten im Netzwerk",
-    sublabel: "Medizinische Fachkräfte",
+    value: "Aktiv",
+    label: "Praxis Neurochirurgie",
+    sublabel: "MG · Viersen · Düsseldorf",
   },
   {
     value: "∞",

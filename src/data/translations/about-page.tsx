@@ -256,18 +256,18 @@ export function getBaseAboutPageTranslations(locale: SupportedLocale) {
       : isAr
       ? "قطاعات ووحدات تشغيلية"
       : "Unternehmensbereiche & Einheiten",
-    stat3Num: "100+",
+    stat3Num: isUz ? "Faol" : isRu ? "Активен" : isEn ? "Active" : isTr ? "Aktif" : isAr ? "نشطة" : "Aktiv",
     stat3Label: isUz
-      ? "Hamkorlik tarmog'i"
+      ? "Neyroxirurgiya hamkor amaliyoti"
       : isRu
-      ? "Партнерская сеть"
+      ? "Праксис нейрохирургии (партнер)"
       : isEn
-      ? "Partner network"
+      ? "Neurosurgery partner practice"
       : isTr
-      ? "Ağ Ortakları"
+      ? "Aktif Nöroşirürji Muayenehanesi"
       : isAr
-      ? "شريكاً في الشبكة الطبية"
-      : "Partner im Netzwerk",
+      ? "عيادة جراحة الأعصاب النشطة"
+      : "Praxis für Neurochirurgie",
     stat4Num: isUz ? "Yagona" : isRu ? "Одна" : isEn ? "One" : isTr ? "Tek" : isAr ? "رسالة" : "Eine",
     stat4Label: isUz
       ? "Sog'lom kelajak yo'lidagi umumiy missiya"

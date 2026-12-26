@@ -131,16 +131,16 @@ export function getDiagnostikPageTranslations(locale: SupportedLocale = "de") {
       ? "تقنيات فائقة الدقة لتشخيص سريري موثوق"
       : "Präzisionstechnologie für fundierte Befunde",
     description: isUz
-      ? "NabiOta® Diagnostics GmbH Germaniya klinik standartlari asosida yuqori aniqlikdagi nurlanish, neyrofiziologiya va laboratoriya diagnostikasining to'liq spektrini taqdim etadi: 3-Tesla MRT, kam dozali KT, raqamli rentgen, EMG/ENG/EEG hamda tezkor POCT laboratoriya tahlillari."
+      ? "Rejadagi konsepsiya (tashkil etish bosqichida, hali faol emas): NabiOta® Diagnostics GmbH kelajakda 3-Tesla MRT, kam dozali KT va raqamli rentgen texnologiyalarini joriy etishni rejalashtirmoqda."
       : isRu
-      ? "NabiOta® Diagnostics GmbH предоставляет полный спектр высокоточной лучевой, нейрофизиологической и лабораторной диагностики: 3-Тесла МРТ, низкодозовая КТ, цифровой рентген, ЭМГ/ЭНГ/ЭЭГ и экспресс-тестирование POCT по немецким стандартам."
+      ? "Планируемая концепция (в стадии создания, прием пациентов пока не ведется): проект NabiOta® Diagnostics GmbH предусматривает запуск лучевой, нейрофизиологической и лабораторной диагностики после получения лицензий."
       : isEn
-      ? "NabiOta® Diagnostics GmbH delivers university-grade medical imaging, neurophysiology, and clinical laboratory testing: 3-Tesla wide-bore MRI, low-dose CT, digital radiography, EMG/ENG/EEG, and rapid POCT analysis according to rigorous German clinical standards."
+      ? "Planned concept (currently in setup, no active patient diagnostics yet): NabiOta® Diagnostics GmbH is developing a target concept for 3-Tesla MRI, low-dose CT, digital radiography, and EMG/ENG/EEG."
       : isTr
-      ? "NabiOta® Diagnostics GmbH, üniversite standartlarında kapsamlı radyolojik, nörofizyolojik ve laboratuvar tanı hizmetleri sunmaktadır: Düşük dozlu BT, 3-Tesla Manyetik Rezonans (MR), tam dijital röntgen, EMG/ENG/EEG ve Alman kalite standartlarına uygun hızlı POCT test lojistiği."
+      ? "Planlanan konsept (kurulum aşamasındadır, henüz aktif hizmet yoktur): NabiOta® Diagnostics GmbH, ruhsatlandırma sonrasında 3-Tesla MR, düşük doz BT ve dijital röntgen sunmayı hedeflemektedir."
       : isAr
-      ? "تقدم شركة NabiOta® Diagnostics GmbH منظومة متكاملة من التشخيص الإشعاعي، الفسيولوجيا العصبية والتحاليل المخبرية بمستوى جامعي رفيع: تصوير مقطعي محوسب (CT) منخفض الجرعة، رنين مغناطيسي 3 تسلا، أشعة سينية رقمية بالكامل، وتخطيط الأعصاب والعضلات (EMG/ENG/EEG)، مع لوجستيات الفحوصات الفورية (POCT) المعتمدة وفق المعايير الألمانية الصارمة."
-      : "Die NabiOta® Diagnostics GmbH bietet modernste Bildgebung, Neurophysiologie und Labordiagnostik auf universitärem Niveau: Niedrigdosis-CT, 3-Tesla-MRT, volldigitales Röntgen, EMG/ENG/EEG sowie zuverlässige POCT- und Laborlogistik für schnelle, fundierte Befunde.",
+      ? "مفهوم قيد التخطيط (قيد التأسيس ولا يوجد استقبال فعلي بعد): تعمل شركة NabiOta® Diagnostics GmbH على إعداد منظومة للتصوير بالرنين 3 تسلا والأشعة المقطعية والمختبر بعد استكمال التراخيص."
+      : "Geplantes Zielkonzept (derzeit im Aufbau, noch kein aktiver Betrieb): Die NabiOta® Diagnostics GmbH entwickelt ein Konzept für moderne Bildgebung (3-Tesla-MRT, Niedrigdosis-CT, Röntgen) und Labordiagnostik vorbehaltlich Genehmigung.",
     badges: [
       {
         icon: <MriScannerIcon className="w-5 h-5 text-[#ECCF96]" />,
@@ -149,8 +149,8 @@ export function getDiagnostikPageTranslations(locale: SupportedLocale = "de") {
       },
       {
         icon: <Clock className="w-5 h-5 text-[#ECCF96]" />,
-        title: "< 24h",
-        sub: isUz ? "Xulosa tayyorlash" : isRu ? "Сроки заключения" : isEn ? "Report Turnaround" : isTr ? "Rapor Teslim Süresi" : isAr ? "تسليم التقرير الطبي" : "Befunderstellung",
+        title: isUz ? "Rejada" : isRu ? "В планах" : isEn ? "Planned" : isTr ? "Planlanan" : isAr ? "قيد التخطيط" : "Im Aufbau",
+        sub: isUz ? "Raqamli xulosa konsepsiyasi" : isRu ? "Цифровые заключения" : isEn ? "Digital Report Concept" : isTr ? "Dijital Raporlama" : isAr ? "تقارير رقمية مستهدفة" : "Digitales Befundkonzept",
       },
       {
         icon: <ShieldCheck className="w-5 h-5 text-[#ECCF96]" />,

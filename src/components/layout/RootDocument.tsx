@@ -42,7 +42,7 @@ const structuredDataGraph = {
       url: `${siteUrl}/`,
     },
     {
-      "@type": "MedicalOrganization",
+      "@type": "Organization",
       name: companyInfo.name,
       legalName: companyInfo.legalName,
       alternateName: [
@@ -51,7 +51,7 @@ const structuredDataGraph = {
         "NabiOta Health Group Germany",
       ],
       description:
-        "Holding- und Managementgesellschaft im Gesundheitswesen mit Sitz in Mönchengladbach (MVZ, Diagnostik, Rehabilitation, Pflege, Sanitätshaus, Pharmazie, Praxisimmobilien und Recruiting).",
+        "Holding- und Managementgesellschaft im Gesundheitswesen mit Sitz in Mönchengladbach. Aktive Kooperation mit der Praxis für Neurochirurgie; geplante Unternehmensbereiche (MVZ, Diagnostik, Rehabilitation, Pflege, Sanitätshaus und Pharmazie) befinden sich im Aufbau.",
       url: `${siteUrl}/`,
       logo: `${siteUrl}/favicon-192x192.png`,
       image: `${siteUrl}/images/hero/campus.webp`,

@@ -1838,18 +1838,18 @@ export function getInternationalPageTranslations(locale: SupportedLocale = "de")
           icon: <FolderKanban className="w-5 h-5 text-[#ECCF96]" />,
         },
         {
-          value: "1.000+",
+          value: "Full-Care",
           label: isUz
-            ? "O'qitilgan mutaxassislar"
+            ? "Approbation ko'magi"
             : isRu
-            ? "Обученных специалистов"
+            ? "Сопровождение Approbation"
             : isEn
-            ? "Professionals Trained"
+            ? "Approbation Guidance"
             : isTr
-            ? "Eğitilen Uzman"
+            ? "Denklik Rehberliği"
             : isAr
-            ? "كادراً تم تدريبهم"
-            : "Fachkräfte geschult",
+            ? "مرافقة معادلة الشهادات"
+            : "Approbationsbegleitung",
           icon: <Users2 className="w-5 h-5 text-[#ECCF96]" />,
         },
         {

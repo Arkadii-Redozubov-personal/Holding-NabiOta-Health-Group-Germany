@@ -88,15 +88,17 @@ export function HeroSection({ currentLocale = "de" }: HeroSectionProps) {
                 <ArrowRight className="w-4.5 h-4.5 transition-transform duration-300 group-hover:translate-x-1 shrink-0" />
               </Link>
 
-              {/* Secondary: Outlined "Termin anfragen" with calendar icon and arrow */}
-              <Link
-                href={getLocalePath(currentLocale, "contact")}
+              {/* Secondary: Outlined direct link to the active Neurosurgery practice */}
+              <a
+                href="https://my-bandscheibe.de/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 sm:gap-2.5 px-6 sm:px-7 py-3 rounded-full border border-white/60 hover:border-white bg-black/25 hover:bg-white/10 backdrop-blur-sm text-white font-sans font-semibold text-[13.5px] tracking-wide transition-all duration-300 text-center whitespace-nowrap"
               >
                 <CalendarDays className="w-4.5 h-4.5 text-white/90 shrink-0" />
                 <span>{dict.hero.ctaTermin}</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 shrink-0 text-white/90 ml-0.5" />
-              </Link>
+              </a>
             </div>
           </div>
 

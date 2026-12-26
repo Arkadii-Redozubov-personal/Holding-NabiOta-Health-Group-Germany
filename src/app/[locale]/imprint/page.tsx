@@ -154,7 +154,7 @@ export default async function LocalizedImprintPage({ params }: LocalizedImprintP
                 <p>
                   {isUz ? "Telefon (Kotibiyat): " : isTr ? "Telefon (Sekreterlik): " : isAr ? "الهاتف (السكرتارية): " : "Telefon (Sekretariat): "}{companyInfo.phones.sekretariat}
                   <br />
-                  {isUz ? "Telefon (Qabul): " : isTr ? "Telefon (Hasta Kabul): " : isAr ? "الهاتف (استقبال المرضى): " : "Telefon (Aufnahme): "}{companyInfo.phones.aufnahme}
+                  {isUz ? "Telefon (Koordinatsiya): " : isRu ? "Телефон (координация): " : isEn ? "Phone (Coordination): " : isTr ? "Telefon (Koordinasyon): " : isAr ? "الهاتف (التنسيق): " : "Telefon (Koordination): "}{companyInfo.phones.aufnahme}
                   <br />
                   {isUz ? "Telefon (Boshqaruv): " : isTr ? "Telefon (Yönetim): " : isAr ? "الهاتف (الإدارة): " : "Telefon (Geschäftsführung): "}{companyInfo.phones.geschaeftsfuehrung}
                   <br />

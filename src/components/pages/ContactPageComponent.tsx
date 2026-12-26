@@ -11,6 +11,7 @@ import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { getContactPageTranslations, getContactLocations, LocationOffice } from "@/data/translations/contact-page";
 import { useCookieConsent } from "@/lib/cookies/consent";
 import { getCookieTranslations } from "@/data/translations/cookies";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 import {
   MapPin,
   Phone,
@@ -398,7 +399,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
               {/* ── Right Column: Write to Us Form ── */}
               <div className="lg:col-span-6 flex flex-col h-full">
                 <div className="flex-1 bg-white rounded-[24px] p-5 sm:p-6 lg:p-7 border border-[#EAE4D7] shadow-[0_4px_24px_rgba(19,34,24,0.03)]">
-                  <h2 className="font-serif text-[24px] sm:text-[28px] text-[#132218] font-normal leading-tight mb-5">
+                  <h2 className="font-serif text-[24px] sm:text-[28px] text-[#132218] font-normal leading-tight mb-4">
                     {locale === "uz"
                       ? "Bizga yozing"
                       : locale === "ru"
@@ -411,6 +412,60 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                               ? "راسلونا"
                               : "Nachricht schreiben"}
                   </h2>
+
+                  {/* Direct Appointment Link to Active Neurosurgery Practice */}
+                  <div className="mb-4 rounded-2xl border border-[#C5A56A]/55 bg-[#FAF7F0] px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="text-[11.5px] sm:text-[12px] font-semibold text-[#132218] leading-snug">
+                        {locale === "uz"
+                          ? "Shifokor qabuliga yozilmoqchimisiz?"
+                          : locale === "ru"
+                            ? "Хотите записаться на приём к врачу?"
+                            : locale === "en"
+                              ? "Looking to book a medical appointment?"
+                              : locale === "tr"
+                                ? "Doktor randevusu mu almak istiyorsunuz?"
+                                : locale === "ar"
+                                  ? "هل ترغبون بحجز موعد طبي؟"
+                                  : "Sie möchten einen medizinischen Termin vereinbaren?"}
+                      </p>
+                      <p className="text-[11px] text-[#556358] leading-snug mt-0.5">
+                        {locale === "uz"
+                          ? "Hozirda faol qabul faqat hamkor Neyroxirurgiya amaliyoti (my-bandscheibe.de) orqali olib boriladi."
+                          : locale === "ru"
+                            ? "Сейчас открыта запись только в действующий праксис нейрохирургии (my-bandscheibe.de)."
+                            : locale === "en"
+                              ? "Active appointments are currently handled directly by the partnering Neurosurgery Practice."
+                              : locale === "tr"
+                                ? "Şu anda yalnızca aktif Nöroşirürji Muayenehanesi üzerinden randevu verilmektedir."
+                                : locale === "ar"
+                                  ? "يتم استقبال المرضى حالياً عبر عيادة جراحة الأعصاب النشطة (my-bandscheibe.de) فقط."
+                                  : "Aktiv in der Versorgung ist derzeit ausschließlich die Praxis für Neurochirurgie."}
+                      </p>
+                    </div>
+                    <a
+                      href="https://my-bandscheibe.de/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-[#132B1E] hover:bg-[#1E442F] text-[#ECCF96] font-semibold text-[11.5px] whitespace-nowrap shrink-0 transition-colors"
+                    >
+                      <Stethoscope className="w-3.5 h-3.5" />
+                      <span>
+                        {locale === "uz"
+                          ? "Praksisga o'tish"
+                          : locale === "ru"
+                            ? "Запись (my-bandscheibe.de)"
+                            : locale === "en"
+                              ? "Book at Practice"
+                              : locale === "tr"
+                                ? "Randevu Al"
+                                : locale === "ar"
+                                  ? "حجز موعد بالعيادة"
+                                  : "Termin · Neurochirurgie"}
+                      </span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  </div>
 
                   {status === "success" && (
                     <div className="mb-4 p-3 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center gap-2.5 text-emerald-800 text-xs sm:text-[12.5px]">
@@ -627,6 +682,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                 - Right (5 cols): Interactive Google Map + Floating QR Card
             ══════════════════════════════════════════════════════════ */}
             <section className="pt-8 sm:pt-10 border-t border-[#EDE7D9]">
+              <PlanningNoticeBanner locale={locale} variant="mixed" className="mb-8" />
               {/* Header with Title on Left, Tabs on Right */}
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-8">
                 <div>

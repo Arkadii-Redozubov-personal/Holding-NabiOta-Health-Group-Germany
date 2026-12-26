@@ -24,6 +24,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { RehabilitationCompanySection } from "@/components/sections/RehabilitationCompanySection";
 import { getRehabilitationPageTranslations } from "@/data/translations/rehabilitation-page";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 
 export interface SpecializationModalData {
   id: string;
@@ -237,6 +238,7 @@ export function RehabilitationPageComponent({ locale = "de" }: Props) {
       ══════════════════════════════════════════════════════════ */}
       <section className="py-12 sm:py-18 bg-[#FAF8F5]">
         <div className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+          <PlanningNoticeBanner locale={locale} variant="planned" className="mb-8 sm:mb-10" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch">
             {/* Left Card: Pool Photo with Button */}
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-[#EDE8DE] min-h-[380px] sm:min-h-[420px] flex flex-col justify-end p-7 sm:p-9">

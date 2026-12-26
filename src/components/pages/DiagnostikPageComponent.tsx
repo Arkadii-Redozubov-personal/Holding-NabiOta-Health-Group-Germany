@@ -28,6 +28,7 @@ import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { businessAreas } from "@/data/areas";
 import { DiagnosticsCompanySection } from "@/components/sections/DiagnosticsCompanySection";
 import { getDiagnostikPageTranslations } from "@/data/translations/diagnostik-page";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 
 // ── Custom SVG Modality Icons ──
 function MriScannerIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -218,6 +219,7 @@ export function DiagnostikPageComponent({ locale = "de" }: Props) {
               - Right: Vertical stack of 6 modality tabs (thumbnail, title, chevron, active dark green border)
         ══════════════════════════════════════════════════════════ */}
         <section className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-12 sm:pb-16">
+          <PlanningNoticeBanner locale={locale} variant="planned" className="mb-8 sm:mb-10" />
           {/* Header: Left big title, right lead subtitle */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-10">
             <div className="max-w-2xl">
@@ -473,10 +475,10 @@ export function DiagnostikPageComponent({ locale = "de" }: Props) {
 
               <div className="space-y-1 pt-0 lg:pt-4 lg:border-t lg:border-white/10">
                 <span className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#ECCF96] font-normal leading-none block">
-                  &lt;24h
+                  {isRu ? "План" : isEn ? "Plan" : "Plan"}
                 </span>
                 <span className="text-[11px] sm:text-xs text-white/80 font-sans leading-tight block">
-                  {isUz ? "Xulosa tayyorlash" : isRu ? "Готовность заключения" : isEn ? "Report Turnaround" : isTr ? "Rapor Teslim Süresi" : isAr ? "إعداد التقرير الطبي" : "Befunderstellung"}
+                  {isUz ? "Raqamli xulosa konsepsiyasi" : isRu ? "Цифровая система заключений" : isEn ? "Digital Reporting Concept" : isTr ? "Dijital Raporlama Konsepti" : isAr ? "مفهوم التقارير الرقمية" : "Digitales Befundkonzept"}
                 </span>
               </div>
 

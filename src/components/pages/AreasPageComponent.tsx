@@ -17,6 +17,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { getAreasPageBundle } from "@/data/translations/areas-page";
+import { PlanningNoticeBanner } from "@/components/ui/PlanningNoticeBanner";
 
 // ── Small decorative SVG icons ─────────────────────────────────────────────
 function QualityHeartIcon({ className = "w-5 h-5" }: { className?: string }) {
@@ -124,6 +125,9 @@ export function AreasPageComponent({ locale }: AreasPageComponentProps) {
       />
 
       <main className="flex-1 bg-[#FAF8F5]">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
+          <PlanningNoticeBanner locale={locale} variant="mixed" />
+        </div>
         {/* ══════════════════════════════════════════════════════════
             SECTION 1: SPECIALIZED CARE FOR EVERY NEED + 6 CARDS GRID
         ══════════════════════════════════════════════════════════ */}

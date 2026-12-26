@@ -23,7 +23,7 @@ export const contactTranslations = {
         city: "41061 Mönchengladbach, Deutschland",
         phoneTitle: "Telefonische Erreichbarkeit",
         reception: "Sekretariat:",
-        admission: "Aufnahme:",
+        admission: "Koordination:",
         executive: "Geschäftsführung:",
         emailTitle: "E-Mail",
         hqEmail: "Zentrale:",
@@ -50,11 +50,12 @@ export const contactTranslations = {
         subjectLabel: "BETREFF",
         subjects: [
           "Allgemeine Anfrage (Holding Zentrale)",
-          "NabiOta MVZ (Hausärztliche & Chirurgische Versorgung)",
-          "NabiOta Diagnostics (3T MRT, CT, Röntgen, Labor)",
-          "NabiOta Rehabilitation & Therapy (Ambulante Reha)",
-          "NabiOta HomeCare (Ambulante Pflege & Wundzentrum)",
-          "NabiOta Sanitätshaus & Apotheke (§ 14 ApoG)",
+          "Praxis für Neurochirurgie – Aktiv (my-bandscheibe.de)",
+          "NabiOta MVZ (Projektkonzept · im Aufbau)",
+          "NabiOta Diagnostics (Projektkonzept · im Aufbau)",
+          "NabiOta Rehabilitation & Therapy (Projektkonzept · im Aufbau)",
+          "NabiOta HomeCare (Projektkonzept · im Aufbau)",
+          "NabiOta Sanitätshaus & Apotheke (Projektkonzept · im Aufbau)",
           "NabiOta Real Estate (Praxisflächen & Immobilien)",
           "NabiOta Medical Recruitment (Fachkräfte & Karriere)",
           "Partner- & Investorendialog (2-Phasen-Architektur)",
@@ -70,18 +71,18 @@ export const contactTranslations = {
         errorPrivacy: "Bitte stimmen Sie der Datenschutzerklärung zu.",
       },
       directory: {
-        title: "Fachabteilungen & Tochtergesellschaften",
-        desc: "Direkte Durchwahlen und spezialisierte Ansprechpartner für Patienten, Fachärzte, Kooperationspartner und Zuweiser.",
-        div1Title: "Zentren für ambulante & chirurgische Versorgung",
-        div1Desc: "NabiOta MVZ Hausärztlich-Internistisch & NabiOta MVZ Chirurgie und Anästhesiologie GmbH (§ 95 SGB V)",
+        title: "Holding-Bereiche & geplante Gesellschaften",
+        desc: "Zentrale Ansprechpartner der Holding. Hinweis: Aktiv in der Patientenversorgung ist derzeit die Praxis für Neurochirurgie; die weiteren Versorgungsgesellschaften befinden sich im Aufbau.",
+        div1Title: "Praxis Neurochirurgie & geplante MVZ-Zentren",
+        div1Desc: "Praxis für Neurochirurgie (aktiv) · Geplante MVZ-Zentren (derzeit im Aufbau / vor Zulassung)",
         div1Email: "kontakt@nabiota-holding.de",
         div1Phone: "+49 2161 9170017",
-        div2Title: "High-Tech Diagnostik & Rehabilitation",
-        div2Desc: "NabiOta Diagnostics GmbH (3T MRT, CT, Röntgen, Labor) & NabiOta Rehabilitation & Therapy GmbH",
+        div2Title: "Diagnostik & Rehabilitation (Im Aufbau)",
+        div2Desc: "NabiOta Diagnostics GmbH & NabiOta Rehabilitation & Therapy GmbH (Projektkonzept in Vorbereitung)",
         div2Email: "kontakt@nabiota-holding.de",
         div2Phone: "+49 2161 9170016",
-        div3Title: "Häusliche Pflege, Sanitätshaus & Pharmazie",
-        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH (§§ 126, 127 SGB V) & NabiOta Pharmacy (§ 14 ApoG)",
+        div3Title: "Pflege, Sanitätshaus & Pharmazie (Im Aufbau)",
+        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH & NabiOta Pharmacy (aktuell in Planung)",
         div3Email: "kontakt@nabiota-holding.de",
         div3Phone: "+49 2161 9170019",
         div4Title: "Holding-Management, Real Estate & Recruiting",
@@ -110,7 +111,7 @@ export const contactTranslations = {
         city: "41061 Mönchengladbach, Germany",
         phoneTitle: "Telephone Availability",
         reception: "Secretariat:",
-        admission: "Admissions:",
+        admission: "Coordination:",
         executive: "Executive Office:",
         emailTitle: "E-Mail",
         hqEmail: "Headquarters:",
@@ -136,11 +137,12 @@ export const contactTranslations = {
         subjectLabel: "SUBJECT",
         subjects: [
           "General Inquiry (Holding Headquarters)",
-          "NabiOta MVZ (Primary & Surgical Outpatient Centers)",
-          "NabiOta Diagnostics (3T MRI, Low-Dose CT, Lab)",
-          "NabiOta Rehabilitation & Therapy (Outpatient Reha)",
-          "NabiOta HomeCare (Nursing Care & Wound Center)",
-          "NabiOta Medical Supplies & Pharmacy (§ 14 ApoG)",
+          "Neurosurgery Practice – Active (my-bandscheibe.de)",
+          "NabiOta MVZ (Target Concept · In Development)",
+          "NabiOta Diagnostics (Target Concept · In Development)",
+          "NabiOta Rehabilitation & Therapy (Target Concept · In Development)",
+          "NabiOta HomeCare (Target Concept · In Development)",
+          "NabiOta Medical Supplies & Pharmacy (Target Concept · In Development)",
           "NabiOta Real Estate (Healthcare Properties)",
           "NabiOta Medical Recruitment (Careers & Approbation)",
           "Strategic Partnerships & Investors (2-Phase Model)",
@@ -156,18 +158,18 @@ export const contactTranslations = {
         errorPrivacy: "Please accept the privacy policy to proceed.",
       },
       directory: {
-        title: "Clinical Divisions & Group Subsidiaries",
-        desc: "Direct telephone numbers and specialist contact persons for patients, medical professionals, institutional partners, and referrers.",
-        div1Title: "Primary & Surgical Centers (MVZ)",
-        div1Desc: "NabiOta MVZ Primary Care & NabiOta MVZ Surgery and Anesthesiology GmbH (§ 95 SGB V)",
+        title: "Holding Divisions & Planned Entities",
+        desc: "Central holding contacts. Note: Active patient care is currently operated solely by the Neurosurgery Practice; the planned care subsidiaries are in development.",
+        div1Title: "Neurosurgery Practice & Planned MVZ Centers",
+        div1Desc: "Neurosurgery Practice (Active) · Planned MVZ Centers (Currently in Planning / Pending Approval)",
         div1Email: "kontakt@nabiota-holding.de",
         div1Phone: "+49 2161 9170017",
-        div2Title: "High-Tech Diagnostics & Rehabilitation",
-        div2Desc: "NabiOta Diagnostics GmbH (3T MRI, CT, X-Ray, Lab) & NabiOta Rehabilitation & Therapy GmbH",
+        div2Title: "Diagnostics & Rehabilitation (In Planning)",
+        div2Desc: "NabiOta Diagnostics GmbH & NabiOta Rehabilitation & Therapy GmbH (Target Concepts in Preparation)",
         div2Email: "kontakt@nabiota-holding.de",
         div2Phone: "+49 2161 9170016",
-        div3Title: "HomeCare, Medical Supplies & Pharmacy",
-        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH (§§ 126, 127 SGB V) & NabiOta Pharmacy (§ 14 ApoG)",
+        div3Title: "HomeCare, Medical Supplies & Pharmacy (In Planning)",
+        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH & NabiOta Pharmacy (Currently in Development)",
         div3Email: "kontakt@nabiota-holding.de",
         div3Phone: "+49 2161 9170019",
         div4Title: "Holding Management, Real Estate & Staffing",
@@ -196,7 +198,7 @@ export const contactTranslations = {
         city: "41061 Mönchengladbach, Deutschland",
         phoneTitle: "Телефоны для связи",
         reception: "Секретариат:",
-        admission: "Приемное отделение:",
+        admission: "Координация:",
         executive: "Руководство:",
         emailTitle: "Электронная почта",
         hqEmail: "Центральный офис:",
@@ -223,11 +225,12 @@ export const contactTranslations = {
         subjectLabel: "ТЕМА ОБРАЩЕНИЯ",
         subjects: [
           "Общий запрос (Штаб-квартира холдинга)",
-          "NabiOta MVZ (Терапевтические и хирургические центры)",
-          "NabiOta Diagnostics (3T МРТ, КТ, лаборатория)",
-          "NabiOta Rehabilitation & Therapy (Амбулаторная реабилитация)",
-          "NabiOta HomeCare (Сестринский уход и центр ран)",
-          "NabiOta Sanitätshaus & Apotheke (Изделия и аптека)",
+          "Праксис нейрохирургии – Активен (my-bandscheibe.de)",
+          "NabiOta MVZ (Концепция · в разработке)",
+          "NabiOta Diagnostics (Концепция · в разработке)",
+          "NabiOta Rehabilitation & Therapy (Концепция · в разработке)",
+          "NabiOta HomeCare (Концепция · в разработке)",
+          "NabiOta Sanitätshaus & Apotheke (Концепция · в разработке)",
           "NabiOta Real Estate (Медицинская недвижимость)",
           "NabiOta Medical Recruitment (Карьера и апробация)",
           "Партнерам и инвесторам (2-фазная модель)",
@@ -243,18 +246,18 @@ export const contactTranslations = {
         errorPrivacy: "Необходимо согласиться с политикой конфиденциальности.",
       },
       directory: {
-        title: "Отделения и дочерние компании холдинга",
-        desc: "Прямые телефоны и специализированные контактные лица для пациентов, врачей, партнеров и направляющих клиник.",
-        div1Title: "Амбулаторные и хирургические центры (MVZ)",
-        div1Desc: "NabiOta MVZ терапевтическое и NabiOta MVZ хирургии и анестезиологии GmbH (§ 95 SGB V)",
+        title: "Подразделения холдинга и планируемые проекты",
+        desc: "Центральные контакты холдинга. Примечание: действующий прием пациентов сейчас ведет только праксис нейрохирургии; остальные подразделения находятся на стадии создания.",
+        div1Title: "Праксис нейрохирургии и планируемые MVZ",
+        div1Desc: "Праксис нейрохирургии (активен) · Планируемые центры MVZ (в стадии разработки и лицензирования)",
         div1Email: "kontakt@nabiota-holding.de",
         div1Phone: "+49 2161 9170017",
-        div2Title: "Высокотехнологичная диагностика и реабилитация",
-        div2Desc: "NabiOta Diagnostics GmbH (3T МРТ, КТ, рентген, лаборатория) и NabiOta Rehabilitation & Therapy GmbH",
+        div2Title: "Диагностика и реабилитация (В планах)",
+        div2Desc: "NabiOta Diagnostics GmbH и NabiOta Rehabilitation & Therapy GmbH (проекты в стадии подготовки)",
         div2Email: "kontakt@nabiota-holding.de",
         div2Phone: "+49 2161 9170016",
-        div3Title: "Патронаж, санитарный дом и аптека",
-        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH (§§ 126, 127 SGB V) и NabiOta Pharmacy (§ 14 ApoG)",
+        div3Title: "Патронаж, ортопедический салон и аптека (В планах)",
+        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH и NabiOta Pharmacy (в стадии планирования)",
         div3Email: "kontakt@nabiota-holding.de",
         div3Phone: "+49 2161 9170019",
         div4Title: "Управление холдингом, недвижимость и рекрутинг",
@@ -283,7 +286,7 @@ export const contactTranslations = {
         city: "41061 Mönchengladbach, Almanya",
         phoneTitle: "Telefonla Ulaşılabilirlik",
         reception: "Sekreterlik:",
-        admission: "Hasta Kabul:",
+        admission: "Koordinasyon:",
         executive: "Yönetim:",
         emailTitle: "E-Posta",
         hqEmail: "Merkez:",
@@ -309,11 +312,12 @@ export const contactTranslations = {
         subjectLabel: "KONU",
         subjects: [
           "Genel Başvuru (Holding Merkezi)",
-          "NabiOta MVZ (Temel ve Cerrahi Tıp Merkezleri)",
-          "NabiOta Tanı & Görüntüleme (3T MRT, CT, Laboratuvar)",
-          "NabiOta Rehabilitasyon & Terapi (Ayakta Reha)",
-          "NabiOta HomeCare (Hasta Bakımı & Yara Merkezi)",
-          "NabiOta Medikal Malzeme & Eczane (§ 14 ApoG)",
+          "Nöroşirürji Muayenehanesi – Aktif (my-bandscheibe.de)",
+          "NabiOta MVZ (Planlanan Konsept)",
+          "NabiOta Tanı & Görüntüleme (Planlanan Konsept)",
+          "NabiOta Rehabilitasyon & Terapi (Planlanan Konsept)",
+          "NabiOta HomeCare (Planlanan Konsept)",
+          "NabiOta Medikal Malzeme & Eczane (Planlanan Konsept)",
           "NabiOta Sağlık Gayrimenkulleri",
           "NabiOta Sağlık Personeli İşe Alım (Kariyer & Denklik)",
           "Stratejik Ortaklıklar & Yatırımcılar (2 Aşamalı Model)",
@@ -329,18 +333,18 @@ export const contactTranslations = {
         errorPrivacy: "Lütfen devam etmek için gizlilik politikasını onaylayın.",
       },
       directory: {
-        title: "Tıbbi Bölümler ve Bağlı İştirakler",
-        desc: "Hastalar, hekimler, kurumsal ortaklar ve yönlendiriciler için doğrudan telefon numaraları ve uzman irtibat kişileri.",
-        div1Title: "Temel & Cerrahi Merkezler (MVZ)",
-        div1Desc: "NabiOta MVZ Dahiliye & NabiOta MVZ Cerrahi ve Anesteziyoloji GmbH (§ 95 SGB V)",
+        title: "Holding Bölümleri ve Planlanan Birimler",
+        desc: "Merkezi holding iletişim bilgileri. Not: Halihazırda aktif hasta kabulü yalnızca Nöroşirürji Muayenehanesi tarafından yapılmakta olup diğer birimler kurulum aşamasındadır.",
+        div1Title: "Nöroşirürji Muayenehanesi & Planlanan MVZ",
+        div1Desc: "Nöroşirürji Muayenehanesi (Aktif) · Planlanan MVZ Merkezleri (Kurulum ve Ruhsat Aşamasında)",
         div1Email: "kontakt@nabiota-holding.de",
         div1Phone: "+49 2161 9170017",
-        div2Title: "Yüksek Teknoloji Tanı & Rehabilitasyon",
-        div2Desc: "NabiOta Diagnostics GmbH (3T MRT, CT, Röntgen, Lab) & NabiOta Rehabilitation & Therapy GmbH",
+        div2Title: "Tanı & Rehabilitasyon (Planlama Aşamasında)",
+        div2Desc: "NabiOta Diagnostics GmbH & NabiOta Rehabilitation & Therapy GmbH (Hazırlık Aşamasında)",
         div2Email: "kontakt@nabiota-holding.de",
         div2Phone: "+49 2161 9170016",
-        div3Title: "HomeCare, Medikal Malzeme & Eczane",
-        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH (§§ 126, 127 SGB V) & NabiOta Pharmacy (§ 14 ApoG)",
+        div3Title: "HomeCare, Medikal & Eczane (Planlama Aşamasında)",
+        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH & NabiOta Pharmacy (Kurulum Aşamasında)",
         div3Email: "kontakt@nabiota-holding.de",
         div3Phone: "+49 2161 9170019",
         div4Title: "Holding Yönetimi, Gayrimenkul & İşe Alım",
@@ -369,7 +373,7 @@ export const contactTranslations = {
         city: "41061 Mönchengladbach, Germany",
         phoneTitle: "ساعات الاتصال الهاتفي",
         reception: "السكرتارية والاستقبال:",
-        admission: "قبول المرضى:",
+        admission: "التنسيق:",
         executive: "الإدارة العامة:",
         emailTitle: "البريد الإلكتروني",
         hqEmail: "المقر الرئيسي:",
@@ -395,11 +399,12 @@ export const contactTranslations = {
         subjectLabel: "الموضوع",
         subjects: [
           "استفسار عام (المقر الرئيسي للمجموعة)",
-          "مراكز الرعاية الأولية والجراحية (MVZ)",
-          "التشخيص الطبي المتطور (الرنين 3T، الأشعة، المختبر)",
-          "التأهيل والعلاج الطبيعي التخصصي",
-          "التمريض والرعاية المنزلية وعلاج الجروح (HomeCare)",
-          "المستلزمات الطبية والصيدلية السريرية (§ 14 ApoG)",
+          "عيادة جراحة الأعصاب – نشطة (my-bandscheibe.de)",
+          "مراكز MVZ (مفهوم قيد التخطيط)",
+          "التشخيص الطبي (مفهوم قيد التخطيط)",
+          "التأهيل والعلاج الطبيعي (مفهوم قيد التخطيط)",
+          "التمريض والرعاية المنزلية HomeCare (قيد التخطيط)",
+          "المستلزمات الطبية والصيدلية (قيد التخطيط)",
           "العقارات والمرافق الصحية والمجمعات الطبية",
           "توظيف الكوادر الطبية ومعادلة الشهادات (Approbation)",
           "الشراكات الاستراتيجية والمستثمرون (نموذج المرحلتين)",
@@ -415,18 +420,18 @@ export const contactTranslations = {
         errorPrivacy: "يرجى الموافقة على سياسة الخصوصية للمتابعة.",
       },
       directory: {
-        title: "الأقسام السريرية والشركات التابعة للمجموعة",
-        desc: "أرقام هواتف مباشرة ومسؤولو اتصال متخصصون للمرضى، الأطباء، الشركاء والجهات المحيلة.",
-        div1Title: "مراكز الرعاية الأولية والجراحية (MVZ)",
-        div1Desc: "NabiOta MVZ للرعاية الأولية و NabiOta MVZ للجراحة والتخدير (§ 95 SGB V)",
+        title: "أقسام المجموعة والكيانات قيد التخطيط",
+        desc: "جهات الاتصال المركزية للمجموعة. ملاحظة: النشاط الفعلي لاستقبال المرضى يقتصر حالياً على عيادة جراحة الأعصاب، بينما تخضع بقية القطاعات للتأسيس.",
+        div1Title: "عيادة جراحة الأعصاب ومراكز MVZ المخطط لها",
+        div1Desc: "عيادة جراحة الأعصاب (نشطة) · مراكز MVZ المخطط لها (قيد التخطيط والترخيص)",
         div1Email: "kontakt@nabiota-holding.de",
         div1Phone: "+49 2161 9170017",
-        div2Title: "التشخيص عالي الدقة والتأهيل الطبي",
-        div2Desc: "NabiOta Diagnostics (رنين 3T، أشعة مقطعية، مختبر) و NabiOta للتأهيل والعلاج الطبيعي",
+        div2Title: "التشخيص والتأهيل الطبي (قيد التخطيط)",
+        div2Desc: "NabiOta Diagnostics GmbH و NabiOta Rehabilitation & Therapy GmbH (قيد التأسيس)",
         div2Email: "kontakt@nabiota-holding.de",
         div2Phone: "+49 2161 9170016",
-        div3Title: "الرعاية المنزلية، المستلزمات الطبية والصيدلية",
-        div3Desc: "NabiOta HomeCare، متجر المستلزمات الطبية (§§ 126, 127 SGB V) والصيدلية (§ 14 ApoG)",
+        div3Title: "الرعاية المنزلية والمتجر الطبي والصيدلية (قيد التخطيط)",
+        div3Desc: "NabiOta HomeCare GmbH والمتجر الطبي والصيدلية (مفاهيم قيد التخطيط والتأسيس)",
         div3Email: "kontakt@nabiota-holding.de",
         div3Phone: "+49 2161 9170019",
         div4Title: "إدارة المجموعة، العقارات والتوظيف الطبي",
@@ -455,7 +460,7 @@ export const contactTranslations = {
         city: "41061 Mönchengladbach, Deutschland",
         phoneTitle: "Telefon orqali bog'lanish",
         reception: "Kotibiyat:",
-        admission: "Qabul bo'limi:",
+        admission: "Koordinatsiya:",
         executive: "Rahbariyat:",
         emailTitle: "Elektron pochta",
         hqEmail: "Bosh ofis:",
@@ -482,11 +487,12 @@ export const contactTranslations = {
         subjectLabel: "MUROJAAT MAVZUSI",
         subjects: [
           "Umumiy so'rov (Xolding bosh qarorgohi)",
-          "NabiOta MVZ (Birlamchi va jarrohlik markazlari)",
-          "NabiOta Diagnostics (3T MRT, KT, laboratoriya)",
-          "NabiOta Rehabilitation & Therapy (Ambulator reabilitatsiya)",
-          "NabiOta HomeCare (Hamshiralik parvarishi va yara markazi)",
-          "NabiOta Sanitätshaus & Apotheke (Tibbiy buyumlar va dorixona)",
+          "Neyroxirurgiya amaliyoti – Faol (my-bandscheibe.de)",
+          "NabiOta MVZ (Rejadagi konsepsiya)",
+          "NabiOta Diagnostics (Rejadagi konsepsiya)",
+          "NabiOta Rehabilitation & Therapy (Rejadagi konsepsiya)",
+          "NabiOta HomeCare (Rejadagi konsepsiya)",
+          "NabiOta Sanitätshaus & Apotheke (Rejadagi konsepsiya)",
           "NabiOta Real Estate (Tibbiy ko'chmas mulk)",
           "NabiOta Medical Recruitment (Karyera va approbatsiya)",
           "Hamkorlar va investorlar (2 bosqichli model)",
@@ -502,18 +508,18 @@ export const contactTranslations = {
         errorPrivacy: "Maxfiylik siyosatiga rozilik bildirish majburiydir.",
       },
       directory: {
-        title: "Xolding bo'limlari va sho''ba korxonalari",
-        desc: "Bemorlar, shifokorlar, hamkorlar va yo'llovchi klinikalar uchun to'g'ridan-to'g'ri telefonlar va mutaxassislar.",
-        div1Title: "Ambulator va jarrohlik markazlari (MVZ)",
-        div1Desc: "NabiOta MVZ birlamchi yordam va NabiOta MVZ jarrohlik hamda anesteziologiya GmbH (§ 95 SGB V)",
+        title: "Xolding bo'limlari va rejadagi tuzilmalar",
+        desc: "Xoldingning markaziy aloqa ma'lumotlari. Eslatma: hozircha bemorlarni faol qabul qilish faqat Neyroxirurgiya amaliyoti tomonidan olib boriladi; qolgan bo'limlar tashkil etish bosqichida.",
+        div1Title: "Neyroxirurgiya amaliyoti va rejadagi MVZ",
+        div1Desc: "Neyroxirurgiya amaliyoti (faol) · Rejadagi MVZ markazlari (tashkil etish va litsenziya bosqichida)",
         div1Email: "kontakt@nabiota-holding.de",
         div1Phone: "+49 2161 9170017",
-        div2Title: "Yuqori texnologiyali diagnostika va reabilitatsiya",
-        div2Desc: "NabiOta Diagnostics GmbH (3T MRT, KT, rentgen, laboratoriya) va NabiOta Rehabilitation & Therapy GmbH",
+        div2Title: "Diagnostika va reabilitatsiya (Rejalashtirishda)",
+        div2Desc: "NabiOta Diagnostics GmbH va NabiOta Rehabilitation & Therapy GmbH (tayyorlanish bosqichida)",
         div2Email: "kontakt@nabiota-holding.de",
         div2Phone: "+49 2161 9170016",
-        div3Title: "Patronaj, tibbiy buyumlar uyi va dorixona",
-        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH (§§ 126, 127 SGB V) va NabiOta Pharmacy (§ 14 ApoG)",
+        div3Title: "Patronaj, tibbiy buyumlar va dorixona (Rejalashtirishda)",
+        div3Desc: "NabiOta HomeCare GmbH, NabiOta Sanitätshaus GmbH va NabiOta Pharmacy (tashkil etish bosqichida)",
         div3Email: "kontakt@nabiota-holding.de",
         div3Phone: "+49 2161 9170019",
         div4Title: "Xolding boshqaruvi, ko'chmas mulk va rekruting",
@@ -590,62 +596,74 @@ export function getBaseContactLocations(locale: SupportedLocale = "de"): Locatio
       category: "clinics",
       title:
         locale === "uz"
-          ? "Dyusseldorf"
+          ? "Neyroxirurgiya amaliyoti · Dyusseldorf"
           : locale === "ru"
-          ? "Дюссельдорф"
+          ? "Праксис нейрохирургии · Дюссельдорф"
+          : locale === "en"
+          ? "Neurosurgery Practice · Düsseldorf"
+          : locale === "tr"
+          ? "Nöroşirürji Muayenehanesi · Düsseldorf"
           : locale === "ar"
-          ? "دوسلدورف"
-          : "Düsseldorf",
-      address: "Münsterstr. 519\n40472 Düsseldorf",
-      phone: "+49 211 1234567",
+          ? "عيادة جراحة الأعصاب · دوسلدورف"
+          : "Praxis für Neurochirurgie · Düsseldorf",
+      address: "Münsterstr. 519 (5. OG)\n40472 Düsseldorf",
+      phone: "+49 2161 9170017",
       email: "kontakt@nabiota-holding.de",
       image: "/images/partners/phase2-clinic.webp",
       query: "M%C3%BCnsterstr.+519,+40472+D%C3%BCsseldorf",
       mapPin:
         locale === "uz"
-          ? "Dyusseldorf"
+          ? "Neyroxirurgiya · Dyusseldorf"
           : locale === "ru"
-          ? "Дюссельдорф"
+          ? "Нейрохирургия · Дюссельдорф"
           : locale === "ar"
-          ? "دوسلدورف"
-          : "Düsseldorf",
+          ? "جراحة الأعصاب · دوسلدورف"
+          : "Praxis Neurochirurgie · Düsseldorf",
     },
     {
       id: "klinik-viersen",
       category: "clinics",
       title:
         locale === "uz"
-          ? "Firsen"
+          ? "Neyroxirurgiya amaliyoti · Firsen"
           : locale === "ru"
-          ? "Фирсен"
+          ? "Праксис нейрохирургии · Фирзен"
+          : locale === "en"
+          ? "Neurosurgery Practice · Viersen"
+          : locale === "tr"
+          ? "Nöroşirürji Muayenehanesi · Viersen"
           : locale === "ar"
-          ? "فيرزن"
-          : "Viersen",
-      address: "Hauptstr. 76\n41747 Viersen",
+          ? "عيادة جراحة الأعصاب · فيرزن"
+          : "Praxis für Neurochirurgie · Viersen",
+      address: "Theodor-Heuss-Platz 10, 4. OG\n41747 Viersen",
       phone: "+49 2161 9170017",
       email: "kontakt@nabiota-holding.de",
       image: "/images/areas/atrium-lounge.webp",
-      query: "Hauptstr.+76,+41747+Viersen",
+      query: "Theodor-Heuss-Platz+10,+41747+Viersen",
       mapPin:
         locale === "uz"
-          ? "Firsen"
+          ? "Neyroxirurgiya · Firsen"
           : locale === "ru"
-          ? "Фирсен"
+          ? "Нейрохирургия · Фирзен"
           : locale === "ar"
-          ? "فيرزن"
-          : "Viersen",
+          ? "جراحة الأعصاب · فيرزن"
+          : "Praxis Neurochirurgie · Viersen",
     },
     {
       id: "klinik-mg",
       category: "clinics",
       title:
         locale === "uz"
-          ? "Myonxengladbax"
+          ? "Neyroxirurgiya amaliyoti · Myonxengladbax"
           : locale === "ru"
-          ? "Мёнхенгладбах"
+          ? "Праксис нейрохирургии · Мёнхенгладбах"
+          : locale === "en"
+          ? "Neurosurgery Practice · Mönchengladbach"
+          : locale === "tr"
+          ? "Nöroşirürji Muayenehanesi · Mönchengladbach"
           : locale === "ar"
-          ? "مونشنغلادباخ"
-          : "Mönchengladbach",
+          ? "عيادة جراحة الأعصاب · مونشنغلادباخ"
+          : "Praxis für Neurochirurgie · Mönchengladbach",
       address:
         locale === "uz"
           ? "Bismarckstr. 106\n41061 Mönchengladbach, 3-qavat"
@@ -664,12 +682,12 @@ export function getBaseContactLocations(locale: SupportedLocale = "de"): Locatio
       query: "Bismarckstr.+106,+41061+M%C3%B6nchengladbach",
       mapPin:
         locale === "uz"
-          ? "Myonxengladbax"
+          ? "Neyroxirurgiya · Myonxengladbax"
           : locale === "ru"
-          ? "Мёнхенгладбах"
+          ? "Нейрохирургия · Мёнхенгладбах"
           : locale === "ar"
-          ? "مونشنغلادباخ"
-          : "Mönchengladbach",
+          ? "جراحة الأعصاب · مونشنغلادباخ"
+          : "Praxis Neurochirurgie · Mönchengladbach",
     },
     {
       id: "partners-nrw",

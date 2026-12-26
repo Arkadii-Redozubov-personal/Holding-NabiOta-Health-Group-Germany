@@ -9,6 +9,7 @@ import { ArrowRight, ArrowLeft, Check } from "@/lib/icons";
 import { getDictionary, getLocalePath, SupportedLocale } from "@/lib/i18n";
 import { MEDICAL_AREAS } from "@/data/medical-areas";
 import { applyNamespaceOverrides } from "@/lib/cms/cms-engine";
+import { getAreaStatusBadge } from "@/components/ui/PlanningNoticeBanner";
 
 interface ServicesSectionProps {
   currentLocale?: SupportedLocale;
@@ -210,6 +211,7 @@ export function ServicesSection({
                   const Icon = area.icon;
                   const areaHref = getLocalePath(currentLocale, `areas/${area.slug}`);
                   const isFocused = activeIndex === idx;
+                  const statusBadge = getAreaStatusBadge(area.slug, lang);
 
                   return (
                     <li key={area.id} className="splide__slide">
@@ -224,6 +226,17 @@ export function ServicesSection({
                             className="object-cover object-center transition-transform duration-700 ease-out"
                           />
                           <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#0D1910]/20 to-transparent pointer-events-none" />
+                          {statusBadge && (
+                            <span
+                              className={`absolute top-3 left-3 z-10 inline-flex items-center px-3 py-1 rounded-full text-[10.5px] font-bold uppercase tracking-wider backdrop-blur-sm shadow-xs ${
+                                statusBadge.isMixed
+                                  ? "bg-[#18261C]/90 text-[#ECCF96] border border-[#C5A56A]/50"
+                                  : "bg-[#FAF8F3]/95 text-[#18261C] border border-[#C5A56A]/60"
+                              }`}
+                            >
+                              {statusBadge.label}
+                            </span>
+                          )}
                         </div>
 
                         {/* Editorial Content */}

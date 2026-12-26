@@ -797,7 +797,7 @@ export function getHomeCareServices(
               "Og'riqni nazorat qilish va og'riqsizlantiruvchi dori vositalarini xavfsiz berish",
               "Tromboz profilaktikasi (antikoagulyant inyeksiyalari, kompressiya paypoqlari)",
               "Erta mobilizatsiya va NabiOta Reha ambulator fizioterapiyasi bilan muvofiqlashtirish",
-              "Yallig'lanish belgilari paydo bo'lganda navbatchi shifokor bilan 24/7 aloqa",
+              "Yallig'lanish belgilari paydo bo'lganda shifokor bilan tezkor aloqa (loyiha)",
             ]
           : isRu
           ? [
@@ -806,7 +806,7 @@ export function getHomeCareServices(
               "Контроль боли и безопасная подача обезболивающих препаратов",
               "Профилактика тромбозов (уколы антикоагулянтов, компрессионные чулки)",
               "Ранняя мобилизация и координация с амбулаторной физиотерапией NabiOta Reha",
-              "Круглосуточный контакт с дежурным врачом при признаках воспаления",
+              "Оперативная связь с лечащим врачом при признаках воспаления (в планах)",
             ]
           : isEn
           ? [
@@ -815,7 +815,7 @@ export function getHomeCareServices(
               "Postoperative pain assessment and analgesic administration",
               "Thrombosis prophylaxis (anticoagulant injections, graduated stockings)",
               "Early in-home mobilization in coordination with NabiOta Rehabilitation",
-              "24/7 escalation protocol and direct reporting back to operating surgeons",
+              "Structured escalation protocol back to operating surgeons (planned)",
             ]
           : isTr
           ? [
@@ -824,7 +824,7 @@ export function getHomeCareServices(
               "Ameliyat sonrası ağrı takibi ve reçeteye uygun analjezik verilmesi",
               "Düzenli tromboz ve pnömoni profilaksisi",
               "NabiOta Rehabilitasyon iş birliğiyle ev ortamında erken mobilizasyon",
-              "24/7 nöbetçi destek ve herhangi bir bulguda cerrahlarla anında irtibat",
+              "Olası bulgularda cerrahlarla hızlı iletişim protokolü (planlanan)",
             ]
           : isAr
           ? [
@@ -833,7 +833,7 @@ export function getHomeCareServices(
               "مراقبة الألم بعد الجراحة وإعطاء المسكنات الموصوفة بدقة",
               "الوقاية الصارمة من الجلطات والالتهابات الرئوية",
               "التنشيط المبكر في المنزل بالتعاون مع مراكز NabiOta للتأهيل",
-              "مناوبة هاتفية 24/7 والتواصل الفوري مع الجراحين عند أي طارئ",
+              "بروتوكول تواصل منظّم مع الجراحين عند أي طارئ (مفهوم مستقبلي)",
             ]
           : [
               "Tägliche Wund- und Nahtkontrolle sowie Fadenzug/Klammerentfernung nach ärztlicher Anordnung",
@@ -841,7 +841,7 @@ export function getHomeCareServices(
               "Postoperatives Schmerzmonitoring und verordnungskonforme Analgetikagabe",
               "Konsequente Thrombose- und Pneumonieprophylaxe",
               "Frühmobilisation im häuslichen Umfeld in Kooperation mit der NabiOta Rehabilitation",
-              "24/7 Rufbereitschaft und sofortige Rücksprache mit den Operateuren bei Auffälligkeiten",
+              "Strukturierte Rücksprache mit den Operateuren bei Auffälligkeiten (Zielkonzept)",
             ],
         billingTitle: isUz ? "Xarajatlarni qoplash" : isRu ? "Покрытие расходов" : isEn ? "Billing & Coverage" : "Kostenträger & Anspruch",
         billingText: isUz
