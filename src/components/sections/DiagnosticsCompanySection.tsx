@@ -2,6 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getLocalePath } from "@/lib/i18n";
 import {
   Microscope,
   Building2,
@@ -342,7 +343,7 @@ export function DiagnosticsCompanySection({ locale = "de" }: { locale?: string }
               {c.lead[l]}
             </p>
             <Link
-              href={`/${l}/nabiota-diagnostics`}
+              href={getLocalePath(l, "nabiota-diagnostics")}
               className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-xs shadow-sm transition-all"
             >
               <span>{l === "ru" ? "Перейти на сайт диагностики" : l === "en" ? "Visit the diagnostics website" : l === "tr" ? "Tanı web sitesine git" : l === "ar" ? "زيارة موقع التشخيص" : l === "uz" ? "Diagnostika veb-saytiga o‘tish" : "Zur Diagnostik-Website"}</span>
@@ -441,7 +442,7 @@ export function DiagnosticsCompanySection({ locale = "de" }: { locale?: string }
                     {/* Learn more link */}
                     <div className="mt-4 pt-3.5 border-t border-[#EDE8DE]">
                       <Link
-                        href={`/${l}/nabiota-diagnostics`}
+                        href={getLocalePath(l, "nabiota-diagnostics")}
                         className="inline-flex items-center gap-1.5 text-[11.5px] sm:text-[12px] font-semibold text-[#9E7D3B] hover:text-[#142318] transition-colors"
                       >
                         <span>{l === "ru" ? "Подробнее" : l === "en" ? "Learn more" : "Mehr erfahren"}</span>
@@ -499,7 +500,7 @@ export function DiagnosticsCompanySection({ locale = "de" }: { locale?: string }
             {/* Right: Mehr über uns / Learn more pill button */}
             <div className="shrink-0 self-start sm:self-auto">
               <Link
-                href={`/${l}/nabiota-diagnostics`}
+                href={getLocalePath(l, "nabiota-diagnostics")}
                 className="group inline-flex items-center gap-2 px-6 sm:px-7 py-3 rounded-full border border-[#D5B878] bg-white/80 hover:bg-white text-[#8C6D2D] hover:text-[#142318] hover:border-[#9E7D3B] text-[12.5px] sm:text-[13px] font-semibold transition-all shadow-xs backdrop-blur-xs whitespace-nowrap"
               >
                 <span>{l === "ru" ? "Подробнее о нас" : l === "en" ? "Learn more about us" : "Mehr über uns"}</span>
@@ -542,7 +543,7 @@ export function DiagnosticsCompanySection({ locale = "de" }: { locale?: string }
                         {task.desc[l]}
                       </p>
                     </div>
-                    <Link href={`/${l}/nabiota-diagnostics`} aria-label={task.title[l]} className="w-8.5 h-8.5 rounded-full border border-[#D5B878]/50 flex items-center justify-center text-[#9E7D3B] shrink-0 hover:bg-[#9E7D3B] hover:text-white transition-all">
+                    <Link href={getLocalePath(l, "nabiota-diagnostics")} aria-label={task.title[l]} className="w-8.5 h-8.5 rounded-full border border-[#D5B878]/50 flex items-center justify-center text-[#9E7D3B] shrink-0 hover:bg-[#9E7D3B] hover:text-white transition-all">
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>

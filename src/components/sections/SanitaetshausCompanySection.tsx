@@ -2,6 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getLocalePath } from "@/lib/i18n";
 import {
   Bandage,
   ShoppingCart,
@@ -412,7 +413,7 @@ export function SanitaetshausCompanySection({ locale = "de" }: { locale?: string
               <p className="text-[12.5px] sm:text-[13px] text-[#556057] leading-relaxed max-w-xl font-sans">
                 {c.lead[l]}
               </p>
-              <Link href={`/${l}/nabiota-sanitaetshaus`} className="mt-4 inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-[12px] sm:text-[12.5px] shadow-sm transition-all">
+              <Link href={getLocalePath(l, "nabiota-sanitaetshaus")} className="mt-4 inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-[12px] sm:text-[12.5px] shadow-sm transition-all">
                 {l === "ru" ? "Перейти на сайт Sanitätshaus" : l === "en" ? "Visit Sanitätshaus website" : l === "tr" ? "Sanitätshaus sitesine git" : l === "ar" ? "زيارة موقع Sanitätshaus" : l === "uz" ? "Sanitätshaus saytiga o‘tish" : "Zur Sanitätshaus-Website"}
                 <ArrowRight className="w-4.5 h-4.5" />
               </Link>

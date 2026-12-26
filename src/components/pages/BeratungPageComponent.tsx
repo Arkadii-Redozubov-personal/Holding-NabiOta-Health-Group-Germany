@@ -38,7 +38,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { PageHero } from "@/components/layout/PageHero";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { RealEstateCompanySection } from "@/components/sections/RealEstateCompanySection";
 import { getBeratungPageTranslations, RealEstateDomain } from "@/data/translations/beratung-page";
 
@@ -154,7 +154,7 @@ export function BeratungPageComponent({ locale = "de" }: Props) {
 
                 <div className="pt-1.5 sm:pt-2">
                   <Link
-                    href={`/${locale}/nabiota-real-estate`}
+                    href={getLocalePath(locale, "nabiota-real-estate")}
                     className="inline-flex items-center gap-3 px-6 sm:px-7 py-3 rounded-full bg-[#FAF9F5] hover:bg-white text-[#0D2619] border border-[#BFA87E] hover:border-[#9B7C38] text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm hover:shadow group hover:scale-[1.01]"
                   >
                     <span>{t.s1.btn}</span>
@@ -496,7 +496,7 @@ export function BeratungPageComponent({ locale = "de" }: Props) {
 
               <div className="pt-1.5 sm:pt-2">
                 <Link
-                  href={`/${locale}/nabiota-real-estate`}
+                  href={getLocalePath(locale, "nabiota-real-estate")}
                   className="inline-flex items-center gap-2.5 px-6 py-2.5 sm:py-3 rounded-full bg-gradient-to-r from-[#ECCF96] via-[#DFBF76] to-[#C8A050] hover:from-[#F4DCAC] hover:to-[#D4AC5B] text-[#08170D] text-xs sm:text-[13px] font-semibold transition-all duration-300 shadow-md group hover:scale-[1.02]"
                 >
                   <span>{t.s2.btn}</span>
@@ -639,7 +639,7 @@ export function BeratungPageComponent({ locale = "de" }: Props) {
 
                 <div className="pt-1.5">
                   <Link
-                    href={`/${locale}/nabiota-real-estate`}
+                    href={getLocalePath(locale, "nabiota-real-estate")}
                     className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 h-[48px] sm:h-[50px] rounded-full bg-gradient-to-r from-[#ECCF96] via-[#DFBF76] to-[#C8A050] hover:from-[#F4DCAC] hover:to-[#D4AC5B] text-[#08170D] text-xs sm:text-[13.5px] font-semibold transition-all duration-300 shadow-sm group hover:scale-[1.02]"
                   >
                     <span>{t.s6.btn}</span>
@@ -789,7 +789,7 @@ export function BeratungPageComponent({ locale = "de" }: Props) {
                   {isUz ? "Yopish" : isRu ? "Закрыть" : isEn ? "Close" : isTr ? "Kapat" : isAr ? "إغلاق" : "Schließen"}
                 </button>
                 <Link
-                  href={`/${locale}/nabiota-real-estate`}
+                  href={getLocalePath(locale, "nabiota-real-estate")}
                   onClick={() => setSelectedDomain(null)}
                   className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-gradient-to-r from-[#ECCF96] to-[#D4AF67] hover:from-[#F2DAB0] hover:to-[#DEBD7A] text-[#142217] font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-all hover:scale-[1.01]"
                 >

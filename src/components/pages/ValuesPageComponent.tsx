@@ -5,7 +5,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { HeroBadges } from "@/components/ui/HeroBadges";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { getValuesPageTranslations } from "@/data/translations/values-page";
 import {
   Stethoscope,
@@ -81,15 +81,15 @@ export function ValuesPageComponent({ locale = "de" }: ValuesPageComponentProps)
   const t = getValuesPageTranslations(locale);
 
   const divisions = [
-    { name: t.comp1, icon: Stethoscope, href: `/${locale}/areas/medizinische-fachbereiche` },
-    { name: t.comp2, icon: Microscope, href: `/${locale}/areas/diagnostik` },
-    { name: t.comp3, icon: Heart, href: `/${locale}/areas/rehabilitation` },
-    { name: t.comp4, icon: HandHeart, href: `/${locale}/areas/pflege` },
-    { name: t.comp5, icon: UserCheck, href: `/${locale}/areas/beratung-projektentwicklung` },
-    { name: t.comp6, icon: Building2, href: `/${locale}/areas/beratung-projektentwicklung` },
-    { name: t.comp7, icon: Globe, href: `/${locale}/areas/internationale-kooperationen` },
-    { name: t.comp8, icon: Lightbulb, href: `/${locale}/areas/beratung-projektentwicklung` },
-    { name: t.comp9, icon: Home, href: `/${locale}/areas/pflege` },
+    { name: t.comp1, icon: Stethoscope, href: getLocalePath(locale, "areas/medizinische-fachbereiche") },
+    { name: t.comp2, icon: Microscope, href: getLocalePath(locale, "areas/diagnostik") },
+    { name: t.comp3, icon: Heart, href: getLocalePath(locale, "areas/rehabilitation") },
+    { name: t.comp4, icon: HandHeart, href: getLocalePath(locale, "areas/pflege") },
+    { name: t.comp5, icon: UserCheck, href: getLocalePath(locale, "areas/beratung-projektentwicklung") },
+    { name: t.comp6, icon: Building2, href: getLocalePath(locale, "areas/beratung-projektentwicklung") },
+    { name: t.comp7, icon: Globe, href: getLocalePath(locale, "areas/internationale-kooperationen") },
+    { name: t.comp8, icon: Lightbulb, href: getLocalePath(locale, "areas/beratung-projektentwicklung") },
+    { name: t.comp9, icon: Home, href: getLocalePath(locale, "areas/pflege") },
   ];
 
   return (
@@ -596,7 +596,7 @@ export function ValuesPageComponent({ locale = "de" }: ValuesPageComponentProps)
 
                 <div className="flex-shrink-0 flex items-center pt-2 lg:pt-0">
                   <Link
-                    href={`/${locale}/contact`}
+                    href={getLocalePath(locale, "contact")}
                     className="inline-flex items-center gap-2 px-6 sm:px-7 py-3 rounded-full bg-[#E5CF98] hover:bg-[#F0DDB3] text-[#142318] font-sans font-semibold text-[11px] sm:text-[11.5px] tracking-wider uppercase transition-all shadow-md shrink-0 whitespace-nowrap"
                   >
                     <span>
@@ -640,7 +640,7 @@ export function ValuesPageComponent({ locale = "de" }: ValuesPageComponentProps)
 
                 <div>
                   <Link
-                    href={`/${locale}/areas`}
+                    href={getLocalePath(locale, "areas")}
                     className="inline-flex items-center gap-2 px-6 sm:px-7 py-3 rounded-full bg-gradient-to-r from-[#ECCF93] to-[#D4AF67] text-[#142217] font-sans font-semibold text-[13px] tracking-wide hover:from-[#F2DAB0] hover:to-[#DEBD7A] transition-all shadow-md group"
                   >
                     <span>{t.areasBtn}</span>
@@ -769,7 +769,7 @@ export function ValuesPageComponent({ locale = "de" }: ValuesPageComponentProps)
 
                 <div>
                   <Link
-                    href={`/${locale}/career`}
+                    href={getLocalePath(locale, "career")}
                     className="inline-flex items-center gap-2 px-6 sm:px-7 py-3 rounded-full bg-gradient-to-r from-[#ECCF93] to-[#D4AF67] text-[#142217] font-sans font-semibold text-[13px] tracking-wide hover:from-[#F2DAB0] hover:to-[#DEBD7A] transition-all shadow-md group"
                   >
                     <span>{t.teamBtn}</span>

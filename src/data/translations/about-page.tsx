@@ -1,5 +1,5 @@
 import React from "react";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { applyNamespaceOverrides } from "@/lib/cms/cms-engine";
 
 export interface OrganigramItem {
@@ -887,7 +887,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "الرعاية الطبية الأولية والمتخصصة"
             : "Hausärztliche und fachärztliche Versorgung",
           badge: "§ 95 SGB V",
-          href: `/${locale}/mvz-hausarzt-facharzt`,
+          href: getLocalePath(locale, "mvz-hausarzt-facharzt"),
           iconKey: "stethoscope" as const,
         },
         {
@@ -904,7 +904,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "Klinik Germany GmbH (وفق § 30 GewO) - رعاية استشفائية سريرية وجراحية متكاملة"
             : "Klinik Germany GmbH (n. § 30 KH / GewO) - Stationäre, teilstationäre & operative Versorgung",
           badge: "§ 30 GewO",
-          href: `/${locale}/nabiota-clinics-germany`,
+          href: getLocalePath(locale, "nabiota-clinics-germany"),
           iconKey: "clinic" as const,
         },
         {
@@ -921,7 +921,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "مركز إعادة التأهيل والعلاج (GmbH) - علاج طبيعي، علاج وظيفي، علاج النطق، وتمارين تأهيلية"
             : "Rehabilitation & Therapy Center (GmbH) - Physiotherapie, Ergotherapie, Logopädie & MTT",
           badge: isTr ? "Ayakta Reha" : isAr ? "تأهيل متنقل" : "Ambulante Reha",
-          href: `/${locale}/nabiota-rehabilitation`,
+          href: getLocalePath(locale, "nabiota-rehabilitation"),
           iconKey: "rehab" as const,
         },
       ],
@@ -970,7 +970,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "Diagnostics GmbH (أشعة مقطعية + 3T MRI + أشعة سينية + فسيولوجيا عصبية وإدارة العينات المخبرية)"
             : "Diagnostics GmbH (CT + MRT 3T + Rö + Neurophysiologie & Labor-Probenmanagement)",
           badge: "3T MRT / CT",
-          href: `/${locale}/nabiota-diagnostics`,
+          href: getLocalePath(locale, "nabiota-diagnostics"),
           iconKey: "diagnostics" as const,
         },
         {
@@ -987,7 +987,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "HomeCare GmbH (تمريض تخصصي معتمد / علاج متقدم للجروح وفق SGB V & XI)"
             : "HomeCare GmbH (Qualifizierte Pflege / spezialisierte Wundversorgung nach SGB V & XI)",
           badge: "HomeCare",
-          href: `/${locale}/nabiota-homecare`,
+          href: getLocalePath(locale, "nabiota-homecare"),
           iconKey: "homecare" as const,
         },
       ],
@@ -1019,7 +1019,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "Medical Recruitment Services GmbH (استقطاب الكوادر الطبية ومعادلة ترخيص Approbation)"
             : "Medical Recruitment Services GmbH (Med. Vermittlungsservice & Approbationsbegleitung)",
           badge: isTr ? "Uzman İstihdamı" : isAr ? "استقطاب الكوادر" : "Recruitment",
-          href: `/${locale}/nabiota-medical-recruitment`,
+          href: getLocalePath(locale, "nabiota-medical-recruitment"),
           iconKey: "recruitment" as const,
         },
         {
@@ -1036,7 +1036,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "Real Estate GmbH (العقارات الطبية، تطوير العيادات، ومفاهيم التشغيل)"
             : "Real Estate GmbH (Med. Immobilien, Praxisentwicklung & Betreiberkonzepte)",
           badge: isTr ? "Medikal Gayrimenkul" : isAr ? "العقارات الطبية" : "Real Estate",
-          href: `/${locale}/nabiota-real-estate`,
+          href: getLocalePath(locale, "nabiota-real-estate"),
           iconKey: "real-estate" as const,
         },
         {
@@ -1053,7 +1053,7 @@ export function getAboutOrganigramColumns(locale: SupportedLocale): OrganigramCo
             ? "الإمداد الدوائي وSanitätshaus GmbH (المعينات الطبية التعويضية وصيدلية NabiOta)"
             : "Arzneimittelversorgung & Sanitätshaus GmbH (Med. Hilfsmittel & NabiOta Pharmacy)",
           badge: isTr ? "Medikal Malzeme & Eczane" : isAr ? "معينات وصيدلية" : "Supplies & Pharmacy",
-          href: `/${locale}/nabiota-sanitaetshaus`,
+          href: getLocalePath(locale, "nabiota-sanitaetshaus"),
           iconKey: "pharmacy" as const,
         },
       ],

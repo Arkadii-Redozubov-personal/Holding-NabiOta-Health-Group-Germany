@@ -2,6 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getLocalePath } from "@/lib/i18n";
 import {
   Building2,
   Stethoscope,
@@ -381,7 +382,7 @@ export function ClinicsGermanySection({ locale = "de" }: { locale?: string }) {
                 {c.lead[l]}
               </p>
               <Link
-                href={`/${l}/nabiota-clinics-germany`}
+                href={getLocalePath(l, "nabiota-clinics-germany")}
                 className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-xs shadow-sm transition-all"
               >
                 <span>{l === "ru" ? "Перейти на сайт клиники" : l === "en" ? "Visit the clinic website" : l === "tr" ? "Klinik web sitesine git" : l === "ar" ? "زيارة موقع العيادة" : l === "uz" ? "Klinika veb-saytiga o‘tish" : "Zur Klinik-Website"}</span>
@@ -431,7 +432,7 @@ export function ClinicsGermanySection({ locale = "de" }: { locale?: string }) {
                     {/* Mehr erfahren link */}
                     <div className="mt-4 pt-3.5 border-t border-[#EDE8DE]">
                       <Link
-                        href={`/${l}/nabiota-clinics-germany`}
+                        href={getLocalePath(l, "nabiota-clinics-germany")}
                         className="inline-flex items-center gap-1.5 text-[11.5px] sm:text-[12px] font-semibold text-[#9E7D3B] hover:text-[#142318] transition-colors"
                       >
                         <span>{l === "ru" ? "Подробнее" : l === "en" ? "Learn more" : l === "tr" ? "Daha fazla bilgi" : l === "ar" ? "اعرف المزيد" : l === "uz" ? "Batafsil" : "Mehr erfahren"}</span>
@@ -653,7 +654,7 @@ export function ClinicsGermanySection({ locale = "de" }: { locale?: string }) {
                       {d.text[l]}
                     </p>
                   </div>
-                  <Link href={`/${l}/nabiota-clinics-germany`} aria-label={d.title[l]} className="text-[#9E7D3B] hover:text-[#142318] shrink-0 p-1.5 transition-colors">
+                  <Link href={getLocalePath(l, "nabiota-clinics-germany")} aria-label={d.title[l]} className="text-[#9E7D3B] hover:text-[#142318] shrink-0 p-1.5 transition-colors">
                     <ArrowRight className="w-4.5 h-4.5 transition-transform group-hover:translate-x-0.5" />
                   </Link>
                 </div>

@@ -15,7 +15,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { PageHero } from "@/components/layout/PageHero";
 import { ServicesSection } from "@/components/sections/ServicesSection";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { getAreasPageBundle } from "@/data/translations/areas-page";
 
 // ── Small decorative SVG icons ─────────────────────────────────────────────
@@ -227,7 +227,7 @@ export function AreasPageComponent({ locale }: AreasPageComponentProps) {
                 </p>
 
                 <Link
-                  href={`/${locale}/values`}
+                  href={getLocalePath(locale, "values")}
                   className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-[#8C9886] bg-white/75 hover:bg-[#142318] hover:text-white hover:border-[#142318] text-[#2C3B2E] text-[12.5px] font-medium tracking-wide transition-all shadow-xs"
                 >
                   <span>{areasWhyNabiota.btn[l]}</span>
@@ -296,7 +296,7 @@ export function AreasPageComponent({ locale }: AreasPageComponentProps) {
 
               <div className="shrink-0">
                 <Link
-                  href={`/${locale}/contact`}
+                  href={getLocalePath(locale, "contact")}
                   className="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-[#E5D2A4] hover:bg-[#D4AF67] text-[#07150C] font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-all duration-200 hover:scale-[1.03]"
                 >
                   <span>{areasCta.btn[l]}</span>

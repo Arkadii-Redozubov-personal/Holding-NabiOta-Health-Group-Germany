@@ -2,6 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getLocalePath } from "@/lib/i18n";
 import {
   Activity,
   HeartPulse,
@@ -388,7 +389,7 @@ export function RehabilitationCompanySection({
                   {c.lead[l]}
                 </p>
                 <Link
-                  href={`/${l}/nabiota-rehabilitation`}
+                  href={getLocalePath(l, "nabiota-rehabilitation")}
                   className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-xs shadow-sm transition-all"
                 >
                   <span>{l === "ru" ? "Перейти на сайт реабилитации" : l === "en" ? "Visit the rehabilitation website" : l === "tr" ? "Rehabilitasyon web sitesine git" : l === "ar" ? "زيارة موقع إعادة التأهيل" : l === "uz" ? "Reabilitatsiya veb-saytiga o‘tish" : "Zur Rehabilitations-Website"}</span>
@@ -483,7 +484,7 @@ export function RehabilitationCompanySection({
                       {/* Learn more link */}
                       <div className="mt-4 pt-3.5 border-t border-[#EDE8DE]">
                         <Link
-                          href={`/${l}/nabiota-rehabilitation`}
+                          href={getLocalePath(l, "nabiota-rehabilitation")}
                           className="inline-flex items-center gap-1.5 text-[11.5px] sm:text-[12px] font-semibold text-[#9E7D3B] hover:text-[#142318] transition-colors"
                         >
                           <span>{l === "ru" ? "Подробнее" : l === "en" ? "Learn more" : "Mehr erfahren"}</span>

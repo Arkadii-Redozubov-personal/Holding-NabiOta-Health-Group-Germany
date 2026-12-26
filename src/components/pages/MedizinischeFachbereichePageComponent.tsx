@@ -21,7 +21,7 @@ import { MvzPrimaryCareSection } from "@/components/sections/MvzPrimaryCareSecti
 import { MvzSurgeryCareSection } from "@/components/sections/MvzSurgeryCareSection";
 import { ClinicsGermanySection } from "@/components/sections/ClinicsGermanySection";
 import { PageHero } from "@/components/layout/PageHero";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { businessAreas } from "@/data/areas";
 import { getMedizinischeFachbereicheTranslations } from "@/data/translations/medizinische-fachbereiche-page";
 
@@ -288,7 +288,7 @@ export function MedizinischeFachbereichePageComponent({ locale }: MedizinischeFa
                     </div>
 
                     <Link
-                      href={`/${locale}/mvz-hausarzt-facharzt`}
+                      href={getLocalePath(locale, "mvz-hausarzt-facharzt")}
                       aria-label={spotlight.linkText}
                       className="text-[#142318] hover:text-[#B89650] transition-colors flex items-center justify-center shrink-0 ml-1 p-1"
                     >
@@ -328,7 +328,7 @@ export function MedizinischeFachbereichePageComponent({ locale }: MedizinischeFa
                 {/* Link with underline and arrow */}
                 <div className="pt-2 sm:pt-4">
                   <Link
-                    href={`/${locale}/mvz-hausarzt-facharzt`}
+                    href={getLocalePath(locale, "mvz-hausarzt-facharzt")}
                     className="inline-flex items-center gap-2 text-xs sm:text-[13px] font-semibold text-[#142318] hover:text-[#B89650] underline decoration-[#D5B878] underline-offset-4 transition-colors"
                   >
                     <span>{spotlight.linkText}</span>
@@ -416,7 +416,7 @@ export function MedizinischeFachbereichePageComponent({ locale }: MedizinischeFa
                   {/* Bottom-left CTA Button */}
                   <div className="pt-2">
                     <Link
-                      href={`/${locale}/mvz-hausarzt-facharzt`}
+                      href={getLocalePath(locale, "mvz-hausarzt-facharzt")}
                       className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-[12px] sm:text-[12.5px] shadow-sm transition-all"
                     >
                       <span>{isUz ? "Qabulga yozilish" : isRu ? "Записаться на прием" : isEn ? "Book an Appointment" : isTr ? "Randevu Alın" : isAr ? "حجز موعد" : "Termin vereinbaren"}</span>
@@ -507,11 +507,11 @@ export function MedizinischeFachbereichePageComponent({ locale }: MedizinischeFa
                 const EntityIcon = [Stethoscope, ScalpelIcon, Building2][eIdx] || Building2;
                 const entityHref =
                     eIdx === 0
-                    ? `/${locale}/mvz-hausarzt-facharzt`
+                    ? getLocalePath(locale, "mvz-hausarzt-facharzt")
                     : eIdx === 1
                     ? "https://my-bandscheibe.de/"
                     : eIdx === 2
-                    ? `/${locale}/nabiota-clinics-germany`
+                    ? getLocalePath(locale, "nabiota-clinics-germany")
                     : null;
                 return (
                   <div
@@ -632,7 +632,7 @@ export function MedizinischeFachbereichePageComponent({ locale }: MedizinischeFa
               {/* Right: Gold Pill Button */}
               <div className="shrink-0">
                 <Link
-                  href={`/${locale}/nabiota-clinics-germany`}
+                  href={getLocalePath(locale, "nabiota-clinics-germany")}
                   className="inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-[#E5D2A4] hover:bg-[#D4AF67] text-[#07150C] font-semibold text-xs sm:text-sm tracking-wide shadow-md transition-all duration-200 hover:scale-[1.03]"
                 >
                   <span>{ctaSection.btn}</span>

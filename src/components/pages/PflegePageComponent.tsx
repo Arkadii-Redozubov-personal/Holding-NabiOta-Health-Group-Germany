@@ -33,6 +33,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { PageHero } from "@/components/layout/PageHero";
+import { getLocalePath } from "@/lib/i18n";
 import type { SupportedLocale } from "@/lib/i18n";
 import { HomeCareCompanySection } from "@/components/sections/HomeCareCompanySection";
 import { SanitaetshausCompanySection } from "@/components/sections/SanitaetshausCompanySection";
@@ -479,7 +480,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
               </div>
 
               <Link
-                href={`/${locale}/nabiota-homecare`}
+                href={getLocalePath(locale, "nabiota-homecare")}
                 className="self-start sm:self-auto inline-flex items-center gap-1.5 px-6 py-3 rounded-full bg-white hover:bg-[#FAF9F5] text-[#0D2619] border border-[#C8B896] text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
               >
                 {t.testimonials.btnMore}
@@ -667,7 +668,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
 
               <div>
                 <Link
-                  href={`/${locale}/nabiota-homecare`}
+                  href={getLocalePath(locale, "nabiota-homecare")}
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#0D2619] hover:bg-[#163D29] text-white text-xs sm:text-sm font-medium transition-all duration-300 shadow-md group"
                 >
                   <span>{t.cta.btn}</span>
@@ -827,7 +828,7 @@ export function PflegePageComponent({ locale = "de" }: Props) {
                       {isUz ? "Yopish" : isRu ? "Закрыть" : isEn ? "Close" : isTr ? "Kapat" : isAr ? "إغلاق" : "Schließen"}
                     </button>
                     <Link
-                      href={`/${locale}/${selectedSupplyModal ? "nabiota-sanitaetshaus" : "nabiota-homecare"}`}
+                      href={getLocalePath(locale, selectedSupplyModal ? "nabiota-sanitaetshaus" : "nabiota-homecare")}
                       onClick={() => {
                         setSelectedService(null);
                         setSelectedSupplyModal(null);

@@ -7,7 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { PageHero } from "@/components/layout/PageHero";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { getContactPageTranslations, getContactLocations, LocationOffice } from "@/data/translations/contact-page";
 import { useCookieConsent } from "@/lib/cookies/consent";
 import { getCookieTranslations } from "@/data/translations/cookies";
@@ -543,7 +543,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                         {locale === "uz" ? (
                           <>
                             Men{" "}
-                            <Link href={`/${locale}/privacy`} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
+                            <Link href={getLocalePath(locale, "privacy")} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
                               maxfiylik siyosati
                             </Link>{" "}
                             bilan tanishdim va ma'lumotlarim qayta ishlanishiga rozilik bildiraman. *
@@ -551,7 +551,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                         ) : locale === "ru" ? (
                           <>
                             Я ознакомился(ась) с{" "}
-                            <Link href={`/${locale}/privacy`} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
+                            <Link href={getLocalePath(locale, "privacy")} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
                               политикой конфиденциальности
                             </Link>{" "}
                             и даю согласие на обработку данных. *
@@ -559,14 +559,14 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                         ) : locale === "en" ? (
                           <>
                             I have read the{" "}
-                            <Link href={`/${locale}/privacy`} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
+                            <Link href={getLocalePath(locale, "privacy")} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
                               privacy policy
                             </Link>{" "}
                             and consent to data processing. *
                           </>
                         ) : locale === "tr" ? (
                           <>
-                            <Link href={`/${locale}/privacy`} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
+                            <Link href={getLocalePath(locale, "privacy")} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
                               Gizlilik politikasını
                             </Link>{" "}
                             okudum ve kişisel verilerimin işlenmesini kabul ediyorum. *
@@ -574,7 +574,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                         ) : locale === "ar" ? (
                           <>
                             لقد قرأت{" "}
-                            <Link href={`/${locale}/privacy`} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
+                            <Link href={getLocalePath(locale, "privacy")} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
                               سياسة الخصوصية
                             </Link>{" "}
                             وأوافق على معالجة بياناتي وفقاً لها. *
@@ -582,7 +582,7 @@ export function ContactPageComponent({ locale = "de" }: ContactPageComponentProp
                         ) : (
                           <>
                             Ich habe die{" "}
-                            <Link href={`/${locale}/privacy`} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
+                            <Link href={getLocalePath(locale, "privacy")} className="text-[#8C6D2B] underline hover:text-[#132B1E]">
                               Datenschutzerklärung
                             </Link>{" "}
                             gelesen und willige ein. *

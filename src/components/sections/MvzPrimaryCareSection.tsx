@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getLocalePath } from "@/lib/i18n";
 import {
   Stethoscope,
   HeartPulse,
@@ -742,7 +743,7 @@ export function MvzPrimaryCareSection({ locale = "de" }: { locale?: string }) {
                 {conciseCopy[l].lead}
               </p>
               <Link
-                href={`/${l}/mvz-hausarzt-facharzt`}
+                href={getLocalePath(l, "mvz-hausarzt-facharzt")}
                 className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#EED4A2] via-[#E4C58B] to-[#D5B878] text-[#142318] hover:brightness-105 font-semibold text-xs shadow-sm transition-all"
               >
                 <span>{l === "ru" ? "Перейти на сайт MVZ" : l === "en" ? "Visit the MVZ website" : l === "tr" ? "MVZ web sitesine git" : l === "ar" ? "زيارة موقع MVZ" : l === "uz" ? "MVZ veb-saytiga o‘tish" : "Zur MVZ-Website"}</span>
@@ -884,7 +885,7 @@ export function MvzPrimaryCareSection({ locale = "de" }: { locale?: string }) {
 
               <div>
                 <Link
-                  href={`/${l}/mvz-hausarzt-facharzt`}
+                  href={getLocalePath(l, "mvz-hausarzt-facharzt")}
                   className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-[#8C9886] bg-white/70 hover:bg-[#142318] hover:text-white hover:border-[#142318] text-[#2C3B2E] text-[12.5px] font-medium tracking-wide transition-all shadow-xs"
                 >
                   <span>{l === "uz" ? "Batafsil" : l === "tr" ? "Daha fazla bilgi" : l === "ar" ? "المزيد من التفاصيل" : l === "ru" ? "Подробнее" : l === "en" ? "Learn more" : "Mehr erfahren"}</span>
@@ -994,7 +995,7 @@ export function MvzPrimaryCareSection({ locale = "de" }: { locale?: string }) {
                   <p className="text-[12px] sm:text-[12.5px] text-[#E4EFE8] leading-relaxed pl-0.5 font-normal">
                     {conciseCopy[l].dutySummaries[i]}
                   </p>
-                  <Link href={`/${l}/mvz-hausarzt-facharzt`} aria-label={d.title[l]} className="absolute right-4 bottom-4 text-[#F4DFC0] hover:text-[#D5B878] p-1 transition-colors">
+                  <Link href={getLocalePath(l, "mvz-hausarzt-facharzt")} aria-label={d.title[l]} className="absolute right-4 bottom-4 text-[#F4DFC0] hover:text-[#D5B878] p-1 transition-colors">
                     <ArrowRight className="w-4.5 h-4.5 transition-transform group-hover:translate-x-0.5" />
                   </Link>
                 </div>

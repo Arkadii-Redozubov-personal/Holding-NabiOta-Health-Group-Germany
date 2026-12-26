@@ -16,7 +16,7 @@ import { RehabilitationPageComponent } from "@/components/pages/RehabilitationPa
 import { PflegePageComponent } from "@/components/pages/PflegePageComponent";
 import { BeratungPageComponent } from "@/components/pages/BeratungPageComponent";
 import { InternationalPageComponent } from "@/components/pages/InternationalPageComponent";
-import { SupportedLocale, getDictionary } from "@/lib/i18n";
+import { SupportedLocale, getDictionary, getLocalePath } from "@/lib/i18n";
 import { Metadata } from "next";
 import { getLocaleAlternates } from "@/lib/seo";
 
@@ -366,7 +366,7 @@ export default async function LocalizedAreaDetailPage({ params }: LocalizedAreaD
                     : "Unser Team beantwortet gerne Ihre individuellen Fragen und Kooperationsanfragen."}
                 </p>
               </div>
-              <Button variant="gold-solid" size="md" href={`/${locale}/contact`}>
+              <Button variant="gold-solid" size="md" href={getLocalePath(locale, "contact")}>
                 {dict.nav.contactCta}
               </Button>
             </div>

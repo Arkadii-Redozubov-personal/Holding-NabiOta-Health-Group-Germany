@@ -34,7 +34,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { PageHero } from "@/components/layout/PageHero";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { MvzContractSection } from "@/components/sections/MvzContractSection";
 import { getPartnersPageTranslations } from "@/data/translations/partners-page";
 
@@ -131,7 +131,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
 
               <div className="shrink-0">
                 <Link
-                  href={`/${locale}/contact`}
+                  href={getLocalePath(locale, "contact")}
                   className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#B8934A] hover:text-[#0B2516] transition-colors group"
                 >
                   <span>
@@ -1021,7 +1021,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
 
                 <div className="pt-1.5">
                   <Link
-                    href={`/${locale}/contact`}
+                    href={getLocalePath(locale, "contact")}
                     className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 h-[48px] sm:h-[50px] rounded-full bg-gradient-to-r from-[#ECCF96] via-[#DFBF76] to-[#C8A050] hover:from-[#F4DCAC] hover:to-[#D4AC5B] text-[#08170D] text-xs sm:text-[13.5px] font-semibold transition-all duration-300 shadow-sm group hover:scale-[1.02]"
                   >
                     <span>
@@ -1187,7 +1187,7 @@ export function PartnersPageComponent({ locale = "de" }: PartnersPageComponentPr
                 </button>
 
                 <Link
-                  href={`/${locale}/contact`}
+                  href={getLocalePath(locale, "contact")}
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#0B2516] hover:bg-[#163D29] text-white text-xs sm:text-sm font-semibold transition-all duration-300 shadow-md group order-1 sm:order-2"
                 >
                   <span>{selectedPillar.modal.ctaButtonText}</span>

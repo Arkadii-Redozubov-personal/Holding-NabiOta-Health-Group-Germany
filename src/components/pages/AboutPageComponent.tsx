@@ -7,7 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/layout/Container";
 import { HoldingPurposeSection } from "@/components/sections/HoldingPurposeSection";
-import { SupportedLocale } from "@/lib/i18n";
+import { SupportedLocale, getLocalePath } from "@/lib/i18n";
 import { getAboutPageTranslations, getAboutOrganigramColumns } from "@/data/translations/about-page";
 import {
   ChevronRight,
@@ -1487,7 +1487,7 @@ export function AboutPageComponent({ locale = "de" }: AboutPageComponentProps) {
               </div>
 
               <Link
-                href={`/${locale}/contact`}
+                href={getLocalePath(locale, "contact")}
                 className="group inline-flex items-center gap-2 px-7 py-3 rounded-full bg-gradient-to-r from-[#ECCF96] to-[#D8B772] text-[#142217] font-sans font-semibold text-xs sm:text-sm tracking-wide shadow-lg hover:from-[#F2DAB0] hover:to-[#DEBD7A] transition-all duration-300 flex-shrink-0"
               >
                 <span>{t.ctaBtn}</span>
