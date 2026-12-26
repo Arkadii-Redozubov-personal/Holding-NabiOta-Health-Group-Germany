@@ -92,6 +92,7 @@ export const Share2 = createIcon(P.ShareNetwork);
 export const MessageSquare = createIcon(P.ChatText);
 export const Languages = createIcon(P.Translate);
 export const Linkedin = createIcon(P.LinkedinLogo);
+export const Facebook = createIcon(P.FacebookLogo);
 export const Instagram = createIcon(P.InstagramLogo);
 export const Youtube = createIcon(P.YoutubeLogo);
 export const QrCode = createIcon(P.QrCode);

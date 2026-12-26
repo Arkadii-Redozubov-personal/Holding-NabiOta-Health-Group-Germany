@@ -17,6 +17,7 @@ export const footerLegalNavigation: NavigationItem[] = [
 ];
 
 export const socialLinks = [
+  { name: "Facebook", href: "https://www.facebook.com/profile.php?id=61596295867488", icon: "Facebook" },
   { name: "LinkedIn", href: "https://www.linkedin.com", icon: "Linkedin" },
   { name: "XING", href: "https://www.xing.com", icon: "Briefcase" },
   { name: "Instagram", href: "https://www.instagram.com", icon: "Instagram" },

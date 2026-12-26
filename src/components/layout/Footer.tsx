@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, Globe, Mail, Phone, Linkedin, Instagram, Youtube, Briefcase } from "@/lib/icons";
+import { MapPin, Globe, Mail, Phone, Linkedin, Facebook, Instagram, Youtube, Briefcase } from "@/lib/icons";
 import { Container } from "./Container";
 import { Logo } from "@/components/ui/Logo";
 import { companyInfo } from "@/data/company";
@@ -152,6 +152,15 @@ export function Footer({ currentLocale = "de" }: FooterProps) {
                 {dict.footer.networkTitle}
               </p>
               <div className="flex items-center gap-3">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61596295867488"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white/75 hover:text-[#ECCF96] transition-colors p-1 flex items-center justify-center"
+                  aria-label="NabiOta auf Facebook"
+                >
+                  <Facebook className="w-5.5 h-5.5" />
+                </a>
                 <a
                   href="https://www.linkedin.com"
                   target="_blank"

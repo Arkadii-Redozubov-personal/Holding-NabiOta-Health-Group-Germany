@@ -57,6 +57,7 @@ const structuredDataGraph = {
       image: `${siteUrl}/images/hero/campus.webp`,
       telephone: companyInfo.phones.sekretariat,
       email: companyInfo.email,
+      sameAs: ["https://www.facebook.com/profile.php?id=61596295867488"],
       address: {
         "@type": "PostalAddress",
         streetAddress: companyInfo.street,
