@@ -51,7 +51,7 @@ export function getBeratungPageTranslations(locale: SupportedLocale = "de") {
     title: isUz
       ? "Ko'chmas mulk va loyihalarni rivojlantirish"
       : isRu
-      ? "Консалтинг и девелопмент недвижимости"
+      ? "Консалтинг и развитие проектов недвижимости"
       : isEn
       ? "Real Estate & Project Development"
       : isTr

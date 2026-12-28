@@ -64,7 +64,7 @@ const areaTitles: Record<string, Record<SupportedLocale, string>> = {
   "beratung-projektentwicklung": {
     de: "Beratung & Services",
     en: "Consulting & Services",
-    ru: "Консалтинг и девелопмент",
+    ru: "Консалтинг и развитие проектов",
     tr: "Danışmanlık & Hizmetler",
     ar: "الاستشارات والخدمات",
     uz: "Konsalting va xizmatlar",
@@ -110,7 +110,7 @@ const areaDescriptions: Record<string, Partial<Record<SupportedLocale, string>>>
   },
   "beratung-projektentwicklung": {
     en: "Turnkey medical real estate development, MVZ planning, clinical architecture, radiation protection, and healthcare consulting in Germany.",
-    ru: "Проектирование и девелопмент медицинских объектов под ключ, планирование MVZ и клиник, консалтинг в сфере здравоохранения Германии.",
+    ru: "Проектирование и развитие медицинских объектов под ключ, планирование MVZ и клиник, консалтинг в сфере здравоохранения Германии.",
     tr: "Almanya'da anahtar teslim hastane ve klinik gayrimenkul geliştirme, MVZ planlama ve sağlık sektörü danışmanlığı.",
     ar: "تطوير العقارات الطبية المتكاملة، وتخطيط المراكز الطبية والعيادات، والاستشارات الهندسية والتشغيلية في ألمانيا.",
     uz: "Germaniyada tibbiy ko'chmas mulkni kalit topshirish asosida rivojlantirish, MVZ va klinikalar konsaltingi.",

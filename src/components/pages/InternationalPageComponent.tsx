@@ -14,7 +14,6 @@ import {
   HeartHandshake,
   Heart,
   FolderKanban,
-  Star,
   CheckCircle2,
   ShieldCheck,
   X,
@@ -247,80 +246,6 @@ export function InternationalPageComponent({ locale = "de" }: Props) {
               </div>
             </div>
           </div>
-        </section>
-
-        {/* ========================================================================= */}
-        {/* SECTION 6: STIMMEN AUS DER ZUSAMMENARBEIT (3 TESTIMONIALS - LARGER CARDS) */}
-        {/* ========================================================================= */}
-        <section className="py-14 sm:py-16 lg:py-20 bg-[#FAF7F2] border-t border-[#EBE6DC]">
-          <Container>
-            {/* Header matching Photo */}
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
-              <div className="space-y-2.5 max-w-2xl">
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-[#0B2516] leading-tight">
-                  {t.s6.title}
-                </h2>
-                <p className="text-xs sm:text-sm text-[#4A5D52] leading-relaxed">
-                  {t.s6.subtitle}
-                </p>
-              </div>
-
-              <div className="shrink-0">
-                <Link
-                  href={getLocalePath(locale, "nabiota-medical-recruitment")}
-                  className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#B8934A] hover:text-[#0B2516] transition-colors group"
-                >
-                  <span>{t.s6.linkAll}</span>
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </Link>
-              </div>
-            </div>
-
-            {/* 3 Testimonials Grid matching Photo 2: LARGER cards, prominent avatars, full quote */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7">
-              {t.s6.items.map((item, idx) => (
-                <div
-                  key={idx}
-                  className="bg-white rounded-2xl sm:rounded-3xl p-7 sm:p-8 border border-[#E5DFD3] shadow-xs flex flex-col justify-between space-y-6 min-h-[270px] sm:min-h-[290px]"
-                >
-                  {/* Top: Avatar on left + Quote on right */}
-                  <div className="flex items-start gap-4 sm:gap-5">
-                    <div className="relative w-16 h-16 sm:w-18 sm:h-18 rounded-full overflow-hidden border-2 border-[#D8C7A5]/80 shrink-0 shadow-2xs">
-                      <Image
-                        src={item.avatar}
-                        alt={item.name}
-                        fill
-                        className="object-cover"
-                      />
-                    </div>
-                    <p className="text-xs sm:text-[14px] text-[#1B3A29] leading-relaxed italic flex-1 pt-1 font-serif sm:font-sans">
-                      {item.quote}
-                    </p>
-                  </div>
-
-                  {/* Middle: Author Info */}
-                  <div className="space-y-1 pl-1">
-                    <h4 className="text-sm sm:text-base font-bold text-[#0B2516] leading-tight">
-                      {item.name}
-                    </h4>
-                    <p className="text-xs text-[#556358] leading-tight">
-                      {item.role}
-                    </p>
-                    <p className="text-xs text-[#556358] leading-tight">
-                      {item.location}
-                    </p>
-                  </div>
-
-                  {/* Bottom: 5 Gold Stars */}
-                  <div className="pt-1 flex text-[#D4AF37] gap-1 pl-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 sm:w-4.5 sm:h-4.5 fill-[#D4AF37]" />
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </Container>
         </section>
 
         {/* ========================================================================= */}

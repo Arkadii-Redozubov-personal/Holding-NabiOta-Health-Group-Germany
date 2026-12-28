@@ -16,7 +16,6 @@ import {
   Accessibility,
   HeartHandshake,
   Check,
-  Star,
   Users,
   Award,
   Phone,
@@ -463,74 +462,6 @@ export function PflegePageComponent({ locale = "de" }: Props) {
                   </div>
                 ))}
               </div>
-            </div>
-          </Container>
-        </section>
-
-        {/* ========================================================================= */}
-        {/* SECTION 6: TESTIMONIALS (ENLARGED REVIEWS)                                */}
-        {/* ========================================================================= */}
-        <section className="py-16 sm:py-24 bg-[#FAF9F5] border-t border-[#EAE3D5]">
-          <Container size="wide">
-            {/* Header with Read More button on right */}
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12 sm:mb-14">
-              <div className="max-w-2xl space-y-2">
-                <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] text-[#0F2A1D] font-normal leading-tight">
-                  {t.testimonials.title}
-                </h2>
-                <p className="text-sm sm:text-base text-[#4A5D52]">
-                  {t.testimonials.desc}
-                </p>
-              </div>
-
-              <Link
-                href={getLocalePath(locale, "nabiota-homecare")}
-                className="self-start sm:self-auto inline-flex items-center gap-1.5 px-6 py-3 rounded-full bg-white hover:bg-[#FAF9F5] text-[#0D2619] border border-[#C8B896] text-xs sm:text-sm font-medium transition-all duration-300 shadow-sm"
-              >
-                {t.testimonials.btnMore}
-              </Link>
-            </div>
-
-            {/* 3 ENLARGED Testimonial Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {t.testimonials.cards.map((item, idx) => (
-                <div
-                  key={idx}
-                  className="bg-white rounded-3xl p-8 sm:p-10 border border-[#EBE4D8] shadow-md flex flex-col justify-between space-y-6"
-                >
-                  {/* Top: 5 Gold Stars & Quote */}
-                  <div className="space-y-4">
-                    <div className="flex items-center gap-1 text-amber-500">
-                      {[...Array(5)].map((_, starIdx) => (
-                        <Star key={starIdx} className="w-4 h-4 fill-amber-500" />
-                      ))}
-                    </div>
-                    <p className="text-sm sm:text-base md:text-[17px] text-[#1E382A] font-serif italic leading-relaxed">
-                      {item.quote}
-                    </p>
-                  </div>
-
-                  {/* Bottom: Avatar & Name */}
-                  <div className="pt-5 border-t border-[#F2ECE1] flex items-center gap-4">
-                    <div className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0 border-2 border-[#D5B878]">
-                      <Image
-                        src={item.avatar}
-                        alt={item.name}
-                        fill
-                        className="object-cover"
-                      />
-                    </div>
-                    <div>
-                      <h4 className="font-serif text-base sm:text-lg font-bold text-[#0F2A1D] leading-tight">
-                        {item.name}
-                      </h4>
-                      <p className="text-xs sm:text-sm text-[#5B6E63] mt-0.5">
-                        {item.role}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              ))}
             </div>
           </Container>
         </section>

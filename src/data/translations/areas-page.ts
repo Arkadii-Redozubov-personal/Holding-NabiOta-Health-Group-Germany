@@ -240,7 +240,7 @@ export const areasDivisions = [
     title: {
       de: "Beratung & Projektentwicklung",
       en: "Consulting & Project Development",
-      ru: "Консалтинг и девелопмент",
+      ru: "Консалтинг и развитие проектов",
       tr: "Danismanlik ve Proje Gelistirme",
       ar: "الاستشارات وتطوير المشاريع",
       uz: "Konsalting va loyihalash",

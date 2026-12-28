@@ -592,27 +592,27 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
         },
         {
           q: isUz
-            ? "NabiOta HomeCare parvarishni qanchalik tez boshlay oladi?"
+            ? "NabiOta HomeCare parvarishni qachondan boshlaydi?"
             : isRu
-            ? "Как быстро NabiOta HomeCare может приступить к уходу?"
+            ? "Когда NabiOta HomeCare начнет прием и уход?"
             : isEn
-            ? "How quickly can NabiOta HomeCare initiate services?"
+            ? "When will NabiOta HomeCare begin active care?"
             : isTr
-            ? "NabiOta HomeCare bakıma ne kadar sürede başlayabilir?"
+            ? "NabiOta HomeCare ne zaman aktif bakıma başlayacak?"
             : isAr
-            ? "ما مدى سرعة NabiOta HomeCare في بدء تقديم الرعاية؟"
-            : "Wie schnell kann die NabiOta HomeCare die Versorgung aufnehmen?",
+            ? "متى ستبدأ NabiOta HomeCare بتقديم الرعاية الفعلية؟"
+            : "Ab wann nimmt die NabiOta HomeCare den Betrieb auf?",
           a: isUz
-            ? "Shoshilinch holatlarda (masalan, statsionardan chiqarilganda yoki o'tkir yarada) biz birinchi qo'ng'iroq yoki retsept topshirilgandan keyin 24-48 soat ichida parvarishni boshlaymiz."
+            ? "Bo'lim hozirda tashkil etish va litsenziyalash bosqichida. Barcha ruxsatnomalar olingandan va rasmiy ochilishdan so'ng tezkor boshlash rejalashtirilgan."
             : isRu
-            ? "В срочных случаях (например, при выписке из стационара или острой ране) мы начинаем уход в течение 24-48 часов после первого звонка или передачи рецепта."
+            ? "Подразделение находится в стадии создания и получения лицензий. Прием подопечных начнется после завершения подготовки и официального открытия."
             : isEn
-            ? "In urgent cases, such as immediate hospital discharge or acute wound treatment, we can initiate care within 24 to 48 hours following an initial phone consultation or recipe transfer."
+            ? "This care service is currently in planning and licensing. Active patient intake will begin once all statutory approvals are completed."
             : isTr
-            ? "Acil durumlarda - özellikle kısa süreli hastane taburculuklarında veya taze ameliyat yaralarında - iletişime geçtikten sonra genellikle 24 ila 48 saat içinde bakımı başlatabiliyoruz."
+            ? "Birim şu anda kurulum ve ruhsatlandırma aşamasındadır. Hizmet alımı tüm resmi izinler tamamlandıktan sonra başlayacaktır."
             : isAr
-            ? "في الحالات العاجلة - وخاصة عند الخروج السريع من المستشفى أو وجود جروح جراحية طازجة - يمكننا عادةً بدء تقديم الرعاية في غضون 24 إلى 48 ساعة من التواصل معنا."
-            : "In dringlichen Fällen - insbesondere bei kurzfristiger Krankenhausentlassung oder frischen Operationswunden - können wir die Versorgung in der Regel innerhalb von 24 bis 48 Stunden nach Kontaktaufnahme starten.",
+            ? "الخدمة حالياً قيد التأسيس والترخيص، وسيبدأ استقبال المرضى فور استكمال كافة التراخيص الرسمية."
+            : "Der ambulante Pflegedienst befindet sich derzeit im Aufbau und im Zulassungsverfahren. Eine aktive Versorgung beginnt erst nach Erteilung aller behördlichen Genehmigungen.",
         },
         {
           q: isUz
