@@ -512,56 +512,7 @@ export function getPflegePageTranslations(locale: SupportedLocale = "de") {
         ? "تعرف على الأثر الإيجابي الحقيقي الذي تحدثه رعايتنا التمريضية في الحياة اليومية للعائلات."
         : "Erfahren Sie von Familien, welchen spürbaren Unterschied unsere Pflege im Alltag macht.",
       btnMore: isUz ? "Barcha fikrlar +" : isRu ? "Все отзывы +" : isEn ? "Read More Reviews +" : isTr ? "Diğer Değerlendirmeler +" : isAr ? "المزيد من التقييمات +" : "Weitere Bewertungen +",
-      cards: [
-        {
-          quote: isUz
-            ? "«NabiOta HomeCare hamshiralari nihoyatda e'tiborli, punktual va professional. Ular oyoqdagi operatsiyadan keyingi murakkab yarani davolashni o'z zimmalariga olishdi va bir oy ichida hammasi butunlay bitib ketdi!»"
-            : isRu
-            ? "«Медсёстры NabiOta HomeCare невероятно чуткие, пунктуальные и профессиональные. Они взяли на себя обработку сложной раны после операции на стопе, и за месяц всё идеально зажило!»"
-            : isEn
-            ? "“The nurses from NabiOta HomeCare are kind, punctual, and remarkably skilled. They treated a complicated postoperative wound, and it healed completely within four weeks!”"
-            : isTr
-            ? "“NabiOta HomeCare ekibi son derece sevecen, dakik ve yüksek yetkinliğe sahip. Sertifikalı yara yönetimi sayesinde haftalardır duraksayan ameliyat yaram nihayet tamamen kapandı!”"
-            : isAr
-            ? "«طواقم NabiOta HomeCare في قمة اللطف والدقة والمهنية العالية. بفضل الإدارة المعتمدة للجروح، التئم جرحي الجراحي تماماً بعد أسابيع من المعاناة!»"
-            : "„Die Pflegekräfte von NabiOta HomeCare sind herzlich, pünktlich und hochkompetent. Dank des zertifizierten Wundmanagements ist meine postoperative Wunde nach wochenlangem Stillstand endlich vollkommen verheilt!“",
-          name: "Sarah L.",
-          role: isUz ? "Bemor, Myonxengladbax" : isRu ? "Пациентка, Мёнхенгладбах" : isEn ? "Patient, Mönchengladbach" : isTr ? "Hasta, Mönchengladbach" : isAr ? "مريضة، مونشنغلادباخ" : "Patientin, Mönchengladbach",
-          avatar: "/images/nursing/avatar-sarah.webp",
-        },
-        {
-          quote: isUz
-            ? "«Biriktirilgan hamshira tufayli onam o'zini mutlaqo xavfsiz his qilmoqda. Ular parvarish darajasini oshirishga yordam berishdi va dorilarni tarqatishni to'liq o'z zimmalariga olishdi.»"
-            : isRu
-            ? "«Благодаря закрепленной медсестре моя мама чувствует себя в полной безопасности. Они помогли оформить повышение степени ухода и взяли на себя выдачу лекарств.»"
-            : isEn
-            ? "“Thanks to the primary nurse system, my mother feels completely secure at home. They guided us through the Pflegegrad upgrade and handle all medications flawlessly.”"
-            : isTr
-            ? "“Sabit primer hemşire sayesinde annem evinde kendini tamamen güvende hissediyor. Ekip ayrıca bakım derecesinin yükseltilmesi başvurusunda da bize mükemmel destek oldu.”"
-            : isAr
-            ? "«بفضل نظام الممرض المخصص الثابت، تشعر والدتي بالأمان التام في بيتها. كما ساعدنا الفريق باحترافية في إجراءات رفع درجة الرعاية لدى الصندوق.»"
-            : "„Dank der festen Bezugspflegekraft fühlt sich meine Mutter zu Hause rundum geborgen. Das Team hat uns auch beim Antrag auf Höherstufung des Pflegegrads optimal zur Seite gestanden.“",
-          name: "James T.",
-          role: isUz ? "Bemorning o'g'li (Pflegegrad 3)" : isRu ? "Сын пациентки (Pflegegrad 3)" : isEn ? "Son of Patient (Care Level 3)" : isTr ? "Hasta Yakını (Bakım Derecesi 3)" : isAr ? "ابن مريضة (درجة الرعاية 3)" : "Sohn einer Klientin (Pflegegrad 3)",
-          avatar: "/images/nursing/avatar-james.webp",
-        },
-        {
-          quote: isUz
-            ? "«Oila a'zosidek samimiy munosabat. Shifoxonadan chiqqandan so'ng dadamga zond va inyeksiyalar kerak bo'lganda, NabiOta mutaxassislari kuniga ikki marta qat'iy jadval bo'yicha kelishdi. Katta rahmat!»"
-            : isRu
-            ? "«Отношение как к члену семьи. Когда после больницы папе требовался зонд и инъекции, специалисты NabiOta приезжали дважды в день точно по графику. Огромное спасибо!»"
-            : isEn
-            ? "“They treat you like family. When my father required tube feeding and injections after hospital discharge, NabiOta nurses were there reliably twice a day. True lifesavers.”"
-            : isTr
-            ? "“Burada gerçekten aileden biri gibi ilgi görüyorsunuz. Babam hastaneden çıktıktan sonra tüple beslenme ve iğnelere ihtiyaç duyduğunda NabiOta HomeCare anında imdadımıza yetişti.”"
-            : isAr
-            ? "«رعاية تتسم بدفء إنساني حقيقي كأنك بين أهلك. عندما احتاج والدي للتغذية بالأنبوب والحقن بعد خروجه من المستشفى، كانت NabiOta HomeCare حاضرة فوراً.»"
-            : "„Hier wird man mit echter Herzenswärme betreut. Als mein Vater nach der Klinik Sondenernährung und Injektionen brauchte, war NabiOta HomeCare sofort zur Stelle. Höchste Verlässlichkeit!“",
-          name: "Linda M.",
-          role: isUz ? "Bemorning qizi" : isRu ? "Дочь пациента" : isEn ? "Daughter of Patient" : isTr ? "Hasta Yakını" : isAr ? "ابنة مريض" : "Angehörige eines Patienten",
-          avatar: "/images/nursing/avatar-linda.webp",
-        },
-      ],
+      cards: [],
     },
     faq: {
       title: isUz ? "Ko'p beriladigan savollar" : isRu ? "Часто задаваемые вопросы" : isEn ? "Frequently Asked Questions" : isTr ? "Sıkça Sorulan Sorular" : isAr ? "الأسئلة الشائعة" : "Häufig gestellte Fragen",

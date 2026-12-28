@@ -331,29 +331,7 @@ export const careerTranslations = {
         badgeTitle: "Gemeinsam wachsen.",
         badgeSub: "Leben verbessern.",
       },
-      testimonials: [
-        {
-          quote:
-            "„Dank der professionellen Approbationsbegleitung von NabiOta konnte ich mich voll auf meine Fachsprachprüfung konzentrieren. Heute leite ich als Facharzt für Kardiologie eine Sprechstunde im MVZ.“",
-          author: "Dr. med. Tariq Al-Mansoor",
-          role: "Facharzt für Innere Medizin & Kardiologie, NabiOta® MVZ",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "„Die Anerkennung meines Pflegeexamens aus dem Ausland lief mit NabiOta absolut reibungslos. Wohnungsvermittlung, Sprachcoaching und ein herzliches Team haben mir den Start in Deutschland enorm erleichtert.“",
-          author: "Elena Rostova",
-          role: "Examinierte Intensivpflegefachkraft, NabiOta® Clinics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "„Moderne MRT-Geräte, strukturierte Arbeitszeiten ohne ausufernde Nachtdienste und ein faires Miteinander machen NabiOta zu einem Arbeitsplatz, an den man jeden Tag gerne kommt.“",
-          author: "Marco Di Bernardo",
-          role: "Leitender MTRA, NabiOta® Diagnostics Center",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-      ],
+      testimonials: [],
       cta: {
         title: "Werden Sie Teil von NabiOta®.",
         desc: "Entdecken Sie unsere aktuellen Stellenangebote oder reichen Sie Ihre Initiativbewerbung für unser Recruitment-Programm ein.",
@@ -723,29 +701,7 @@ export const careerTranslations = {
         badgeTitle: "Growing together.",
         badgeSub: "Improving lives.",
       },
-      testimonials: [
-        {
-          quote:
-            "“Thanks to NabiOta’s dedicated medical licensing support, I was able to prepare for my German medical exam with complete peace of mind. Today, I practice as a cardiologist in their specialized MVZ.”",
-          author: "Dr. med. Tariq Al-Mansoor",
-          role: "Specialist in Internal Medicine & Cardiology, NabiOta® MVZ",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "“The credential recognition for my nursing degree from overseas was completely seamless with NabiOta. Housing support, language training, and a welcoming clinical team made Germany feel like home.”",
-          author: "Elena Rostova",
-          role: "Registered ICU Nurse, NabiOta® Clinics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "“State-of-the-art 3T MRI technology, predictable shift scheduling, and a truly collaborative culture make NabiOta an exceptional healthcare employer.”",
-          author: "Marco Di Bernardo",
-          role: "Lead Radiology Technologist, NabiOta® Diagnostics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-      ],
+      testimonials: [],
       cta: {
         title: "Become Part of NabiOta®.",
         desc: "Explore our current career opportunities or submit an open application for our international recruitment program.",
@@ -1115,29 +1071,7 @@ export const careerTranslations = {
         badgeTitle: "Вместе расти.",
         badgeSub: "Улучшать жизни.",
       },
-      testimonials: [
-        {
-          quote:
-            "«Благодаря поддержке рекрутинговой службы NabiOta я успешно подтвердил диплом и сдал языковой экзамен. Сейчас я работаю врачом-кардиологом в амбулаторном центре холдинга.»",
-          author: "Д-р мед. Тарик Аль-Мансур",
-          role: "Врач-кардиолог, NabiOta® MVZ",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "«Процесс признания сестринского диплома прошел очень быстро и прозрачно. Кураторы помогли с переездом, жильем и адаптацией в немецком коллективе.»",
-          author: "Елена Ростова",
-          role: "Медсестра реанимационного отделения, NabiOta® Clinics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "«Современные томографы 3 Тесла, четкий график без ночных перегрузок и открытое руководство делают работу в диагностическом центре комфортной и продуктивной.»",
-          author: "Марко Ди Бернардо",
-          role: "Ведущий рентген-лаборант MTRA, NabiOta® Diagnostics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-      ],
+      testimonials: [],
       cta: {
         title: "Станьте частью NabiOta®.",
         desc: "Изучите открытые вакансии или отправьте резюме для участия в программе международного медицинского трудоустройства.",
@@ -1519,29 +1453,7 @@ export const careerTranslations = {
         badgeTitle: "Birlikte büyüyoruz.",
         badgeSub: "Hayatları güzelleştiriyoruz.",
       },
-      testimonials: [
-        {
-          quote:
-            "„NabiOta'nın profesyonel ruhsat danışmanlığı sayesinde tüm enerjimi tıbbi dil sınavıma odaklayabildim. Bugün MVZ bünyesinde Kardiyoloji Uzmanı olarak hasta kabul ediyorum.“",
-          author: "Dr. med. Tariq Al-Mansoor",
-          role: "İç Hastalıkları ve Kardiyoloji Uzmanı, NabiOta® MVZ",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "„Yurt dışı hemşirelik diplomamın denklik süreci NabiOta ile kusursuz ilerledi. Ev temini, dil eğitimi ve sıcacık karşılama Almanya'daki başlangıcımı son derece kolaylaştırdı.“",
-          author: "Elena Rostova",
-          role: "Yoğun Bakım Hemşiresi, NabiOta® Clinics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "„Modern MR sistemleri, gece nöbeti baskısı olmayan düzenli çalışma saatleri ve destekleyici bir ekip ortamı NabiOta'yı her gün hevesle gelinen bir iş yeri yapıyor.“",
-          author: "Marco Di Bernardo",
-          role: "Sorumlu MTRA, NabiOta® Teşhis Merkezi",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-      ],
+      testimonials: [],
       cta: {
         title: "NabiOta® Ailesine Katılın.",
         desc: "Açık pozisyonlarımızı inceleyin veya uluslararası işe alım programımız için genel başvurunuzu hemen iletin.",
@@ -1926,29 +1838,7 @@ export const careerTranslations = {
         badgeTitle: "ننمو معاً.",
         badgeSub: "ونرتقي بالحياة.",
       },
-      testimonials: [
-        {
-          quote:
-            "«بفضل الدعم الاحترافي من NabiOta في ملف الترخيص الطبي، تمكنت من التركيز الكامل على امتحان اللغة التخصصية. اليوم أدير عيادتي كأخصائي أمراض قلب في مركز MVZ.»",
-          author: "Dr. med. Tariq Al-Mansoor",
-          role: "أخصائي الأمراض الباطنية والقلب، NabiOta® MVZ",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "«سارت معادلة شهادة التمريض القادمة من الخارج مع NabiOta بسلاسة مذهلة. تأمين السكن، والتدريب اللغوي، والترحيب الداعم سهلوا انطلاقتي في ألمانيا كثيراً.»",
-          author: "Elena Rostova",
-          role: "ممرضة عناية مركزة مجازة، NabiOta® Clinics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "«أجهزة الرنين المغناطيسي الحديثة، وجداول العمل المنظمة دون مناوبات ليلية مرهقة، والتعامل الأخوي تجعل NabiOta مكاناً يحب المرء القدوم إليه كل يوم.»",
-          author: "Marco Di Bernardo",
-          role: "رئيس فنيي الأشعة، NabiOta® Diagnostics Center",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-      ],
+      testimonials: [],
       cta: {
         title: "انضم إلى أسرة NabiOta® الطبية.",
         desc: "اكتشف وظائفنا الشاغرة أو قدم طلب ترشحك المباشر لبرنامج الاستقطاب الطبي المخصص لدينا.",
@@ -2321,29 +2211,7 @@ export const careerTranslations = {
         badgeTitle: "Birgalikda o'sish.",
         badgeSub: "Hayotni yaxshilash.",
       },
-      testimonials: [
-        {
-          quote:
-            "„NabiOta rekruting xizmati ko'magida diplomimni muvaffaqiyatli tasdiqladim va til imtihonini topshirdim. Hozirda xoldingning ambulator markazida shifokor-kardiolog bo'lib ishlayapman.“",
-          author: "Dr. med. Tariq Al-Mansur",
-          role: "Shifokor-kardiolog, NabiOta® MVZ",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "„Hamshiralik diplomini tan olish jarayoni juda tez va shaffof o'tdi. Kuratorlar ko'chib kelish, uy-joy va nemis jamoasiga moslashishda har tomonlama yordam berishdi.“",
-          author: "Elena Rostova",
-          role: "Reanimatsiya bo'limi hamshirasi, NabiOta® Clinics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-        {
-          quote:
-            "„Zamonaviy 3 Tesla tomograflari, tungi ortiqcha yuklamalarsiz aniq ish tartibi va ochiq rahbariyat diagnostika markazida ishlashni qulay va samarali qiladi.“",
-          author: "Marco Di Bernardo",
-          role: "Yetakchi rentgen-laborant MTRA, NabiOta® Diagnostics",
-          avatar: "/images/careers/anna-mueller.webp",
-        },
-      ],
+      testimonials: [],
       cta: {
         title: "NabiOta® ning bir qismiga aylaning.",
         desc: "Mavjud bo'sh ish o'rinlarini o'rganing yoki xalqaro tibbiy ishga joylashish dasturida ishtirok etish uchun rezyumengizni yuboring.",
